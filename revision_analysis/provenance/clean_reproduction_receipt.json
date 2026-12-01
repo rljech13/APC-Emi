@@ -1,0 +1,28 @@
+{
+  "tested_source_commit": "b6952744c6a503881d6e6e56025c8be3c133693d",
+  "clean_tracked_snapshot": true,
+  "default_analysis_passed": true,
+  "all_control_reanalysis_passed": true,
+  "new_control_models": 105,
+  "new_control_rows_and_group_metrics_exactly_match": true,
+  "old_control_models": 90,
+  "MD_endpoint_comparison": {
+    "endpoint_checks": 16,
+    "numerical_comparison_to_original": {
+      "trajectories": true,
+      "groups": true,
+      "directional_contrasts": true,
+      "analysis_window_ps": true
+    },
+    "maximum_endpoint_metric_difference": 0.0,
+    "scope": "Same saved endpoints and geometry implementation; no simulation rerun or independent functional validation."
+  },
+  "original_coordinate_audit_comparison": {
+    "models": 180,
+    "numeric_model_fields_compared": 8100,
+    "maximum_absolute_difference": 0,
+    "CIF_sequence_and_selection_calls_agree": true,
+    "threshold_for_numeric_agreement": 1e-06
+  },
+  "scope": "Saved-output analyses reproduced; no new GPU simulation, blind biological validation or primary-read gene audit. Public archive download check is a separate subsequent receipt."
+}
