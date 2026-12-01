@@ -27,6 +27,8 @@ def main():
         run('revision_analysis/analyze_apc10_peptide_context.py','--downloads',ROOT/'revision_data/apc10')
         run('revision_analysis/prepare_apc10_supplement.py','plot')
         run('revision_analysis/prepare_apc10_supplement.py','pdf')
+        run('revision_analysis/pending_controls/analyse_new_controls.py','--downloads',ROOT/'revision_data/new_controls')
+        run('revision_analysis/pending_controls/prepare_control_tables.py')
     if a.coordinates:
         out=HERE/'coordinate_reproduction';out.mkdir(exist_ok=True)
         (out/'2rt9.cif').write_bytes((HERE/'inputs/2rt9.cif').read_bytes())

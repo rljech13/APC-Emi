@@ -32,7 +32,7 @@ def fetch(a):
                 if not p.exists():p.write_bytes(b)
     return a['name']
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--group',choices=['all','md','apc10'],default='all');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--group',choices=['all','md','apc10','new_controls'],default='all');a=p.parse_args()
     catalogue=json.loads((ROOT/'revision_analysis/data_assets.json').read_text())
     rows=[r for r in catalogue['assets'] if a.group=='all' or r['group']==a.group]
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:list(pool.map(fetch,rows))

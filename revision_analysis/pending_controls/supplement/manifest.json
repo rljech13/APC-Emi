@@ -1,0 +1,7 @@
+{
+  "analysis_sha256": "bc84326eba01ea07d89d4c079ddd042e583faf25b0e4bd419a1dd5d2a9900348",
+  "table_script_sha256": "6516e69888deaac009664c6931cc6d5bf6e01b087c8977027d301560c2b39ec6",
+  "models": 105,
+  "missing_jobs": [],
+  "scope": "Registered technical controls; all samples retained; no functional or affinity test."
+}

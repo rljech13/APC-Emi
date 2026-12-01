@@ -4,6 +4,8 @@ Sequence comparison and structural mapping for the revised manuscript. Quantitat
 
 ## Reproduce the revision analyses
 
+Use the versioned source snapshot (Git tag `revision-data-20261201`), rather than assuming the default branch contains the revision files.
+
 ```bash
 python3 -m venv .venv-revision
 .venv-revision/bin/pip install -r revision_analysis/requirements.txt
@@ -21,7 +23,7 @@ This checks source hashes and reproduces thresholds, the four-pairing table (Tab
 .venv-revision/bin/python revision_experiment/analyze_md_results.py --work revision_data/md/work --out revision_analysis/md_reproduced_reports
 ```
 
-Versioned public URLs and hashes are in `revision_analysis/data_assets.json`. Downloads retain the 18 original AlphaFold Server control archives with their output-terms notices, plus selected MD inputs, coordinates, trajectories, states and numeric time series. Historical S1/S2b/S3 full PAE matrices were not recovered; their saved coordinates and summary-confidence files remain available. The package does not independently validate gene reconstruction from primary reads.
+Versioned public URLs and hashes are in `revision_analysis/data_assets.json`. Downloads retain 39 original AlphaFold Server control archives (18 earlier APC10 and 21 new Zn/APC16 jobs) with their output-terms notices, plus selected MD inputs, coordinates, trajectories, states and numeric time series. Historical S1/S2b/S3 full PAE matrices were not recovered; their saved coordinates and summary-confidence files remain available. The package does not independently validate gene reconstruction from primary reads.
 
 ## File map
 
@@ -35,8 +37,8 @@ Versioned public URLs and hashes are in `revision_analysis/data_assets.json`. Do
 | `revision_analysis/figure2_revision/`, `figureS1_revision/` | Revised figures, numeric plot data and captions |
 | `revision_analysis/figureS2_sampling/` | Explicit Figure S2 membership and complete-profile reconciliation |
 | `revision_experiment/` | Executed short MD protocol/code; Table S2 and Figure S3 |
-| `revision_analysis/apc10_scaffold/` | Six completed human reconstruction controls, Table S3 and Figure S4 |
-| `revision_analysis/pending_controls/` | Zn/APC16 inputs and presubmission criteria; excluded from completed results until analysed |
+| `revision_analysis/apc10_scaffold/` | Six earlier human reconstruction controls, Table S3 and Figure S4 |
+| `revision_analysis/pending_controls/` | Completed Zn/APC16 controls, inputs, registered criteria, Table S4 (Zn) and Table S5 (APC16) |
 | `revision_analysis/provenance/` | Original/distributed hashes and reproduction checks |
 
 ## Sampling and distances
@@ -55,6 +57,14 @@ MD: **16 × 2 ns = 32 ns**, two parental starting conformations × four sequence
 
 The 90 completed APC10 controls are six human APC/C–Hsl1 conditions × three seeds × five samples, with templates enabled. APC1 improves approximate APC10 placement in the short-peptide condition (median pose RMSD 71.71 →4.63 Å), but only 1/15 models passes all strict criteria and no condition passes the repeatability gate. Human reconstruction controls do not replace native Emi2 comparisons.
 
-The assessed static geometries do not show direct contacts between the examined parental variable sites. This does not establish equal affinity, inhibitory activity or a complete assembly. Original S2b structures have **no explicit Zn**; native Anapc10/Anapc1 interfaces remain unresolved. FoldX was an unexecuted optional branch and supplies no results. Pending controls are reported separately.
+The assessed static geometries do not show direct contacts between the examined parental variable sites. This does not establish equal affinity, inhibitory activity or a complete assembly. Original S2b structures have **no explicit Zn**; native Anapc10/Anapc1 interfaces remain unresolved. FoldX was an unexecuted optional branch and supplies no results. The completed current-server Zn and APC16 controls are reported separately below.
 
 Original execution hashes and portable distribution hashes are distinguished. Code changes provide repository-relative paths and public inputs. Historical environments are not reconstructed from newly installed packages. Manuscript wording proposals remain proposals; comments/suggestions are not automatically accepted. AlphaFold Server outputs retain the terms in their archives; no new licence over third-party outputs is asserted.
+
+## Explicit-Zn and conditional APC16 controls
+
+The new series contains 21 jobs × five samples = 105 models. For Zn, seeds 1–3 compare current-server VV Zn0 against matched VV Zn5 (15 models each), a human EMI1/APC2/APC11 Zn5 reconstruction (15), and the three remaining native Zn5 pairings (45). Templates are enabled. The frozen criteria and conditional extension rule are in `revision_analysis/pending_controls/pre_submission_protocol.json`. Historical no-Zn S2b outputs are retained separately.
+
+All 60 native Zn5 models show the five intended metal sites under the registered 1.5–3.0 Å donor-distance criteria. The human joint pose/metal reconstruction gate passes in two seeds (5/5, 0/5, 5/5); all failures remain in the analysis. Residue-590 side-chain distance to APC11 is 7.09–7.63 Å across the four Zn5 pairings. The minimum distance between the examined variable sites on Emi2 and APC2 is 33.72 Å. Residue 549 contacts APC2 in 1/60 and APC11 in 3/60 models at 4 Å. These occasional contacts involve other partner positions and must not be hidden by generalising the original no-Zn contact statement to the new series. Per-model pLDDT, PAE, all donor identities/distances and both whole-residue and side-chain distances are provided.
+
+H4 adds APC16 to the earlier H3 composition. Across 15 models, median APC10-core pose RMSD is 4.39 Å, D-box pose RMSD 0.67 Å, and contact recovery 2/8. No model passes the unchanged joint criterion; no seed passes the repeatability gate. The registered stop rule ends scaffold expansion. These controls supply a bounded technical result, without treating failed reconstruction as biological absence of binding. Table S3/Figure S4 retain the original 90 controls; Table S5 reports H4 separately.

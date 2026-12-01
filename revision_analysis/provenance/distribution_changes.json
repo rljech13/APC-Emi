@@ -390,7 +390,7 @@
       "group": "apc10_code",
       "path": "revision_analysis/prepare_apc10_supplement.py",
       "original_sha256": "e312b891e0b605b524728ff905b981ab22f018febc1a0323815c4af9ea9393f1",
-      "distributed_sha256": "34da88896fab15635223597570069495c4e6ef49e608030ac922b9989b45fc99"
+      "distributed_sha256": "4a1203b573dd8e7774a1b96340b25ac57c673906e6cbea113c5ffa2bdff1576f"
     },
     {
       "group": "apc10_code",
@@ -528,7 +528,7 @@
       "group": "apc10_outputs",
       "path": "revision_analysis/apc10_scaffold/supplement/Supplementary_APC10_controls.pdf",
       "original_sha256": "3cb04524e7206a26bd2d93d971b241d2278f08c86415ec684636a74c3941b3f5",
-      "distributed_sha256": "7949fcf9028178e8b28efd909150023de457992d5f52f5e178f990e632f8d0d1"
+      "distributed_sha256": "bfa76ec10ac8a3f1306d099374efb5ca0422cca6e64c7ccae7ba6944237012e4"
     },
     {
       "group": "apc10_outputs",

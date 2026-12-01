@@ -24,14 +24,19 @@ def parse_merged(block):
             atoms={a.name:pos(a) for a in r if a.element.atomic_number>1 and a.altloc in ('\0',' ','A')}
             out.setdefault(chain.name,{})[r.seqid.num]={'aa':info.one_letter_code.upper(),'atoms':atoms,'plddt':float(r['CA'][0].b_iso)}
     return out
-def metal_check(chains,zinc,sites):
+def metal_check(chains,zinc,sites,offsets):
     """Assign distinct ions to sites; retain every donor distance, not just an average."""
     if len(zinc)!=len(sites):return {'pass':False,'count':len(zinc),'sites':[]}
     costs=np.array([[max(float(np.linalg.norm(x-c['atoms'][atom])) for c,atom in site) for x in zinc] for site in sites])
     rr,cc=linear_sum_assignment(costs);rows=[]
     for i,j in zip(rr,cc):
         ds=[float(np.linalg.norm(zinc[j]-r['atoms'][atom])) for r,atom in sites[i]]
-        rows.append({'site':int(i),'ion':int(j),'donor_distances_A':ds,'pass':min(ds)>=1.5 and max(ds)<=3.0})
+        donors=[]
+        for (res,atom),d in zip(sites[i],ds):
+            chain,number=next((c,n) for c,rr in chains.items() for n,r in rr.items() if r is res)
+            assert res['aa'] in ('C','H')
+            donors.append({'chain':chain,'model_residue':number,'full_residue':number+offsets.get(chain,0),'amino_acid':res['aa'],'atom':atom,'distance_A':d})
+        rows.append({'site':int(i),'ion':int(j),'donor_distances_A':ds,'donors':donors,'pass':min(ds)>=1.5 and max(ds)<=3.0})
     return {'pass':all(r['pass'] for r in rows),'count':len(zinc),'sites':rows}
 def expected_sites(chains,human):
     if human:
@@ -80,8 +85,8 @@ def main():
                 else:
                     human=name.startswith('CONTROL_');zn=[pos(at) for chain in structure[0] for residue in chain for at in residue if at.element.name=='Zn'];zcount=sum(s.get('ion',{}).get('count',0) for s in job['sequences']);assert len(zn)==zcount
                     condition='human_Zn5' if human else ('Dval_Zn'+str(zcount) if name.startswith('PILOT_') else name.split('_Emi2')[1].split('_seed')[0].replace('_APC','_'))
-                    row.update(condition=condition,Zn_count=len(zn),metal_sites=metal_check(ch,zn,expected_sites(ch,human)) if zcount else None)
-                    zids=list(range(59,96)) if human else list(range(66,115));row['ZBR_mean_CA_pLDDT']=float(np.mean([ch['A'][i]['plddt'] for i in zids]))
+                    row.update(condition=condition,Zn_count=len(zn),metal_sites=metal_check(ch,zn,expected_sites(ch,human),{'A':319 if human else 534,'B':269 if human else 219}) if zcount else None)
+                    zids=list(range(59,96)) if human else list(range(66,115));row['ZBR_mean_CA_pLDDT']=float(np.mean([ch['A'][i]['plddt'] for i in zids]));row['site549_CA_pLDDT']=ch['A'][15]['plddt'] if not human else None
                     full=json.loads(z.read(prefix+f'_full_data_{sample}.json'));pae=np.asarray(full['pae']);off=len(expected[0])+len(expected[1]);ci=list(range(off,off+len(expected[2])));ai=[i-1 for i in zids];row['ZBR_to_APC11_PAE_median_A']=float(np.median(pae[np.ix_(ai,ci)]));row['APC11_to_ZBR_PAE_median_A']=float(np.median(pae[np.ix_(ci,ai)]))
                     if human:
                         ids=[i for i in range(400,823) if i in ref['N']];rot,shift=fit(ca(ch['B'],[i-269 for i in ids]),ca(ref['N'],ids));mob=ca(ch['A'],zids);target=ca(ref['S'],range(378,415));zr=rmsd(mob@rot+shift,target);ar=rmsd(ca(ch['C'],range(20,77))@rot+shift,ca(ref['C'],range(20,77)));lr,lt=fit(mob,target);local=rmsd(mob@lr+lt,target)
@@ -93,11 +98,24 @@ def main():
                         for chain,label in [('B','Anapc2'),('C','Anapc11')]:
                             for side,suffix in [(False,'any'),(True,'sidechain')]:
                                 row[f'distance{residue}_{label}_{suffix}_A']=distance(ch['A'][residue-534],ch[chain],side)
+                    pairs=[]
+                    for emi in (549,590):
+                        for partner in (632,654):
+                            pair={'Emi2_full':emi,'Anapc2_full':partner}
+                            for side,suffix in [(False,'any'),(True,'sidechain')]:
+                                exclude={'N','CA','C','O','OXT'} if side else set()
+                                xx=np.array([v for k,v in ch['A'][emi-534]['atoms'].items() if k not in exclude])
+                                yy=np.array([v for k,v in ch['B'][partner-219]['atoms'].items() if k not in exclude])
+                                pair[suffix+'_A']=float(np.linalg.norm(xx[:,None,:]-yy[None,:,:],axis=2).min())
+                            pairs.append(pair)
+                    row['variable_site_pairs']=pairs
+                    row['variant_pair_min_any_A']=min(v['any_A'] for v in pairs)
+                    row['variant_pair_min_sidechain_A']=min(v['sidechain_A'] for v in pairs)
                 rows.append(row)
     groups=[]
     for condition in sorted({r['condition'] for r in rows}):
         rs=[r for r in rows if r['condition']==condition];g={'condition':condition,'models':len(rs),'seeds':sorted({r['seed'] for r in rs})}
-        for k in ['iptm','pair_AB','pair_AC','ZBR_pose_RMSD_A','APC11_pose_RMSD_A','ZBR_local_RMSD_A','ZBR_2RT9_local_RMSD_A','ZBR_mean_CA_pLDDT','ZBR_to_APC11_PAE_median_A','APC11_to_ZBR_PAE_median_A','distance549_Anapc2_any_A','distance549_Anapc2_sidechain_A','distance549_Anapc11_any_A','distance549_Anapc11_sidechain_A','distance590_Anapc2_any_A','distance590_Anapc2_sidechain_A','distance590_Anapc11_any_A','distance590_Anapc11_sidechain_A','dbox_pose_RMSD_A','APC10_pose_RMSD_A','reference_contact_recovery']:
+        for k in ['iptm','pair_AB','pair_AC','ZBR_pose_RMSD_A','APC11_pose_RMSD_A','ZBR_local_RMSD_A','ZBR_2RT9_local_RMSD_A','variant_pair_min_any_A','variant_pair_min_sidechain_A','ZBR_mean_CA_pLDDT','ZBR_to_APC11_PAE_median_A','APC11_to_ZBR_PAE_median_A','distance549_Anapc2_any_A','distance549_Anapc2_sidechain_A','distance549_Anapc11_any_A','distance549_Anapc11_sidechain_A','distance590_Anapc2_any_A','distance590_Anapc2_sidechain_A','distance590_Anapc11_any_A','distance590_Anapc11_sidechain_A','dbox_pose_RMSD_A','APC10_pose_RMSD_A','reference_contact_recovery']:
             if k in rs[0]:g[k]=summary([r[k] for r in rs])
         if 'joint_pass' in rs[0]:g['joint_pass_by_seed']={str(s):sum(r['joint_pass'] for r in rs if r['seed']==s) for s in g['seeds']};g['joint_gate']=len(rs)==15 and sum(v>=3 for v in g['joint_pass_by_seed'].values())>=2
         if rs[0].get('metal_sites') is not None:g['metal_pass_by_seed']={str(s):sum(r['metal_sites']['pass'] for r in rs if r['seed']==s) for s in g['seeds']};g['metal_gate']=len(rs)==15 and sum(v>=3 for v in g['metal_pass_by_seed'].values())>=2

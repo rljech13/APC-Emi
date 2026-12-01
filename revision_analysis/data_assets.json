@@ -1,6 +1,6 @@
 {
   "release_tag": "revision-data-20261201",
-  "selection": "18 original completed APC10 AlphaFold archives (90 models), and107 selected MD files from16 completed runs. Pending Zn/APC16 controls excluded.",
+  "selection": "18 original APC10 control archives (90 models), 21 new Zn/APC16 control archives (105 models), and107 selected MD files from16 completed runs. All prediction samples retained.",
   "assets": [
     {
       "name": "fold_h0_baseline_seed1.zip",
@@ -153,6 +153,174 @@
       "bytes": 270426204,
       "repository_relative": "revision_data/archives/md_existing_32ns.zip",
       "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/md_existing_32ns.zip"
+    },
+    {
+      "name": "fold_pilot_s2b_emi2dval_apcdval_zn0_seed1.zip",
+      "group": "new_controls",
+      "sha256": "61a6d027361b6b6241849c2f6a0334e45a04bab7279f19bbc4b7b3329093a648",
+      "bytes": 8208674,
+      "repository_relative": "revision_data/new_controls/fold_pilot_s2b_emi2dval_apcdval_zn0_seed1.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_pilot_s2b_emi2dval_apcdval_zn0_seed1.zip"
+    },
+    {
+      "name": "fold_pilot_s2b_emi2dval_apcdval_zn5_seed1.zip",
+      "group": "new_controls",
+      "sha256": "d12aa51b5d09e3eb93288ca3ec68524799a53f6bf92982e0f63b0009b21c277c",
+      "bytes": 8289540,
+      "repository_relative": "revision_data/new_controls/fold_pilot_s2b_emi2dval_apcdval_zn5_seed1.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_pilot_s2b_emi2dval_apcdval_zn5_seed1.zip"
+    },
+    {
+      "name": "fold_pilot_s2b_emi2dval_apcdval_zn0_seed2.zip",
+      "group": "new_controls",
+      "sha256": "27e524cee7c0bcde9d258cf294c0f76958bbef31c14fe5312826d8c43c1657dd",
+      "bytes": 8160466,
+      "repository_relative": "revision_data/new_controls/fold_pilot_s2b_emi2dval_apcdval_zn0_seed2.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_pilot_s2b_emi2dval_apcdval_zn0_seed2.zip"
+    },
+    {
+      "name": "fold_pilot_s2b_emi2dval_apcdval_zn5_seed2.zip",
+      "group": "new_controls",
+      "sha256": "c9128e360e8e83983cc1bb30e02657aa7b74e8ca998db384507a42c72eca3495",
+      "bytes": 8297976,
+      "repository_relative": "revision_data/new_controls/fold_pilot_s2b_emi2dval_apcdval_zn5_seed2.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_pilot_s2b_emi2dval_apcdval_zn5_seed2.zip"
+    },
+    {
+      "name": "fold_pilot_s2b_emi2dval_apcdval_zn0_seed3.zip",
+      "group": "new_controls",
+      "sha256": "057daeb0fce0ada821969960056a710095e137692503c439577cd3e81baf3c61",
+      "bytes": 8219728,
+      "repository_relative": "revision_data/new_controls/fold_pilot_s2b_emi2dval_apcdval_zn0_seed3.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_pilot_s2b_emi2dval_apcdval_zn0_seed3.zip"
+    },
+    {
+      "name": "fold_pilot_s2b_emi2dval_apcdval_zn5_seed3.zip",
+      "group": "new_controls",
+      "sha256": "66a5f8b5fd45a14173132f1d7b2add38637398d4fb3083507b018544a31472dd",
+      "bytes": 8274257,
+      "repository_relative": "revision_data/new_controls/fold_pilot_s2b_emi2dval_apcdval_zn5_seed3.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_pilot_s2b_emi2dval_apcdval_zn5_seed3.zip"
+    },
+    {
+      "name": "fold_control_human_emi1_apc2_apc11_zn5_seed1.zip",
+      "group": "new_controls",
+      "sha256": "729eb6040706c518ed02238f7e4e231c9a29be29b1745eb69e985f2a045c33ec",
+      "bytes": 8214998,
+      "repository_relative": "revision_data/new_controls/fold_control_human_emi1_apc2_apc11_zn5_seed1.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_control_human_emi1_apc2_apc11_zn5_seed1.zip"
+    },
+    {
+      "name": "fold_control_human_emi1_apc2_apc11_zn5_seed2.zip",
+      "group": "new_controls",
+      "sha256": "472b45542cd935bbeb456270348f31f1b9167affbfac6cf5c094e695d28c10bd",
+      "bytes": 8192892,
+      "repository_relative": "revision_data/new_controls/fold_control_human_emi1_apc2_apc11_zn5_seed2.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_control_human_emi1_apc2_apc11_zn5_seed2.zip"
+    },
+    {
+      "name": "fold_control_human_emi1_apc2_apc11_zn5_seed3.zip",
+      "group": "new_controls",
+      "sha256": "038183f025da5a1bc44c16ade2394cff7c200b9a64a4a4935ab79c7fe701093d",
+      "bytes": 8226781,
+      "repository_relative": "revision_data/new_controls/fold_control_human_emi1_apc2_apc11_zn5_seed3.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_control_human_emi1_apc2_apc11_zn5_seed3.zip"
+    },
+    {
+      "name": "fold_h4_conditional_apc16_seed1.zip",
+      "group": "new_controls",
+      "sha256": "1b0471d971ab94e32e451a488c551f0eded5fd0437ab7a30472670b7e0652fa2",
+      "bytes": 108845842,
+      "repository_relative": "revision_data/new_controls/fold_h4_conditional_apc16_seed1.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_h4_conditional_apc16_seed1.zip"
+    },
+    {
+      "name": "fold_h4_conditional_apc16_seed2.zip",
+      "group": "new_controls",
+      "sha256": "a4822e0dc1bf81961b99e9408ddc14f910ec74d2ca054202ead3b5da4da88ba2",
+      "bytes": 109210172,
+      "repository_relative": "revision_data/new_controls/fold_h4_conditional_apc16_seed2.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_h4_conditional_apc16_seed2.zip"
+    },
+    {
+      "name": "fold_h4_conditional_apc16_seed3.zip",
+      "group": "new_controls",
+      "sha256": "dc8a254bcff7e1bbbdb8f5d5fa0b5597d18fab97d2f0b3568a2edcf5ac510477",
+      "bytes": 108916635,
+      "repository_relative": "revision_data/new_controls/fold_h4_conditional_apc16_seed3.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_h4_conditional_apc16_seed3.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dval_apcdnai_zn5_seed1.zip",
+      "group": "new_controls",
+      "sha256": "a5b5e82564da5340b8ca684b88ca731f38c49b323357079a595c11460dd9104b",
+      "bytes": 8103262,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dval_apcdnai_zn5_seed1.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dval_apcdnai_zn5_seed1.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dval_apcdnai_zn5_seed2.zip",
+      "group": "new_controls",
+      "sha256": "f28d913daa342a409a3033e292e82f23a70bd2cb52cf8d89d06f76097713c22f",
+      "bytes": 8100651,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dval_apcdnai_zn5_seed2.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dval_apcdnai_zn5_seed2.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dval_apcdnai_zn5_seed3.zip",
+      "group": "new_controls",
+      "sha256": "7d25747d1ea9aa0edf38f8e0aecf99c44feb1e8d7c0c6dd15f19f94aa79e81b0",
+      "bytes": 8084452,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dval_apcdnai_zn5_seed3.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dval_apcdnai_zn5_seed3.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dnai_apcdval_zn5_seed1.zip",
+      "group": "new_controls",
+      "sha256": "1294e891dcb50c840314e76818f93671b122869dad9f8c4e4d88c3500b916958",
+      "bytes": 8321676,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dnai_apcdval_zn5_seed1.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dnai_apcdval_zn5_seed1.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dnai_apcdval_zn5_seed2.zip",
+      "group": "new_controls",
+      "sha256": "f79f182264e6f53768a33585c8614594622bb8156e3b58159a99ac23f8cd1851",
+      "bytes": 8334477,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dnai_apcdval_zn5_seed2.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dnai_apcdval_zn5_seed2.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dnai_apcdval_zn5_seed3.zip",
+      "group": "new_controls",
+      "sha256": "276d980ba310ede7ca26aa2a9c252e38a70c020de1efe08eab9038d527061f1d",
+      "bytes": 8326274,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dnai_apcdval_zn5_seed3.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dnai_apcdval_zn5_seed3.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dnai_apcdnai_zn5_seed1.zip",
+      "group": "new_controls",
+      "sha256": "4ee4177683bb417fe5be8ea067bfdc7ea5a46bc4c00326fc098ccce042b1b160",
+      "bytes": 8120902,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dnai_apcdnai_zn5_seed1.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dnai_apcdnai_zn5_seed1.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dnai_apcdnai_zn5_seed2.zip",
+      "group": "new_controls",
+      "sha256": "0889d2bb26bb85807df6c875c088946de48dc1c555fbe1934a4fa7b3a86443b7",
+      "bytes": 8169298,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dnai_apcdnai_zn5_seed2.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dnai_apcdnai_zn5_seed2.zip"
+    },
+    {
+      "name": "fold_ext_s2b_emi2dnai_apcdnai_zn5_seed3.zip",
+      "group": "new_controls",
+      "sha256": "82a535e6367c1c8b07e11e8e8913a58af08ab7e7e81a7bc9f2359d01b79632c4",
+      "bytes": 8090747,
+      "repository_relative": "revision_data/new_controls/fold_ext_s2b_emi2dnai_apcdnai_zn5_seed3.zip",
+      "url": "https://github.com/rljech13/APC-Emi/releases/download/revision-data-20261201/fold_ext_s2b_emi2dnai_apcdnai_zn5_seed3.zip"
     }
   ]
 }
