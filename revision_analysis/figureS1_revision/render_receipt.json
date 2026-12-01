@@ -1,0 +1,68 @@
+{
+  "source_svg_sha256": "9c597278447b1e30977e6b2861a5bd649ec76d714a3e780854f10f0da9df5e6d",
+  "source_png_sha256": "2b0272e89ff4f983d9c0296258d7e5a6c7799c3b21aec62bc3846c1ec0173904",
+  "output_svg_sha256": "d0cd8decbbb22ef6c515e1d702906b2eb49a8f45fa4bd34174ace42b4d264d46",
+  "output_png_sha256": "dcfa8b66674b44cf5c39e01a9b7a26c6221badb121636fade24fbdbf02eee3dd",
+  "source_png_dimensions": [
+    2815,
+    2140
+  ],
+  "viewport": [
+    506.734007,
+    385.22585256838363
+  ],
+  "replacements": {
+    "Pose reproduces the Cdc20–Hsl1 reference": "5G04 reference (cryo-EM resolution: 3.9 Å)",
+    "same contacts; RMSD 0.5–0.6 Å vs 3.9 Å cryo-EM reference": "D-box backbone RMSD: 0.59 Å (V); 0.53 Å (N)"
+  },
+  "embedded_structural_images": [
+    {
+      "image_sha256": "be7aad1a894df85c9781895d335dbcb7cc00fa58bcd20ed3f2b4d6ab6422ac4b",
+      "geometry": {
+        "id": "image221c98c30b",
+        "transform": "scale(1 -1) translate(0 -150.24)",
+        "x": "48",
+        "y": "-19.864",
+        "width": "187.68",
+        "height": "150.24"
+      }
+    },
+    {
+      "image_sha256": "c108a6389c698d865d43dc746328d4e45e4f97fdba07257ad38f932085bd7521",
+      "geometry": {
+        "id": "imagef3a15eb256",
+        "transform": "scale(1 -1) translate(0 -150.24)",
+        "x": "293.28",
+        "y": "-19.864",
+        "width": "187.44",
+        "height": "150.24"
+      }
+    },
+    {
+      "image_sha256": "df2ca97a9b9d2b936b6fc9cbd5d5add2d73ae70906ebc3ab19362f7588b6f18a",
+      "geometry": {
+        "id": "imagee7a27722fc",
+        "transform": "scale(1 -1) translate(0 -150.48)",
+        "x": "48",
+        "y": "-220.984",
+        "width": "187.68",
+        "height": "150.48"
+      }
+    },
+    {
+      "image_sha256": "85bd4b5b1696ea4b41a54cdacb09e2d0f775dff48f1b11029b778f47c1cede6e",
+      "geometry": {
+        "id": "image7e944f96aa",
+        "transform": "scale(1 -1) translate(0 -150.48)",
+        "x": "293.28",
+        "y": "-220.984",
+        "width": "187.44",
+        "height": "150.48"
+      }
+    }
+  ],
+  "all_four_embedded_images_and_geometry_unchanged": true,
+  "script_sha256": "6ba69307d02fd311b659644ad2e57ad7c689963721265edb3fbef09a8ee691f2",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "renderer": "rsvg-convert version 2.58.4"
+}

@@ -1,0 +1,7 @@
+{
+  "models": 180,
+  "numeric_model_fields_compared": 8100,
+  "maximum_absolute_difference": 0,
+  "CIF_sequence_and_selection_calls_agree": true,
+  "threshold_for_numeric_agreement": 1e-06
+}

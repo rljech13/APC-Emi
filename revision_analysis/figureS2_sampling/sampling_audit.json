@@ -1,0 +1,129 @@
+{
+  "inputs": {
+    "legacy_json_sha256": "6e8ac23c36c2f7defc271d14551792a788a83221170f519e894397245c0576c8",
+    "model_audit_sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a"
+  },
+  "metric": "Within each model: minimum Euclidean distance from all heavy atoms of partner residue to all heavy atoms of Emi2 residues 549 or 590 (CIF 15 and 56), then median across the explicitly listed models.",
+  "screens": {
+    "S1": {
+      "protein": "Cdc20",
+      "selected_models": 45,
+      "unique_selected_coordinates": 45,
+      "sequence_pair_seed_jobs": 9,
+      "sample0_representatives": 9,
+      "models_per_selected_job": 5,
+      "per_pairing_counts": {
+        "dnai/dnai": {
+          "models": 15,
+          "representatives": 3
+        },
+        "dnai/dval": {
+          "models": 10,
+          "representatives": 2
+        },
+        "dval/dnai": {
+          "models": 5,
+          "representatives": 1
+        },
+        "dval/dval": {
+          "models": 15,
+          "representatives": 3
+        }
+      },
+      "compared_residues": 454,
+      "full_profile_max_absolute_error_A": 5.481372951976482e-06,
+      "full_profile_allclose_at_1e_4A": true,
+      "all_models_vs_representative_profile_max_difference_A": 13.190138768261257,
+      "unsmoothed_residue_medians_le_4A": 1,
+      "smoothed_curve_max": 0.29223074638761587,
+      "transformed_4A_line": 0.41111229050718745,
+      "variable_sites": {
+        "291": {
+          "legacy_A": 35.693241119384766,
+          "sample0_median_A": 35.69324126497901,
+          "all_selected_median_A": 37.42616643472852,
+          "all_selected_min_A": 29.302511513520475,
+          "all_selected_max_A": 38.439340863235415,
+          "sample0_min_A": 31.092004390196525,
+          "sample0_max_A": 38.26031302799286,
+          "models_with_distance_le_4A": 0
+        }
+      }
+    },
+    "S2b": {
+      "protein": "Apc2",
+      "selected_models": 50,
+      "unique_selected_coordinates": 50,
+      "sequence_pair_seed_jobs": 10,
+      "sample0_representatives": 10,
+      "models_per_selected_job": 5,
+      "per_pairing_counts": {
+        "dnai/dnai": {
+          "models": 10,
+          "representatives": 2
+        },
+        "dnai/dval": {
+          "models": 15,
+          "representatives": 3
+        },
+        "dval/dnai": {
+          "models": 15,
+          "representatives": 3
+        },
+        "dval/dval": {
+          "models": 10,
+          "representatives": 2
+        }
+      },
+      "compared_residues": 548,
+      "full_profile_max_absolute_error_A": 5.066464666469983e-06,
+      "full_profile_allclose_at_1e_4A": true,
+      "all_models_vs_representative_profile_max_difference_A": 10.346930076464975,
+      "unsmoothed_residue_medians_le_4A": 0,
+      "smoothed_curve_max": 0.033475283211169535,
+      "transformed_4A_line": 0.41111229050718745,
+      "variable_sites": {
+        "632": {
+          "legacy_A": 42.293235778808594,
+          "sample0_median_A": 42.29323589530809,
+          "all_selected_median_A": 44.17520998241073,
+          "all_selected_min_A": 36.13110932423747,
+          "all_selected_max_A": 44.85860793649307,
+          "sample0_min_A": 40.098249886996314,
+          "sample0_max_A": 44.33316895959502,
+          "models_with_distance_le_4A": 0
+        },
+        "654": {
+          "legacy_A": 58.5680046081543,
+          "sample0_median_A": 58.56800664309708,
+          "all_selected_median_A": 62.009486111535594,
+          "all_selected_min_A": 51.447098907518594,
+          "all_selected_max_A": 63.48245207141892,
+          "sample0_min_A": 56.14627989457538,
+          "sample0_max_A": 62.77620878167142,
+          "models_with_distance_le_4A": 0
+        }
+      }
+    }
+  },
+  "source_plot_parameters": {
+    "sigma_A": 4.5,
+    "floor": 0.04,
+    "moving_average_residues": 5,
+    "smoothing_rule": "Convolution with equal weights, zero padding at array edges; suppress smoothed values at positions with zero unsmoothed proximity.",
+    "red_marker_y": 0.06,
+    "selection_inference": "Numerical reconciliation does not establish the missing historical execution log."
+  },
+  "S3_count_check": {
+    "stored_model_files": 60,
+    "unique_coordinates": 30,
+    "unique_canonical_input_seed_sets": 6,
+    "selected": 0,
+    "source_CIF_and_confidence_hashes_verified": true
+  },
+  "figure_source_sha256": {
+    "make_supp_subs_vs_interface.py": "73332801e3db57ce142c7592d4d89af75d25a21298cf11ba69d278b10d55d4c2",
+    "Figure_S_subs_vs_interface.png": "e18e4a9380b7000e042fb2cdcf84e52f03995b1511e6d481835f111633e0abec",
+    "Figure_S_subs_vs_interface.svg": "f074e0cc058c8e6b5b1565c2a16ca84aeb19e3777e971a55a418846693c29aa0"
+  }
+}

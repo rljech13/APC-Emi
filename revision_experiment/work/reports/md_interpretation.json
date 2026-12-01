@@ -1,0 +1,1709 @@
+{
+  "config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+  "script_sha256": "d3c5072d4af3fbcbbcb0f6708ce807e780434a9ed3ce0e6d3c00bb77357fbfab",
+  "analysis_window_ps": [
+    400.0,
+    2000.0
+  ],
+  "early_late_boundary_ps": 1200.0,
+  "trajectories": [
+    {
+      "reference": "V_seed1",
+      "pair": "VV",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.31677925823976,
+        "mean": 300.2508504144831,
+        "min": 296.2652676043165,
+        "max": 302.89331214475743
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 1.3399478973606855,
+          "mean": 1.36411371478311,
+          "min": 0.8028528986766016,
+          "max": 1.9675314750826574
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7079163646575546,
+          "mean": 0.7107944294599454,
+          "min": 0.5985608215411636,
+          "max": 0.8303347482527146
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9166666666666666,
+          "mean": 0.8997584541062802,
+          "min": 0.75,
+          "max": 0.9722222222222222
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.4941635213964135,
+          "mean": 6.445698177140321,
+          "min": 5.515602828118155,
+          "max": 7.2402755567637
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 41.359712108799435,
+          "mean": 41.424952568436446,
+          "min": 40.28768290091519,
+          "max": 42.73125206521503
+        },
+        "temperature_K": {
+          "median": 300.24848660868884,
+          "mean": 300.2206708338241,
+          "min": 296.2652676043165,
+          "max": 302.89331214475743
+        },
+        "potential_kj_mol": {
+          "median": -1501479.439421718,
+          "mean": -1501537.570314214,
+          "min": -1504722.5426148586,
+          "max": -1498386.8795797192
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.009686075136877248,
+        "cdc20_core_rmsd_A": 0.03109532808593307,
+        "native_atom_contact_fraction": -0.02777777777777779,
+        "site549_sidechain_min_A": 0.034980214615046634,
+        "variant549_to_291_sidechain_min_A": 0.151823051747364,
+        "temperature_K": -0.13317911027019136,
+        "potential_kj_mol": -231.23989672167227
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "VV",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.28123682962354,
+        "mean": 300.13891209653536,
+        "min": 297.8459890837317,
+        "max": 303.29654375663887
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 1.3108984740647172,
+          "mean": 1.3122123119359324,
+          "min": 0.5468318208078473,
+          "max": 2.5128260262960045
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.715932472561017,
+          "mean": 0.7180868010505577,
+          "min": 0.6019721265974362,
+          "max": 0.8660383634072334
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.8888888888888888,
+          "mean": 0.8740510697032436,
+          "min": 0.6944444444444444,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.524052867050893,
+          "mean": 6.463452985090213,
+          "min": 5.204913675105314,
+          "max": 7.102194408387261
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 41.31886394768053,
+          "mean": 41.28077179349974,
+          "min": 40.01872168824452,
+          "max": 42.59443478417628
+        },
+        "temperature_K": {
+          "median": 300.2958029773185,
+          "mean": 300.14858486404984,
+          "min": 297.8459890837317,
+          "max": 303.29654375663887
+        },
+        "potential_kj_mol": {
+          "median": -1501495.8410780355,
+          "mean": -1501597.896904908,
+          "min": -1504759.8506581755,
+          "max": -1498656.8966907244
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.095724086149789,
+        "cdc20_core_rmsd_A": -0.029455405349812946,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": 0.12010737757371182,
+        "variant549_to_291_sidechain_min_A": 0.020215508137603422,
+        "temperature_K": -0.11153399138873965,
+        "potential_kj_mol": -373.9816251876764
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "VN",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.3710558555257,
+        "mean": 300.33452812711766,
+        "min": 297.34999119800443,
+        "max": 303.88536212861334
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.816672276914721,
+          "mean": 0.8223001224396248,
+          "min": 0.4387069288520557,
+          "max": 1.2592053031771933
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.8293034727069574,
+          "mean": 0.8381655530139319,
+          "min": 0.6267815081803431,
+          "max": 1.1851834885364134
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.8055555555555556,
+          "mean": 0.7939958592132506,
+          "min": 0.7222222222222222,
+          "max": 0.8333333333333334
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.251398890835123,
+          "mean": 6.22576461752731,
+          "min": 5.336288029129556,
+          "max": 6.914327936842327
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.97858528082877,
+          "mean": 40.994233017255205,
+          "min": 39.919421257542304,
+          "max": 42.61153137978226
+        },
+        "temperature_K": {
+          "median": 300.3589725403597,
+          "mean": 300.31801109079873,
+          "min": 297.97523093758736,
+          "max": 303.2098470540966
+        },
+        "potential_kj_mol": {
+          "median": -1478582.6903604707,
+          "mean": -1478722.7206052344,
+          "min": -1483517.2272134274,
+          "max": -1475241.386063111
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.06423407634521949,
+        "cdc20_core_rmsd_A": 0.13601200797025592,
+        "native_atom_contact_fraction": -0.02777777777777779,
+        "site549_sidechain_min_A": 0.09841491017492565,
+        "variant549_to_291_sidechain_min_A": -0.05007659263956299,
+        "temperature_K": -0.1221660334168746,
+        "potential_kj_mol": -231.34145787311718
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "VN",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.3039431377951,
+        "mean": 300.29536712637895,
+        "min": 298.0513430957172,
+        "max": 302.8737816306824
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.7823039412951459,
+          "mean": 0.7820553374385748,
+          "min": 0.45253394177635387,
+          "max": 1.5091015737321407
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7393349117291176,
+          "mean": 0.7379194567826786,
+          "min": 0.6232567805758834,
+          "max": 0.8686573644666264
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.7777777777777778,
+          "mean": 0.7705314009661836,
+          "min": 0.6388888888888888,
+          "max": 0.8888888888888888
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.355470609174141,
+          "mean": 6.2916322725979175,
+          "min": 5.142934277766692,
+          "max": 6.859106495402289
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 41.51496882934122,
+          "mean": 41.4858955771826,
+          "min": 40.11843633748172,
+          "max": 42.65581867077264
+        },
+        "temperature_K": {
+          "median": 300.258938176651,
+          "mean": 300.3119891260306,
+          "min": 298.0513430957172,
+          "max": 302.8737816306824
+        },
+        "potential_kj_mol": {
+          "median": -1478641.567738559,
+          "mean": -1478713.4206158647,
+          "min": -1481536.8852318265,
+          "max": -1475689.7291182103
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.03391178150817353,
+        "cdc20_core_rmsd_A": 0.0008089899523863187,
+        "native_atom_contact_fraction": -0.01388888888888895,
+        "site549_sidechain_min_A": -0.1656319695955748,
+        "variant549_to_291_sidechain_min_A": 0.05838360852261104,
+        "temperature_K": -0.30509188820332156,
+        "potential_kj_mol": -168.32153074909002
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NV",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.23749416613737,
+        "mean": 300.3219640261659,
+        "min": 296.34566863471446,
+        "max": 303.52600731144406
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.8131638339834986,
+          "mean": 0.847524684573079,
+          "min": 0.3839894300464983,
+          "max": 1.7047109559232667
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7141505960703857,
+          "mean": 0.7123408927602833,
+          "min": 0.5967368716912694,
+          "max": 0.846863399908299
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9166666666666666,
+          "mean": 0.9018288474810213,
+          "min": 0.7777777777777778,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 5.681412521149222,
+          "mean": 5.593943481339483,
+          "min": 4.1072992545384635,
+          "max": 6.6479819931431825
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.967751365670324,
+          "mean": 40.959423092051644,
+          "min": 39.52467230379564,
+          "max": 42.02076699601615
+        },
+        "temperature_K": {
+          "median": 300.27151051052164,
+          "mean": 300.3246301844481,
+          "min": 296.34566863471446,
+          "max": 303.52600731144406
+        },
+        "potential_kj_mol": {
+          "median": -1501283.2157133603,
+          "mean": -1501179.3201149579,
+          "min": -1504316.4330705656,
+          "max": -1497894.7931895517
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": -0.03174625637641515,
+        "cdc20_core_rmsd_A": -0.012790054034732101,
+        "native_atom_contact_fraction": -0.01388888888888895,
+        "site549_sidechain_min_A": -0.014931792469725202,
+        "variant549_to_291_sidechain_min_A": 0.02155176629415223,
+        "temperature_K": 0.13364552971069088,
+        "potential_kj_mol": -496.0762743325904
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.043478260869565216,
+        "5.0": 0.14906832298136646
+      }
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NV",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.2687043502393,
+        "mean": 300.3301545710689,
+        "min": 297.59447446802636,
+        "max": 303.2917240239244
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.9086143520051352,
+          "mean": 0.9048902357053716,
+          "min": 0.3218338279253967,
+          "max": 1.513551966235315
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7009692605926008,
+          "mean": 0.7082776726765966,
+          "min": 0.6009587997667102,
+          "max": 0.8864969431858847
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.7777777777777778,
+          "mean": 0.7691511387163561,
+          "min": 0.6666666666666666,
+          "max": 0.8333333333333334
+        },
+        "site549_sidechain_min_A": {
+          "median": 5.5311858525710385,
+          "mean": 5.4652943891898245,
+          "min": 4.2264851128544425,
+          "max": 6.689717667090317
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.9878953185906,
+          "mean": 40.99554930919716,
+          "min": 39.66206074067456,
+          "max": 42.45840165619877
+        },
+        "temperature_K": {
+          "median": 300.2916155295985,
+          "mean": 300.335541654074,
+          "min": 297.59447446802636,
+          "max": 303.2917240239244
+        },
+        "potential_kj_mol": {
+          "median": -1501216.3942676904,
+          "mean": -1501260.0581661141,
+          "min": -1503989.8436964704,
+          "max": -1498205.7810129235
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": -0.025409149517798157,
+        "cdc20_core_rmsd_A": 0.010851549260403326,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": 0.42637639157293084,
+        "variant549_to_291_sidechain_min_A": 0.029899136721567743,
+        "temperature_K": 0.011887411059205988,
+        "potential_kj_mol": -27.179944192059338
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.049689440993788817,
+        "5.0": 0.17391304347826086
+      }
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NN",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.349660727487,
+        "mean": 300.337549740061,
+        "min": 297.6870761293451,
+        "max": 302.86924962595623
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 1.0878768530882197,
+          "mean": 1.0976282046231245,
+          "min": 0.4349794152683674,
+          "max": 1.9735049186682296
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7289920394143243,
+          "mean": 0.7317863959600541,
+          "min": 0.6004856092769163,
+          "max": 0.8485643924223565
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9166666666666666,
+          "mean": 0.9230503795721187,
+          "min": 0.7777777777777778,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 5.452697546222485,
+          "mean": 5.491536028893157,
+          "min": 4.01856397164361,
+          "max": 6.652816402755338
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.94374936336212,
+          "mean": 40.94609532835079,
+          "min": 39.77810282988707,
+          "max": 42.337728921274575
+        },
+        "temperature_K": {
+          "median": 300.40369040945143,
+          "mean": 300.39124245082905,
+          "min": 297.883110738061,
+          "max": 302.86924962595623
+        },
+        "potential_kj_mol": {
+          "median": -1511886.5906472644,
+          "mean": -1511816.8334685166,
+          "min": -1515398.7049784726,
+          "max": -1508685.5504769972
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": -0.18336364400891125,
+        "cdc20_core_rmsd_A": 0.01914151321873858,
+        "native_atom_contact_fraction": 0.02777777777777779,
+        "site549_sidechain_min_A": 0.21451864100591322,
+        "variant549_to_291_sidechain_min_A": 0.1944083881300287,
+        "temperature_K": 0.0034604779878577574,
+        "potential_kj_mol": -124.17809291137382
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.037267080745341616,
+        "5.0": 0.2236024844720497
+      }
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NN",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 36,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.3071132250008,
+        "mean": 300.305653104108,
+        "min": 297.25987413232957,
+        "max": 304.01536172853406
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.968774562495486,
+          "mean": 0.9858122491078113,
+          "min": 0.5540971975676807,
+          "max": 1.6774200668265913
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7277472364318668,
+          "mean": 0.7289438854489412,
+          "min": 0.654570598545727,
+          "max": 0.8549560791675314
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9444444444444444,
+          "mean": 0.935127674258109,
+          "min": 0.8611111111111112,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 4.79577299074838,
+          "mean": 4.941990697424861,
+          "min": 3.44759476370211,
+          "max": 6.485765257785007
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.82221394305794,
+          "mean": 40.88616322987743,
+          "min": 39.73390810672509,
+          "max": 43.03581425516356
+        },
+        "temperature_K": {
+          "median": 300.2846635324477,
+          "mean": 300.30863022409795,
+          "min": 297.25987413232957,
+          "max": 304.01536172853406
+        },
+        "potential_kj_mol": {
+          "median": -1511767.7638133643,
+          "mean": -1511815.4441038144,
+          "min": -1514840.3318793867,
+          "max": -1508925.3825705284
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.0329474206334307,
+        "cdc20_core_rmsd_A": -0.008605095457541512,
+        "native_atom_contact_fraction": -0.02777777777777779,
+        "site549_sidechain_min_A": 0.9635150668112331,
+        "variant549_to_291_sidechain_min_A": 0.06331791602356418,
+        "temperature_K": -0.43668386772617396,
+        "potential_kj_mol": 163.23540040524676
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.11801242236024845,
+        "4.5": 0.32919254658385094,
+        "5.0": 0.5714285714285714
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VV",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.22903332076964,
+        "mean": 300.22923360971885,
+        "min": 297.8901314525099,
+        "max": 302.83533058488274
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.9543143826486117,
+          "mean": 0.9829789602627645,
+          "min": 0.48193297909374183,
+          "max": 1.6702192205856812
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7771352087677771,
+          "mean": 0.7774904869237733,
+          "min": 0.65340835276324,
+          "max": 0.93646586919637
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9583333333333334,
+          "mean": 0.9593685300207039,
+          "min": 0.8541666666666666,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.335652014952379,
+          "mean": 6.309334804276624,
+          "min": 5.531434940243604,
+          "max": 6.990228782299771
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 41.47434740430834,
+          "mean": 41.488394737318345,
+          "min": 40.26159952076016,
+          "max": 42.934431662812095
+        },
+        "temperature_K": {
+          "median": 300.1920567114014,
+          "mean": 300.2354132471008,
+          "min": 297.8901314525099,
+          "max": 302.83533058488274
+        },
+        "potential_kj_mol": {
+          "median": -1946896.1151164956,
+          "mean": -1946911.1397687085,
+          "min": -1949792.1783256605,
+          "max": -1943103.3340547737
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.051231467853939394,
+        "cdc20_core_rmsd_A": 0.04071347349522603,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": 0.005211500813874004,
+        "variant549_to_291_sidechain_min_A": 0.0008259601550903994,
+        "temperature_K": -0.18648495750625216,
+        "potential_kj_mol": 201.01699248095974
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VV",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.30515039160963,
+        "mean": 300.36235049161695,
+        "min": 298.382982344721,
+        "max": 302.9260993769923
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 1.011316357968225,
+          "mean": 1.0133787082399144,
+          "min": 0.558991742662354,
+          "max": 1.773043878781442
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7191197645369617,
+          "mean": 0.7229445801217894,
+          "min": 0.6096047222641419,
+          "max": 0.8727459747404014
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9791666666666666,
+          "mean": 0.9746376811594203,
+          "min": 0.8958333333333334,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.204085202041196,
+          "mean": 6.203367878343314,
+          "min": 5.320540032296607,
+          "max": 6.916094013398521
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 41.33200517805695,
+          "mean": 41.2951176513215,
+          "min": 39.95628344819386,
+          "max": 42.440422466832416
+        },
+        "temperature_K": {
+          "median": 300.255408761124,
+          "mean": 300.3448418022925,
+          "min": 298.382982344721,
+          "max": 302.9260993769923
+        },
+        "potential_kj_mol": {
+          "median": -1946825.4732704293,
+          "mean": -1946980.1770310549,
+          "min": -1950496.0272162044,
+          "max": -1943610.307567522
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": -0.11140998124554291,
+        "cdc20_core_rmsd_A": 0.03699919722299505,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": 0.037303646887542286,
+        "variant549_to_291_sidechain_min_A": 0.2547753038057792,
+        "temperature_K": -0.11451106679095346,
+        "potential_kj_mol": -308.9319693031721
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VN",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.19107702655185,
+        "mean": 300.25789286909094,
+        "min": 298.3644704414327,
+        "max": 302.50806292600913
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.942996817500864,
+          "mean": 0.9821523272517809,
+          "min": 0.41982274265072156,
+          "max": 1.5570148890824538
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7254438009988097,
+          "mean": 0.7324875768779467,
+          "min": 0.6203444804273716,
+          "max": 0.8972565686588659
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9791666666666666,
+          "mean": 0.9668737060041408,
+          "min": 0.7916666666666666,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.29946056548515,
+          "mean": 6.297299641069178,
+          "min": 5.303779292429208,
+          "max": 7.128647026986963
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.62473913757887,
+          "mean": 40.599843057684005,
+          "min": 39.497022922919214,
+          "max": 42.0031774775018
+        },
+        "temperature_K": {
+          "median": 300.11957414422875,
+          "mean": 300.26226452853444,
+          "min": 298.4520586392945,
+          "max": 302.50806292600913
+        },
+        "potential_kj_mol": {
+          "median": -1948048.81160451,
+          "mean": -1948192.5163954152,
+          "min": -1951316.2296360834,
+          "max": -1945157.1925788252
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.03003825946651628,
+        "cdc20_core_rmsd_A": -0.004201234812598598,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": -0.09443611344089753,
+        "variant549_to_291_sidechain_min_A": -0.1957837307207484,
+        "temperature_K": 0.009537588875730307,
+        "potential_kj_mol": -82.47087888140231
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VN",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.2659945401683,
+        "mean": 300.3154489038341,
+        "min": 297.6113688187205,
+        "max": 303.39243894716225
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.9331537255291241,
+          "mean": 0.9665624062378868,
+          "min": 0.5488194237392444,
+          "max": 1.4617375169940197
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.709124503050291,
+          "mean": 0.7106613164698105,
+          "min": 0.5660166449344975,
+          "max": 0.9048500512715745
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9791666666666666,
+          "mean": 0.9734730848861284,
+          "min": 0.8958333333333334,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 6.323341964760406,
+          "mean": 6.298126771276568,
+          "min": 5.6083007658343895,
+          "max": 7.1989937892997125
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.613566827366945,
+          "mean": 40.62023489165626,
+          "min": 39.345953107842014,
+          "max": 41.78278471056714
+        },
+        "temperature_K": {
+          "median": 300.26970988838974,
+          "mean": 300.2999811280581,
+          "min": 297.6113688187205,
+          "max": 303.39243894716225
+        },
+        "potential_kj_mol": {
+          "median": -1948391.6253238013,
+          "mean": -1948363.9402583814,
+          "min": -1951830.6545494488,
+          "max": -1944933.8532281294
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.1748514703766325,
+        "cdc20_core_rmsd_A": 0.03204949267821133,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": 0.09606977863629407,
+        "variant549_to_291_sidechain_min_A": -0.20649008522427437,
+        "temperature_K": 0.09743728056025702,
+        "potential_kj_mol": -286.81352234305814
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.0
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NV",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.30498767165807,
+        "mean": 300.29284717515696,
+        "min": 297.3572644882501,
+        "max": 302.68849123470864
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.9621071635522451,
+          "mean": 0.977829577739071,
+          "min": 0.5316414582369864,
+          "max": 1.8093995501618438
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.6849387392261801,
+          "mean": 0.694452924608768,
+          "min": 0.562565345351547,
+          "max": 0.8469564565642363
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9583333333333334,
+          "mean": 0.9420289855072463,
+          "min": 0.7291666666666666,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 5.751450228021364,
+          "mean": 5.693401875099211,
+          "min": 4.032620103034157,
+          "max": 6.722431049234311
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 41.11367624668265,
+          "mean": 41.052881123316745,
+          "min": 39.87009666446554,
+          "max": 42.52136267688279
+        },
+        "temperature_K": {
+          "median": 300.30024442251124,
+          "mean": 300.30874681910797,
+          "min": 297.3572644882501,
+          "max": 302.68849123470864
+        },
+        "potential_kj_mol": {
+          "median": -1945691.8059528517,
+          "mean": -1945764.250560374,
+          "min": -1949226.1896530753,
+          "max": -1941656.6412375905
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.02432693642355388,
+        "cdc20_core_rmsd_A": 0.03191651143947094,
+        "native_atom_contact_fraction": -0.07291666666666663,
+        "site549_sidechain_min_A": -0.11414543307598546,
+        "variant549_to_291_sidechain_min_A": 0.25561760303345693,
+        "temperature_K": -0.13374540481640906,
+        "potential_kj_mol": -9.400479650124907
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.012422360248447204,
+        "5.0": 0.11801242236024845
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NV",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.36918905683774,
+        "mean": 300.36481491264703,
+        "min": 297.27971504593086,
+        "max": 303.0118773383197
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.9160773404565177,
+          "mean": 0.9434351211862505,
+          "min": 0.4299354378900297,
+          "max": 1.549655420125296
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7223261128159463,
+          "mean": 0.7227095307282012,
+          "min": 0.5981269422119798,
+          "max": 0.8566747922059224
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9791666666666666,
+          "mean": 0.9676501035196687,
+          "min": 0.875,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 5.537864779358497,
+          "mean": 5.460086236317581,
+          "min": 3.4877142479777117,
+          "max": 6.67073193246062
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 41.019582174411994,
+          "mean": 41.007346124104366,
+          "min": 39.48386698947061,
+          "max": 42.257247955050225
+        },
+        "temperature_K": {
+          "median": 300.36571198686477,
+          "mean": 300.390955051061,
+          "min": 297.27971504593086,
+          "max": 303.0118773383197
+        },
+        "potential_kj_mol": {
+          "median": -1946153.8198486557,
+          "mean": -1945965.714711097,
+          "min": -1948985.4269154882,
+          "max": -1941708.1361818528
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.0859064010156666,
+        "cdc20_core_rmsd_A": 0.029054632067512465,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": 0.2520305780831773,
+        "variant549_to_291_sidechain_min_A": 0.2575852374591747,
+        "temperature_K": -0.051797827764517024,
+        "potential_kj_mol": -501.78206372167915
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.031055900621118012,
+        "4.5": 0.08695652173913043,
+        "5.0": 0.22981366459627328
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NN",
+      "seed": 1101,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.23614427774817,
+        "mean": 300.23949046795894,
+        "min": 298.10405308283464,
+        "max": 302.4848129634986
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 0.9950193937908803,
+          "mean": 1.0141306939531505,
+          "min": 0.3310193158922879,
+          "max": 1.7866691423561976
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.7094198945067861,
+          "mean": 0.7081825105400951,
+          "min": 0.5998894639789517,
+          "max": 0.7936502650692666
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9583333333333334,
+          "mean": 0.9525103519668737,
+          "min": 0.7708333333333334,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 5.681363030263399,
+          "mean": 5.556277084725803,
+          "min": 3.7741575474037186,
+          "max": 7.027371263111141
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.0930887298535,
+          "mean": 40.051751855797875,
+          "min": 38.651942179209755,
+          "max": 41.3356938751975
+        },
+        "temperature_K": {
+          "median": 300.19122140429363,
+          "mean": 300.17837555862417,
+          "min": 298.2012445974114,
+          "max": 302.4848129634986
+        },
+        "potential_kj_mol": {
+          "median": -1948440.3851124868,
+          "mean": -1948526.7958213934,
+          "min": -1952942.55976984,
+          "max": -1944753.2801108044
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": -0.0604110523236574,
+        "cdc20_core_rmsd_A": -0.02762623689740029,
+        "native_atom_contact_fraction": -0.02083333333333326,
+        "site549_sidechain_min_A": -0.1255221116394356,
+        "variant549_to_291_sidechain_min_A": 0.400307345783915,
+        "temperature_K": 0.03696511191611762,
+        "potential_kj_mol": -52.59495403198525
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.024844720496894408,
+        "4.5": 0.08695652173913043,
+        "5.0": 0.2670807453416149
+      }
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NN",
+      "seed": 2202,
+      "retained_frames": 161,
+      "native_atom_pairs": 48,
+      "endpoint_metric_max_abs_difference": 0.0,
+      "full_temperature_K": {
+        "median": 300.33829930015634,
+        "mean": 300.38638378149204,
+        "min": 297.11919384947265,
+        "max": 303.1696053569754
+      },
+      "metrics": {
+        "dbox_pose_rmsd_A": {
+          "median": 1.09972053390613,
+          "mean": 1.1057392799812351,
+          "min": 0.5028686964603022,
+          "max": 1.7140082316807344
+        },
+        "cdc20_core_rmsd_A": {
+          "median": 0.6842504843215966,
+          "mean": 0.6837965562032985,
+          "min": 0.5515078521900427,
+          "max": 0.8197871444033812
+        },
+        "native_atom_contact_fraction": {
+          "median": 0.9791666666666666,
+          "mean": 0.9565217391304348,
+          "min": 0.7083333333333334,
+          "max": 1.0
+        },
+        "site549_sidechain_min_A": {
+          "median": 5.996792308570002,
+          "mean": 5.938991986960961,
+          "min": 4.5257336955690235,
+          "max": 6.831170302587877
+        },
+        "variant549_to_291_sidechain_min_A": {
+          "median": 40.550024976166064,
+          "mean": 40.60765696471362,
+          "min": 39.21066387926553,
+          "max": 42.35117557857831
+        },
+        "temperature_K": {
+          "median": 300.4142205259138,
+          "mean": 300.4070182906844,
+          "min": 297.97550717613103,
+          "max": 303.1696053569754
+        },
+        "potential_kj_mol": {
+          "median": -1948640.532441942,
+          "mean": -1948655.1921557551,
+          "min": -1952751.0228871247,
+          "max": -1944744.1297454229
+        }
+      },
+      "late_minus_early_median": {
+        "dbox_pose_rmsd_A": 0.004449269586111582,
+        "cdc20_core_rmsd_A": 0.042388640570407476,
+        "native_atom_contact_fraction": 0.0,
+        "site549_sidechain_min_A": -0.008458926142253631,
+        "variant549_to_291_sidechain_min_A": -0.20212279006293699,
+        "temperature_K": 0.20145554561219114,
+        "potential_kj_mol": -35.186291246674955
+      },
+      "site549_contact_occupancy": {
+        "4.0": 0.0,
+        "4.5": 0.0,
+        "5.0": 0.018633540372670808
+      }
+    }
+  ],
+  "groups": [
+    {
+      "reference": "V_seed1",
+      "pair": "VV",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        1.3108984740647172,
+        1.3399478973606855
+      ],
+      "contact_fraction_mean_range": [
+        0.8740510697032436,
+        0.8997584541062802
+      ],
+      "native_contact_counts": [
+        36
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.0
+        ],
+        "4.5": [
+          0.0,
+          0.0
+        ],
+        "5.0": [
+          0.0,
+          0.0
+        ]
+      },
+      "variant549_to_291_min_A": 40.01872168824452
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "VN",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        0.7823039412951459,
+        0.816672276914721
+      ],
+      "contact_fraction_mean_range": [
+        0.7705314009661836,
+        0.7939958592132506
+      ],
+      "native_contact_counts": [
+        36
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.0
+        ],
+        "4.5": [
+          0.0,
+          0.0
+        ],
+        "5.0": [
+          0.0,
+          0.0
+        ]
+      },
+      "variant549_to_291_min_A": 39.919421257542304
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NV",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        0.8131638339834986,
+        0.9086143520051352
+      ],
+      "contact_fraction_mean_range": [
+        0.7691511387163561,
+        0.9018288474810213
+      ],
+      "native_contact_counts": [
+        36
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.0
+        ],
+        "4.5": [
+          0.043478260869565216,
+          0.049689440993788817
+        ],
+        "5.0": [
+          0.14906832298136646,
+          0.17391304347826086
+        ]
+      },
+      "variant549_to_291_min_A": 39.52467230379564
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NN",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        0.968774562495486,
+        1.0878768530882197
+      ],
+      "contact_fraction_mean_range": [
+        0.9230503795721187,
+        0.935127674258109
+      ],
+      "native_contact_counts": [
+        36
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.11801242236024845
+        ],
+        "4.5": [
+          0.037267080745341616,
+          0.32919254658385094
+        ],
+        "5.0": [
+          0.2236024844720497,
+          0.5714285714285714
+        ]
+      },
+      "variant549_to_291_min_A": 39.73390810672509
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VV",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        0.9543143826486117,
+        1.011316357968225
+      ],
+      "contact_fraction_mean_range": [
+        0.9593685300207039,
+        0.9746376811594203
+      ],
+      "native_contact_counts": [
+        48
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.0
+        ],
+        "4.5": [
+          0.0,
+          0.0
+        ],
+        "5.0": [
+          0.0,
+          0.0
+        ]
+      },
+      "variant549_to_291_min_A": 39.95628344819386
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VN",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        0.9331537255291241,
+        0.942996817500864
+      ],
+      "contact_fraction_mean_range": [
+        0.9668737060041408,
+        0.9734730848861284
+      ],
+      "native_contact_counts": [
+        48
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.0
+        ],
+        "4.5": [
+          0.0,
+          0.0
+        ],
+        "5.0": [
+          0.0,
+          0.0
+        ]
+      },
+      "variant549_to_291_min_A": 39.345953107842014
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NV",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        0.9160773404565177,
+        0.9621071635522451
+      ],
+      "contact_fraction_mean_range": [
+        0.9420289855072463,
+        0.9676501035196687
+      ],
+      "native_contact_counts": [
+        48
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.031055900621118012
+        ],
+        "4.5": [
+          0.012422360248447204,
+          0.08695652173913043
+        ],
+        "5.0": [
+          0.11801242236024845,
+          0.22981366459627328
+        ]
+      },
+      "variant549_to_291_min_A": 39.48386698947061
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NN",
+      "trajectories": 2,
+      "dbox_median_A_range": [
+        0.9950193937908803,
+        1.09972053390613
+      ],
+      "contact_fraction_mean_range": [
+        0.9525103519668737,
+        0.9565217391304348
+      ],
+      "native_contact_counts": [
+        48
+      ],
+      "site549_contact_occupancy_range": {
+        "4.0": [
+          0.0,
+          0.024844720496894408
+        ],
+        "4.5": [
+          0.0,
+          0.08695652173913043
+        ],
+        "5.0": [
+          0.018633540372670808,
+          0.2670807453416149
+        ]
+      },
+      "variant549_to_291_min_A": 38.651942179209755
+    }
+  ],
+  "directional_contrasts": [
+    {
+      "reference": "V_seed1",
+      "seed": 1101,
+      "comparison": "VN minus VV",
+      "dbox_median_delta_A": -0.5232756204459645,
+      "retained_contact_mean_delta": -0.10576259489302964
+    },
+    {
+      "reference": "V_seed1",
+      "seed": 1101,
+      "comparison": "NV minus NN",
+      "dbox_median_delta_A": -0.2747130191047211,
+      "retained_contact_mean_delta": -0.02122153209109734
+    },
+    {
+      "reference": "V_seed1",
+      "seed": 2202,
+      "comparison": "VN minus VV",
+      "dbox_median_delta_A": -0.5285945327695712,
+      "retained_contact_mean_delta": -0.10351966873706009
+    },
+    {
+      "reference": "V_seed1",
+      "seed": 2202,
+      "comparison": "NV minus NN",
+      "dbox_median_delta_A": -0.06016021049035081,
+      "retained_contact_mean_delta": -0.16597653554175296
+    },
+    {
+      "reference": "N_seed1",
+      "seed": 1101,
+      "comparison": "VN minus VV",
+      "dbox_median_delta_A": -0.011317565147747732,
+      "retained_contact_mean_delta": 0.007505175983436918
+    },
+    {
+      "reference": "N_seed1",
+      "seed": 1101,
+      "comparison": "NV minus NN",
+      "dbox_median_delta_A": -0.03291223023863521,
+      "retained_contact_mean_delta": -0.010481366459627384
+    },
+    {
+      "reference": "N_seed1",
+      "seed": 2202,
+      "comparison": "VN minus VV",
+      "dbox_median_delta_A": -0.07816263243910082,
+      "retained_contact_mean_delta": -0.0011645962732919068
+    },
+    {
+      "reference": "N_seed1",
+      "seed": 2202,
+      "comparison": "NV minus NN",
+      "dbox_median_delta_A": -0.18364319344961233,
+      "retained_contact_mean_delta": 0.011128364389233925
+    }
+  ],
+  "provenance": [
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed1101/production",
+      "sha256": {
+        "run.json": "77b01875a6866b350e49e1d4cfb04d3c642ba3d16fb7305eb277f0ff2e185132",
+        "geometry.csv": "caf5565558c711fd4025816660c9cc1463918cd925ca28b27459b22e2038801a",
+        "final_state.xml": "878d8bf51626da9809f12a2dee68642b51c55d746461e298bbee04afd54e41b8"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/VV",
+      "prepared_file_sha256": {
+        "prepared.json": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+        "atom_map.json": "92865b7e8f28c6a0df9ff2102badca48067cdffd6abd3cb9e0a3740c2f20086a",
+        "solvated.pdb": "3fbe42f9b67e5c7e5571315732d75064aa37bf8bd3f84718ff277ec986167b1e"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed2202/production",
+      "sha256": {
+        "run.json": "2d5ffa645e4282872e5b505f8e8364ec1ea64ba2223cc7a2508b537f3fc27b70",
+        "geometry.csv": "1591ad2c44d3ba6b0f10e444043c4234be307078dd7e03b410ff4933498a6d9c",
+        "final_state.xml": "477d1e689dd21117a448b0d7c8102f44047344432fee18d1e4f1bc35c3eace41"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/VV",
+      "prepared_file_sha256": {
+        "prepared.json": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+        "atom_map.json": "92865b7e8f28c6a0df9ff2102badca48067cdffd6abd3cb9e0a3740c2f20086a",
+        "solvated.pdb": "3fbe42f9b67e5c7e5571315732d75064aa37bf8bd3f84718ff277ec986167b1e"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/VN/seed1101/production",
+      "sha256": {
+        "run.json": "d921c029ac4d403f4c9559ecd38f49a635ddabdd70cbb0d36febc19b5417eb5b",
+        "geometry.csv": "447f570d78e21ac059ae4e24334baff111184aa7f9da7a301ee50d1b7f40ad98",
+        "final_state.xml": "83409fcdd77471b926c10ef053d05bec14264b01959b853bfda32651ea872498"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/VN",
+      "prepared_file_sha256": {
+        "prepared.json": "e0d21cf42931b0f739234955eb206c02fc14b9d57c372e54145fb3399608d25c",
+        "atom_map.json": "c3c3624259127b44d4214d778627b106742e1581ce3f263bf61cb0e35e05d836",
+        "solvated.pdb": "8356bb3f1b8a74346646dc2f0fefedeefeda5e6f76460e7ff4b1930f8ee31898"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/VN/seed2202/production",
+      "sha256": {
+        "run.json": "66cc572c7fc9bd2ac5937666af16250fa5fc139d7384aaee731884923b927af0",
+        "geometry.csv": "adf0ac5927db8f345d0a6cd964c2c15d834b29171818c63abc1f84302f03f316",
+        "final_state.xml": "a3f8b0169cf90e7c0ed239725c6a4d90a18e01405336672a2d3512ead37b7547"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/VN",
+      "prepared_file_sha256": {
+        "prepared.json": "e0d21cf42931b0f739234955eb206c02fc14b9d57c372e54145fb3399608d25c",
+        "atom_map.json": "c3c3624259127b44d4214d778627b106742e1581ce3f263bf61cb0e35e05d836",
+        "solvated.pdb": "8356bb3f1b8a74346646dc2f0fefedeefeda5e6f76460e7ff4b1930f8ee31898"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/NV/seed1101/production",
+      "sha256": {
+        "run.json": "44035c9889eb7be6846905994be0b1fd22cefcf26bb7b2ff30120c405c679c3d",
+        "geometry.csv": "15fe64e123cc44bf7fc9b9960250f26ed6b2791ab2c4af0d5fe33d959d13a2ae",
+        "final_state.xml": "bbd8655277c5d0679f21b56cb6dcb8f93841a3633507505457356b3a5f854cd8"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/NV",
+      "prepared_file_sha256": {
+        "prepared.json": "1458f150c585517797d9d0e3710d5f7fad1ca2e873183d37fa9eb62c778ce626",
+        "atom_map.json": "9c10c1b7450c6f4e57a9170d3ab02a57f618b660558bddd9067090e8fba301f6",
+        "solvated.pdb": "999768d8cd7faf381d9eeb9d3332eaf2537a6f36a999cd3a50dd23400716fcfc"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/NV/seed2202/production",
+      "sha256": {
+        "run.json": "5040da47c09c46c9f0325b8ae6175daf02c70c188eb7edb9685dc9286ceddaf9",
+        "geometry.csv": "8a8ffbc94b9bb5a9705a9f99c1987417b6c264716fc1fcbc256b1b8ecd5e22fb",
+        "final_state.xml": "2610da7b87dbf3ac5db31b7e8c2b5ad2c062889332cea7f08d8b5e25eaef8010"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/NV",
+      "prepared_file_sha256": {
+        "prepared.json": "1458f150c585517797d9d0e3710d5f7fad1ca2e873183d37fa9eb62c778ce626",
+        "atom_map.json": "9c10c1b7450c6f4e57a9170d3ab02a57f618b660558bddd9067090e8fba301f6",
+        "solvated.pdb": "999768d8cd7faf381d9eeb9d3332eaf2537a6f36a999cd3a50dd23400716fcfc"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/NN/seed1101/production",
+      "sha256": {
+        "run.json": "cc58a895fdc2da71eb57b66a28e905821d9e861ed96e09ec67ebc55bb9f9ff30",
+        "geometry.csv": "e919d18777c12e60489f740ab4ccb6c36a9071430c59116d888c33637ababd46",
+        "final_state.xml": "299451e326d2148d1fec9ec77552d34336b91ad401255fd7e7c8f88252db9bb1"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/NN",
+      "prepared_file_sha256": {
+        "prepared.json": "1856e66ea858c40cecdbe2867ceae8ba59ee53fc38479a0623a1b7a07c2d3dd9",
+        "atom_map.json": "768707d8b321e35dca61719b83cc8f3a4155d46a62acc8332590e3969dd83d9b",
+        "solvated.pdb": "8a8d2961e9f741ac8635c4951cb55d4a20349a2e5431d10271c452b6e4c60d7f"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/V_seed1/NN/seed2202/production",
+      "sha256": {
+        "run.json": "bdeeee457ae84f3c8d9a9ea196e9f70185516d8892b6eba57617f21d25c37eb8",
+        "geometry.csv": "b03bbc355ce111ec00da91e9fa834c97d73fb58eb1def1945f3c843607a10635",
+        "final_state.xml": "e87b9d933ad8b92f7274b193e06723b5d5c0eeea3e655efa61351628eb84d5b3"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/V_seed1/NN",
+      "prepared_file_sha256": {
+        "prepared.json": "1856e66ea858c40cecdbe2867ceae8ba59ee53fc38479a0623a1b7a07c2d3dd9",
+        "atom_map.json": "768707d8b321e35dca61719b83cc8f3a4155d46a62acc8332590e3969dd83d9b",
+        "solvated.pdb": "8a8d2961e9f741ac8635c4951cb55d4a20349a2e5431d10271c452b6e4c60d7f"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/VV/seed1101/production",
+      "sha256": {
+        "run.json": "52a08064775a4786365d0cf6c4de1e9d754fe5a354ebcbc28d5ec2fc643fc0f7",
+        "geometry.csv": "ab366a883089697b9ce085afd8fbdd5107a13d2a7cf5a15df40a585c79231106",
+        "final_state.xml": "82a11c4ca00c46301622958bc0e460031b3d72ba02173d6dd8152a99e6a98304"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/VV",
+      "prepared_file_sha256": {
+        "prepared.json": "ef8919cca7270a2476efcd7009a4d4efef5064a09008de73848202e65fcfc4d1",
+        "atom_map.json": "27901b3fe2f86510fdac41c4eddf0b7d22a99247869ab1446de706ef943d1dc6",
+        "solvated.pdb": "0b4c6ad6e0f7a7b6a0229db02cb165c34fb454ca94febfc39c2cc8fd4832f6d7"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/VV/seed2202/production",
+      "sha256": {
+        "run.json": "446232ba9becf66670857a34971cffad13ed3fcdce561cba2959ef0924ddc52d",
+        "geometry.csv": "a152bb7ec0e585d10ede8f8e8fab834638ef4b0ace5cb99355f8534854e4454a",
+        "final_state.xml": "5aeca16779a413ba6159a057e42f8d9de28d02401888140154028376b3609592"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/VV",
+      "prepared_file_sha256": {
+        "prepared.json": "ef8919cca7270a2476efcd7009a4d4efef5064a09008de73848202e65fcfc4d1",
+        "atom_map.json": "27901b3fe2f86510fdac41c4eddf0b7d22a99247869ab1446de706ef943d1dc6",
+        "solvated.pdb": "0b4c6ad6e0f7a7b6a0229db02cb165c34fb454ca94febfc39c2cc8fd4832f6d7"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/VN/seed1101/production",
+      "sha256": {
+        "run.json": "c4620eaa4f1f7fa682ecfef2e11049521475a6a61b8763cc664b331be7786a68",
+        "geometry.csv": "47591e339177c15cb7a9a6a8ebeb95aac52dd31786f0aed14db4eba23a028917",
+        "final_state.xml": "6743a282f96a80869dddec477a7d28496da1eac0731dd9e609bcf9846670f4e3"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/VN",
+      "prepared_file_sha256": {
+        "prepared.json": "ff1f440de883af955189900b5ef77c9a10f9b460bdcc2fecf477095ff1dcb097",
+        "atom_map.json": "7072f32e867f9d1b011f771bfa6f41f094caa8b05e9c039427302f0e785be868",
+        "solvated.pdb": "484b10512d97ede6c70c4af1d4a5a0d1b0e7506c1aa7a37262e7f9954727b60e"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/VN/seed2202/production",
+      "sha256": {
+        "run.json": "675697782d97552217a3845044e02621f4dc23bebbb3793644e150d74cd049fa",
+        "geometry.csv": "52320c8b8486153a1b7b4932a51e45c373ce5993cab28f2614f171a35ef5493d",
+        "final_state.xml": "c0e09d8a080cb2be8375c8d1a88ee843240920ccbdef2c4ab2eca77467c5fcd4"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/VN",
+      "prepared_file_sha256": {
+        "prepared.json": "ff1f440de883af955189900b5ef77c9a10f9b460bdcc2fecf477095ff1dcb097",
+        "atom_map.json": "7072f32e867f9d1b011f771bfa6f41f094caa8b05e9c039427302f0e785be868",
+        "solvated.pdb": "484b10512d97ede6c70c4af1d4a5a0d1b0e7506c1aa7a37262e7f9954727b60e"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/NV/seed1101/production",
+      "sha256": {
+        "run.json": "daee546f2888b162af8ea54312f9d9dad916c9868fb55615f96c3ac0e679cb8c",
+        "geometry.csv": "1ae67d697933768f9a739b4ce0923d3ce81352f11d122dd44c987039e1770bec",
+        "final_state.xml": "b0015c2804b477b2b138b29270a2052333a04b14c8552616b51e7b9a92d8f2bd"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/NV",
+      "prepared_file_sha256": {
+        "prepared.json": "ab8db2ebf8589e12f1629eb1313c27ae981ed272952a06fc793ee5a547c52ec1",
+        "atom_map.json": "222c412ab7ee8e5f16dd18acce4b6299ac7fb552cd2f3f533eb42a952e175a13",
+        "solvated.pdb": "182c162df0a2111e06d3a576491d8a373cadc0177b9e559dbcebd90ab7185eaa"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/NV/seed2202/production",
+      "sha256": {
+        "run.json": "9b253b2b0210fda4585f037f7658a370623427ea80cb07f3f29a2431a54caa0c",
+        "geometry.csv": "182553c0c5142d595e2460c25fc30a45aaaab4afd82be0ca63ebbb8ecb38ec2e",
+        "final_state.xml": "7d14a339ba6958a0486b97d0e46a5791640712299b1f54d36e5c5238a4f4d5b6"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/NV",
+      "prepared_file_sha256": {
+        "prepared.json": "ab8db2ebf8589e12f1629eb1313c27ae981ed272952a06fc793ee5a547c52ec1",
+        "atom_map.json": "222c412ab7ee8e5f16dd18acce4b6299ac7fb552cd2f3f533eb42a952e175a13",
+        "solvated.pdb": "182c162df0a2111e06d3a576491d8a373cadc0177b9e559dbcebd90ab7185eaa"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/NN/seed1101/production",
+      "sha256": {
+        "run.json": "2ebc70c23eb3081d8f3bd26e2ca31df7f0f9e2987896ffaa0c446e1a0f64fc25",
+        "geometry.csv": "35bd5700a18591a2cf15aec74a705ccc0d16639065e589f0469cea33f017c237",
+        "final_state.xml": "a2f78f33bac4d60075d59ec5c0431dd6037377af82e60dcd592c5b155c0654b4"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/NN",
+      "prepared_file_sha256": {
+        "prepared.json": "7d4b28dbf93c7659bbf14482ade560d085eb64c813740a08fcfe324599883a0a",
+        "atom_map.json": "da01e8bec7f9d9e4d2a7246ea7a0044e77f92ddf8c52a151f42a1b937e20b452",
+        "solvated.pdb": "876eff5b7e6d81019ef7a9ecadc26aee935fee05792953f1ee7b46e826534ef2"
+      }
+    },
+    {
+      "run_home_relative": "APC-Emi-revision/work/md_runs/N_seed1/NN/seed2202/production",
+      "sha256": {
+        "run.json": "cd87ec997d0f22d760b3aad46ebf1e4a6b1c7dd668ab1bd338a1b61be8d9d9d7",
+        "geometry.csv": "0b389bb6aefffa6f90d05b4246c060a1bdd977b55ed4f686bc33c7961dd0c0cc",
+        "final_state.xml": "4ffb9341d8a0379ae6869daac2652e1ccb7147188b0bb9295e663df6a0a77ea3"
+      },
+      "prepared_home_relative": "APC-Emi-revision/work/md_prepared/N_seed1/NN",
+      "prepared_file_sha256": {
+        "prepared.json": "7d4b28dbf93c7659bbf14482ade560d085eb64c813740a08fcfe324599883a0a",
+        "atom_map.json": "da01e8bec7f9d9e4d2a7246ea7a0044e77f92ddf8c52a151f42a1b937e20b452",
+        "solvated.pdb": "876eff5b7e6d81019ef7a9ecadc26aee935fee05792953f1ee7b46e826534ef2"
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.12.2",
+    "numpy": "2.5.5"
+  },
+  "limits": [
+    "No affinity, inhibitory-function, equivalence or convergence claim.",
+    "Two short velocity repeats per start; all frames correlated and no framewise significance tests.",
+    "RMSD is relative to each prepared start after Cdc20 alignment, not relative to5G04.",
+    "Native atom contacts differ between systems; fractional contact retention is not binding energy.",
+    "Endpoint check verifies file/metric consistency using the same geometry implementation, not independent validation.",
+    "No V590M/ZBR, Anapc10 or completeAPC/C examined."
+  ]
+}

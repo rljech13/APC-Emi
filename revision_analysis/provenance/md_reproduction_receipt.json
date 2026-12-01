@@ -1,0 +1,11 @@
+{
+  "endpoint_checks": 16,
+  "numerical_comparison_to_original": {
+    "trajectories": true,
+    "groups": true,
+    "directional_contrasts": true,
+    "analysis_window_ps": true
+  },
+  "maximum_endpoint_metric_difference": 0.0,
+  "scope": "Same saved endpoints and geometry implementation; no simulation rerun or independent functional validation."
+}

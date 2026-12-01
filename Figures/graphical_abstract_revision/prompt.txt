@@ -1,0 +1,11 @@
+Edit target: the attached EXISTING scientific graphical abstract, 960x540, for a journal manuscript. This is a text-localization/copy-edit task. Make the following four changes to the LEFT TEXT COLUMN ONLY. Preserve the entire RIGHT diagram, all lizard silhouettes, molecular surface renderings, labels, arrows, question mark, red cross, dashed divider, and bottom approximate-equality schematic unchanged. Preserve the white background and overall layout, color palette, panel size and aspect ratio. Do not regenerate, reinterpret, or invent molecular structures or scientific data. Keep readable black sans-serif text around the same size; bold the short labels, italicize scientific taxon names. Keep all text within the left column, approximately x=35 to 315, with four well-separated blocks at the existing y positions. Text must read EXACTLY as follows, with line wrapping allowed:
+
+Background: Emi2 inhibits APC/C and maintains metaphase II arrest.
+
+Hypothesis: Incompatibility between parental Emi2 and APC/C could weaken meiotic arrest in hybrids.
+
+Objects: Sexual parental taxa: Darevskia valentini, D. r. nairensis and D. mixta. Reciprocal modelling used the first two taxa.
+
+Results: The assessed models did not reveal a direct-contact mismatch between the examined parental variants. Functional effects remain unresolved.
+
+Important invariants: All original RIGHT-HAND scientific illustrations and their placement are to be retained; change only the left-hand text. No extra symbols, decorative graphics, headings or claims. Remove the old words 'Bisexual', 'no effect', and the old overbroad interpretation from the left-hand text. Use British English.

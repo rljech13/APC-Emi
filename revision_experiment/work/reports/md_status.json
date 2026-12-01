@@ -1,0 +1,10 @@
+{
+  "completed_trajectories": 16,
+  "planned_trajectories": 16,
+  "failed_or_incomplete": [],
+  "benchmarks_excluded_from_science": 16,
+  "ready_for_manuscript_review": true,
+  "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+  "no_framewise_significance_tests": true,
+  "no_functional_equivalence_claim": true
+}

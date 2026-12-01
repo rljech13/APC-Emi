@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "study_id": "apc-emi2-revision-s1",
+  "question": "Do mixed parental variants show a reproducible local structural or calculated energetic penalty at the recovered Emi2 D-box-Cdc20 interface?",
+  "source_audit": {
+    "relative_path": "memory/objects/sha256/a8/a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a.json",
+    "sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a"
+  },
+  "fasta": {
+    "V": "Fasta/AF3_inputs/AF3_S1_Dbox_Emi2Dval_APCDval.fasta",
+    "N": "Fasta/AF3_inputs/AF3_S1_Dbox_Emi2Dnai_APCDnai.fasta"
+  },
+  "sequence_sha256": {
+    "A_V": "c0ab854c5671dee1b8eb0a930a6e7ed46715d0dff49e16d720383fa4dd0dd17f",
+    "A_N": "83a4f809a32d0dcce4697930ac4a723f2ed7b10297d63ba12716ce8ff93ac4be",
+    "B_V": "d2559b10e08e3ca73f8d4451a4f4f38a0e2de8816e9d1e22a339bb61f8b9e4d8",
+    "B_N": "0eadf791d82e732b4d11a44d7ca35546f1e26b3d6dd3da4d39844d6c92c262df",
+    "C_V": "27aade6e1288a62d3eb61f55024469660b78e8b9a5eb53770da049af4bdb78ca",
+    "C_N": "27aade6e1288a62d3eb61f55024469660b78e8b9a5eb53770da049af4bdb78ca"
+  },
+  "sites": [
+    {"chain": "A", "local": 15, "native": 549, "V": "F", "N": "I"},
+    {"chain": "A", "local": 56, "native": 590, "V": "V", "N": "M"},
+    {"chain": "B", "local": 291, "native": 291, "V": "V", "N": "I"}
+  ],
+  "selection": {"screen": "S1", "parental_only": true, "seeds": [1, 2, 3], "sample": 0},
+  "foldx": {
+    "runs": 5,
+    "pH": 7.0,
+    "ion_strength_M": 0.15,
+    "temperature_K": 298.15,
+    "profiles": ["full", "dbox"],
+    "full_zinc_policy": "block_if_coordination_geometry_fails",
+    "zinc_ligand_distance_A": [1.9, 2.9],
+    "zinc_ligand_search_A": 3.2,
+    "expected_zinc_count": 2,
+    "controls": ["L551A"],
+    "control_status": "local computational sensitivity control; not a measured Darevskia binding effect"
+  },
+  "md": {
+    "profile": "dbox",
+    "emi2_native_range": [535, 560],
+    "cdc20_native_range": [117, 454],
+    "cdc20_boundary_basis": "Human WD40 construct start161 maps to Darevskia117 using the full deposited 5G04 entity14 sequence; retain full C terminus454. The first resolved core residue168 maps to124. Verify domain_boundary.json.",
+    "excluded_emi2_variant": "V590M",
+    "peptide_caps": ["ACE", "NME"],
+    "cdc20_n_cap": "ACE",
+    "forcefields": ["amber14-all.xml", "amber14/tip3pfb.xml"],
+    "water_model": "tip3p",
+    "temperature_K": 300.0,
+    "pressure_bar": 1.0,
+    "ionic_strength_M": 0.15,
+    "padding_nm": 1.0,
+    "nonbonded_cutoff_nm": 1.0,
+    "timestep_fs": 2.0,
+    "friction_per_ps": 1.0,
+    "hydrogen_seed": 701,
+    "preparation_seed": 700,
+    "equilibration_ps": 200.0,
+    "restrained_fraction": 0.5,
+    "equilibration_restraint_kj_mol_nm2": 250.0,
+    "equilibration_restraint_expression": "0.5*equil_k*periodicdistance(x,y,z,x0,y0,z0)^2",
+    "production_ns": 2.0,
+    "velocity_seeds": [1101, 2202],
+    "queue_wall_hours": 72.0,
+    "reference_ids": ["V_seed1", "N_seed1"],
+    "report_interval_ps": 10.0,
+    "analysis_discard_fraction": 0.2,
+    "alignment_cdc20_ca_range": [126, 428],
+    "dbox_native_range": [548, 551],
+    "native_contact_cutoff_A": 4.0,
+    "retained_contact_cutoff_A": 5.0,
+    "sidechain_cutoffs_A": [4.0, 4.5, 5.0],
+    "max_temperature_K": 500.0,
+    "precision": "mixed",
+    "claim_scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+  }
+}

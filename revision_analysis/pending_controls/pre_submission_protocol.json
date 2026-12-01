@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-01",
+  "registered_before_submission": true,
+  "Zn_pilot_original_pack_sha256": "9625bfa239f410888e94227bba41ab81b4e23a4132b32dd6c2ca352a436471ce",
+  "questions": [
+    "Effect of explicit Zn on the same S2b parental construct in matched current-server jobs.",
+    "Recovery of known human EMI1–APC2/APC11 local arrangement and metal sites."
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "samples_per_job": 5,
+  "conditions": [
+    "Dval/Dval Zn0",
+    "Dval/Dval Zn5",
+    "human EMI1/APC2/APC11 Zn5"
+  ],
+  "expected_models": 45,
+  "templates": "Enabled identically in protein entities; no imposed coordinates. Human control is reconstruction, not independent biological validation.",
+  "reference": {
+    "9GAW_file_sha256": "3fc7226403a84a84facd52a02f8dc8625b5592550134a96f236470b17c38afa5",
+    "human_chains": {
+      "EMI1": "S",
+      "APC2": "N",
+      "APC11": "C"
+    },
+    "EMI1_Zn_ligands_full": [
+      [
+        378,
+        381,
+        396,
+        401
+      ],
+      [
+        406,
+        409,
+        414
+      ]
+    ],
+    "APC11_Zn_ligands_full": [
+      [
+        23,
+        26,
+        56,
+        59
+      ],
+      [
+        34,
+        37,
+        44,
+        58
+      ],
+      [
+        51,
+        53,
+        73,
+        76
+      ]
+    ],
+    "APC2_Zn_site_excluded": "Cys221/224/231/233 is outside both truncated APC2 constructs."
+  },
+  "human_primary_metrics": {
+    "APC2_common_fit": "one rigid fit of common C-alpha atoms in APC2 residues400–822; all chains transformed together",
+    "EMI1_ZBR_pose_CA_residues": [
+      378,
+      414
+    ],
+    "EMI1_ZBR_pose_CA_RMSD_max_A": 5.0,
+    "APC11_pose_CA_residues": [
+      20,
+      76
+    ],
+    "APC11_pose_CA_RMSD_max_A": 5.0,
+    "EMI1_ZBR_local_fit_CA_RMSD_max_A": 3.0,
+    "Zn_count": 5,
+    "metal_requirement": "Five distinct Zn ions assigned to the two EMI1 and three APC11 expected sites. All retained reference donor atoms within3.0A; contacts<1.5A flagged as invalid; report all donor distances and ligand identities. The three-donor second EMI1 site is judged against its observed protein ligands, not an invented fourth donor.",
+    "joint_pass": "All pose and metal criteria simultaneously; technical descriptive thresholds, not calibrated affinity criteria."
+  },
+  "human_repeatability_gate": "At least3/5joint passes in at least2/3input seeds, retaining all failures.",
+  "Dval_metrics": [
+    "Emi2 ZBR local backbone fit to2RT9 with explicit sequence mapping",
+    "Cys/His ligand identity and distances for two ZBR and three APC11 candidate sites",
+    "Emi2 variable590 sidechain/whole-residue distance to APC2/APC11",
+    "pair_ipTM, PAE, pLDDT and severe overlap flags for every model"
+  ],
+  "matched_design": "Compare current Zn0/Zn5 together. Do not pool historical no-Zn structures with new server outputs or attribute all old/new differences to Zn.",
+  "extension_exit_rule": "Run other three parental pairings withZn5 only if human joint gate passes and DvalZn5 shows the intended five metal sites in at least3/5models in at least2/3seeds. Otherwise stop expansion and diagnose geometry/context.",
+  "H4_control": {
+    "source_sha256": "f1d23741653b862e67a234ee4cf412284cf00afa4813b770bdad97cf335c4193",
+    "jobs": 3,
+    "model_count": 15,
+    "composition": "H3 + full human APC16, with10-aaHsl1",
+    "rationale": "Preplanned conditional assembly control after failed H3; not a native Emi2 allele comparison.",
+    "criteria": "Unchanged APC10 pilot protocol: D-boxRMSD<=2A, APC10poseRMSD<=5A, >=4/8reference contacts at4A; >=3/5passes in>=2/3seeds.",
+    "after_failure": "Stop scaffold expansion; retain unresolved native interfaces as an explicit scoped result."
+  },
+  "no_affinity_or_equivalence_claim": true,
+  "combined_upload_sha256": "3b0c55e938c88b7fab165a92f52b4b1efaaa6dbe6fe5a7a38850450edc146546"
+}

@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "plot_pairings.py": "5b1e507363358187ffa36ee08099085a45861516cf7cc95388430fa9a9ad6add",
+    "iptm_plot_points.json": "ea6039cd129a24270ad7d987620c8a62de3063af5d421a48dbf245baacb5a0c7"
+  },
+  "plotted_metric_values": 180,
+  "unique_models": 120,
+  "models_per_panel": 60,
+  "vertical_jitter": false,
+  "horizontal_offsets": "deterministic seed and sample offsets",
+  "matplotlib": "3.11.2",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "outputs": {
+    "Figure_R2_7_ipTM.svg": "a7bd1c69456b20137cc7934144aaf63c5821759ae4ce07bf5fbbee5c61ac3d3f",
+    "Figure_R2_7_ipTM.png": "06dfd849ef041c3c85cd01c36881740df269a2722aeff764b072daf3cb2a4dc2",
+    "Figure_R2_7_ipTM.pdf": "6062ba355cc8c46f9dfdadd94cff5a38b9f5d16d457f11043948b62d9a420bff"
+  }
+}

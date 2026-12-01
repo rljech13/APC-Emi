@@ -62,3 +62,7 @@ Fasta/Models/Emi2_*aligned*.pdb
 Fasta/Models/Emi2_*full*.pdb
 Fasta/Models/Emi2_*fromFullAF3*.pdb
 Fasta/Models/Emi2_*_model.cif
+
+# Public revision data are versioned release assets, not Git blobs.
+revision_data/
+.venv-revision/

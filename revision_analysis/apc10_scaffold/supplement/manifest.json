@@ -1,0 +1,21 @@
+{
+  "script_sha256": "34da88896fab15635223597570069495c4e6ef49e608030ac922b9989b45fc99",
+  "inputs": [
+    {
+      "path": "apc10_scaffold/analysis/pilot_per_model.csv",
+      "sha256": "e9181660a13577701970fe675390abaea5b0225d6f162bb457ff91fa20307060"
+    },
+    {
+      "path": "apc10_scaffold/peptide_context/analysis/per_model.csv",
+      "sha256": "dd607b4207fda1c6e0ea05ae6ee16607cd03df7482e95003f997cdb108f56a10"
+    }
+  ],
+  "rows": 90,
+  "conditions": 6,
+  "criteria_checked_against_stored_calls": true,
+  "software": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  }
+}

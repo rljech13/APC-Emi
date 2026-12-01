@@ -1,0 +1,2743 @@
+{
+  "reference_relative": "AF3_results_S1/ref/5g04.cif",
+  "reference_sha256": "b90a3ccecd6cb8485511fbcffd9037a00a37c304f4a0e51eb0285d84ae2c3b3e",
+  "reference_chain": "R",
+  "reference_entity": "14",
+  "alignment_sequence": "full deposited polymer sequence, not just resolved residues",
+  "human_sequence_sha256": "bad437a417a184a712dc35dd65c7178f5671e77cc8a22b2f2c547b14e215d08a",
+  "alignment_settings": {
+    "mode": "global",
+    "match": 2,
+    "mismatch": -1,
+    "gap_open": -10,
+    "gap_extend": -0.5
+  },
+  "mapping": [
+    {
+      "5g04_native": 43,
+      "darevskia_native": 1,
+      "reference_aa": "M",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 44,
+      "darevskia_native": 2,
+      "reference_aa": "R",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 45,
+      "darevskia_native": 3,
+      "reference_aa": "A",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 46,
+      "darevskia_native": 4,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 47,
+      "darevskia_native": 5,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 48,
+      "darevskia_native": 6,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 49,
+      "darevskia_native": 7,
+      "reference_aa": "S",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 50,
+      "darevskia_native": 8,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 51,
+      "darevskia_native": 9,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 52,
+      "darevskia_native": 10,
+      "reference_aa": "A",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 53,
+      "darevskia_native": 11,
+      "reference_aa": "G",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 54,
+      "darevskia_native": 12,
+      "reference_aa": "R",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 55,
+      "darevskia_native": 13,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 56,
+      "darevskia_native": 14,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 57,
+      "darevskia_native": 15,
+      "reference_aa": "G",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 58,
+      "darevskia_native": 16,
+      "reference_aa": "R",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 59,
+      "darevskia_native": 17,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 60,
+      "darevskia_native": 18,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 61,
+      "darevskia_native": 19,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 62,
+      "darevskia_native": 20,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 63,
+      "darevskia_native": 21,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 64,
+      "darevskia_native": 22,
+      "reference_aa": "S",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 65,
+      "darevskia_native": 23,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 66,
+      "darevskia_native": 24,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 67,
+      "darevskia_native": 25,
+      "reference_aa": "V",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 68,
+      "darevskia_native": 26,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 69,
+      "darevskia_native": 27,
+      "reference_aa": "T",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 70,
+      "darevskia_native": 28,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 71,
+      "darevskia_native": 29,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 72,
+      "darevskia_native": 30,
+      "reference_aa": "S",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 73,
+      "darevskia_native": 31,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 74,
+      "darevskia_native": 32,
+      "reference_aa": "P",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 75,
+      "darevskia_native": 33,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 76,
+      "darevskia_native": 34,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 77,
+      "darevskia_native": 35,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 78,
+      "darevskia_native": 36,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 79,
+      "darevskia_native": 37,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 80,
+      "darevskia_native": 38,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 81,
+      "darevskia_native": 39,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 82,
+      "darevskia_native": 40,
+      "reference_aa": "H",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 83,
+      "darevskia_native": 41,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 84,
+      "darevskia_native": 42,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 85,
+      "darevskia_native": 43,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 86,
+      "darevskia_native": 44,
+      "reference_aa": "A",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 87,
+      "darevskia_native": 45,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 88,
+      "darevskia_native": 46,
+      "reference_aa": "M",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 89,
+      "darevskia_native": 47,
+      "reference_aa": "E",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 90,
+      "darevskia_native": 48,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 91,
+      "darevskia_native": 49,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 92,
+      "darevskia_native": 50,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 93,
+      "darevskia_native": 51,
+      "reference_aa": "F",
+      "query_aa": "F"
+    },
+    {
+      "5g04_native": 94,
+      "darevskia_native": 52,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 95,
+      "darevskia_native": 53,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 96,
+      "darevskia_native": 54,
+      "reference_aa": "S",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 97,
+      "darevskia_native": 55,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 98,
+      "darevskia_native": 56,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 101,
+      "darevskia_native": 57,
+      "reference_aa": "P",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 102,
+      "darevskia_native": 58,
+      "reference_aa": "E",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 103,
+      "darevskia_native": 59,
+      "reference_aa": "N",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 104,
+      "darevskia_native": 60,
+      "reference_aa": "S",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 105,
+      "darevskia_native": 61,
+      "reference_aa": "Q",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 106,
+      "darevskia_native": 62,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 107,
+      "darevskia_native": 63,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 108,
+      "darevskia_native": 64,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 109,
+      "darevskia_native": 65,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 110,
+      "darevskia_native": 66,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 111,
+      "darevskia_native": 67,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 112,
+      "darevskia_native": 68,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 113,
+      "darevskia_native": 69,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 114,
+      "darevskia_native": 70,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 115,
+      "darevskia_native": 71,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 116,
+      "darevskia_native": 72,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 117,
+      "darevskia_native": 73,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 118,
+      "darevskia_native": 74,
+      "reference_aa": "L",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 119,
+      "darevskia_native": 75,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 120,
+      "darevskia_native": 76,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 121,
+      "darevskia_native": 77,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 122,
+      "darevskia_native": 78,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 123,
+      "darevskia_native": 79,
+      "reference_aa": "F",
+      "query_aa": "F"
+    },
+    {
+      "5g04_native": 124,
+      "darevskia_native": 80,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 125,
+      "darevskia_native": 81,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 126,
+      "darevskia_native": 82,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 127,
+      "darevskia_native": 83,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 128,
+      "darevskia_native": 84,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 129,
+      "darevskia_native": 85,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 130,
+      "darevskia_native": 86,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 131,
+      "darevskia_native": 87,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 132,
+      "darevskia_native": 88,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 133,
+      "darevskia_native": 89,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 134,
+      "darevskia_native": 90,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 135,
+      "darevskia_native": 91,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 136,
+      "darevskia_native": 92,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 137,
+      "darevskia_native": 93,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 138,
+      "darevskia_native": 94,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 139,
+      "darevskia_native": 95,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 140,
+      "darevskia_native": 96,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 141,
+      "darevskia_native": 97,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 142,
+      "darevskia_native": 98,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 143,
+      "darevskia_native": 99,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 144,
+      "darevskia_native": 100,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 145,
+      "darevskia_native": 101,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 146,
+      "darevskia_native": 102,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 147,
+      "darevskia_native": 103,
+      "reference_aa": "R",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 148,
+      "darevskia_native": 104,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 149,
+      "darevskia_native": 105,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 150,
+      "darevskia_native": 106,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 151,
+      "darevskia_native": 107,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 152,
+      "darevskia_native": 108,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 153,
+      "darevskia_native": 109,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 154,
+      "darevskia_native": 110,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 155,
+      "darevskia_native": 111,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 156,
+      "darevskia_native": 112,
+      "reference_aa": "A",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 157,
+      "darevskia_native": 113,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 158,
+      "darevskia_native": 114,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 159,
+      "darevskia_native": 115,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 160,
+      "darevskia_native": 116,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 161,
+      "darevskia_native": 117,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 162,
+      "darevskia_native": 118,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 163,
+      "darevskia_native": 119,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 164,
+      "darevskia_native": 120,
+      "reference_aa": "T",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 165,
+      "darevskia_native": 121,
+      "reference_aa": "C",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 166,
+      "darevskia_native": 122,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 167,
+      "darevskia_native": 123,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 168,
+      "darevskia_native": 124,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 169,
+      "darevskia_native": 125,
+      "reference_aa": "P",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 170,
+      "darevskia_native": 126,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 171,
+      "darevskia_native": 127,
+      "reference_aa": "L",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 172,
+      "darevskia_native": 128,
+      "reference_aa": "P",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 173,
+      "darevskia_native": 129,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 174,
+      "darevskia_native": 130,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 175,
+      "darevskia_native": 131,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 176,
+      "darevskia_native": 132,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 177,
+      "darevskia_native": 133,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 178,
+      "darevskia_native": 134,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 179,
+      "darevskia_native": 135,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 180,
+      "darevskia_native": 136,
+      "reference_aa": "E",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 181,
+      "darevskia_native": 137,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 182,
+      "darevskia_native": 138,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 183,
+      "darevskia_native": 139,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 184,
+      "darevskia_native": 140,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 185,
+      "darevskia_native": 141,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 186,
+      "darevskia_native": 142,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 187,
+      "darevskia_native": 143,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 188,
+      "darevskia_native": 144,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 189,
+      "darevskia_native": 145,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 190,
+      "darevskia_native": 146,
+      "reference_aa": "V",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 191,
+      "darevskia_native": 147,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 192,
+      "darevskia_native": 148,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 193,
+      "darevskia_native": 149,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 194,
+      "darevskia_native": 150,
+      "reference_aa": "S",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 195,
+      "darevskia_native": 151,
+      "reference_aa": "G",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 196,
+      "darevskia_native": 152,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 197,
+      "darevskia_native": 153,
+      "reference_aa": "V",
+      "query_aa": "F"
+    },
+    {
+      "5g04_native": 198,
+      "darevskia_native": 154,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 199,
+      "darevskia_native": 155,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 200,
+      "darevskia_native": 156,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 201,
+      "darevskia_native": 157,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 202,
+      "darevskia_native": 158,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 203,
+      "darevskia_native": 159,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 204,
+      "darevskia_native": 160,
+      "reference_aa": "N",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 205,
+      "darevskia_native": 161,
+      "reference_aa": "S",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 206,
+      "darevskia_native": 162,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 207,
+      "darevskia_native": 163,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 208,
+      "darevskia_native": 164,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 209,
+      "darevskia_native": 165,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 210,
+      "darevskia_native": 166,
+      "reference_aa": "S",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 211,
+      "darevskia_native": 167,
+      "reference_aa": "A",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 212,
+      "darevskia_native": 168,
+      "reference_aa": "S",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 213,
+      "darevskia_native": 169,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 214,
+      "darevskia_native": 170,
+      "reference_aa": "G",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 215,
+      "darevskia_native": 171,
+      "reference_aa": "D",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 216,
+      "darevskia_native": 172,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 217,
+      "darevskia_native": 173,
+      "reference_aa": "L",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 218,
+      "darevskia_native": 174,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 219,
+      "darevskia_native": 175,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 220,
+      "darevskia_native": 176,
+      "reference_aa": "L",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 221,
+      "darevskia_native": 177,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 222,
+      "darevskia_native": 178,
+      "reference_aa": "M",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 223,
+      "darevskia_native": 179,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 224,
+      "darevskia_native": 180,
+      "reference_aa": "Q",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 225,
+      "darevskia_native": 181,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 226,
+      "darevskia_native": 182,
+      "reference_aa": "G",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 227,
+      "darevskia_native": 183,
+      "reference_aa": "E",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 228,
+      "darevskia_native": 184,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 229,
+      "darevskia_native": 185,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 230,
+      "darevskia_native": 186,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 231,
+      "darevskia_native": 187,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 232,
+      "darevskia_native": 188,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 233,
+      "darevskia_native": 189,
+      "reference_aa": "A",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 234,
+      "darevskia_native": 190,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 235,
+      "darevskia_native": 191,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 236,
+      "darevskia_native": 192,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 237,
+      "darevskia_native": 193,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 238,
+      "darevskia_native": 194,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 239,
+      "darevskia_native": 195,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 240,
+      "darevskia_native": 196,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 241,
+      "darevskia_native": 197,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 242,
+      "darevskia_native": 198,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 243,
+      "darevskia_native": 199,
+      "reference_aa": "V",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 244,
+      "darevskia_native": 200,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 245,
+      "darevskia_native": 201,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 246,
+      "darevskia_native": 202,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 247,
+      "darevskia_native": 203,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 248,
+      "darevskia_native": 204,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 249,
+      "darevskia_native": 205,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 250,
+      "darevskia_native": 206,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 251,
+      "darevskia_native": 207,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 252,
+      "darevskia_native": 208,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 253,
+      "darevskia_native": 209,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 254,
+      "darevskia_native": 210,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 255,
+      "darevskia_native": 211,
+      "reference_aa": "V",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 256,
+      "darevskia_native": 212,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 257,
+      "darevskia_native": 213,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 258,
+      "darevskia_native": 214,
+      "reference_aa": "Q",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 259,
+      "darevskia_native": 215,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 260,
+      "darevskia_native": 216,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 261,
+      "darevskia_native": 217,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 262,
+      "darevskia_native": 218,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 263,
+      "darevskia_native": 219,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 264,
+      "darevskia_native": 220,
+      "reference_aa": "M",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 265,
+      "darevskia_native": 221,
+      "reference_aa": "T",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 266,
+      "darevskia_native": 222,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 267,
+      "darevskia_native": 223,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 268,
+      "darevskia_native": 224,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 269,
+      "darevskia_native": 225,
+      "reference_aa": "A",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 270,
+      "darevskia_native": 226,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 271,
+      "darevskia_native": 227,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 272,
+      "darevskia_native": 228,
+      "reference_aa": "G",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 273,
+      "darevskia_native": 229,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 274,
+      "darevskia_native": 230,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 275,
+      "darevskia_native": 231,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 276,
+      "darevskia_native": 232,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 277,
+      "darevskia_native": 233,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 278,
+      "darevskia_native": 234,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 279,
+      "darevskia_native": 235,
+      "reference_aa": "Y",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 280,
+      "darevskia_native": 236,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 281,
+      "darevskia_native": 237,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 282,
+      "darevskia_native": 238,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 283,
+      "darevskia_native": 239,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 284,
+      "darevskia_native": 240,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 285,
+      "darevskia_native": 241,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 286,
+      "darevskia_native": 242,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 287,
+      "darevskia_native": 243,
+      "reference_aa": "S",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 288,
+      "darevskia_native": 244,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 289,
+      "darevskia_native": 245,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 290,
+      "darevskia_native": 246,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 291,
+      "darevskia_native": 247,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 292,
+      "darevskia_native": 248,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 293,
+      "darevskia_native": 249,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 294,
+      "darevskia_native": 250,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 295,
+      "darevskia_native": 251,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 296,
+      "darevskia_native": 252,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 297,
+      "darevskia_native": 253,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 298,
+      "darevskia_native": 254,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 299,
+      "darevskia_native": 255,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 300,
+      "darevskia_native": 256,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 301,
+      "darevskia_native": 257,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 302,
+      "darevskia_native": 258,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 303,
+      "darevskia_native": 259,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 304,
+      "darevskia_native": 260,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 305,
+      "darevskia_native": 261,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 306,
+      "darevskia_native": 262,
+      "reference_aa": "S",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 307,
+      "darevskia_native": 263,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 308,
+      "darevskia_native": 264,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 309,
+      "darevskia_native": 265,
+      "reference_aa": "S",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 310,
+      "darevskia_native": 266,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 311,
+      "darevskia_native": 267,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 312,
+      "darevskia_native": 268,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 313,
+      "darevskia_native": 269,
+      "reference_aa": "C",
+      "query_aa": "C"
+    },
+    {
+      "5g04_native": 314,
+      "darevskia_native": 270,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 315,
+      "darevskia_native": 271,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 316,
+      "darevskia_native": 272,
+      "reference_aa": "R",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 317,
+      "darevskia_native": 273,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 318,
+      "darevskia_native": 274,
+      "reference_aa": "A",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 319,
+      "darevskia_native": 275,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 320,
+      "darevskia_native": 276,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 321,
+      "darevskia_native": 277,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 322,
+      "darevskia_native": 278,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 323,
+      "darevskia_native": 279,
+      "reference_aa": "H",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 324,
+      "darevskia_native": 280,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 325,
+      "darevskia_native": 281,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 326,
+      "darevskia_native": 282,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 327,
+      "darevskia_native": 283,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 328,
+      "darevskia_native": 284,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 329,
+      "darevskia_native": 285,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 330,
+      "darevskia_native": 286,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 331,
+      "darevskia_native": 287,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 332,
+      "darevskia_native": 288,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 333,
+      "darevskia_native": 289,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 334,
+      "darevskia_native": 290,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 335,
+      "darevskia_native": 291,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 336,
+      "darevskia_native": 292,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 337,
+      "darevskia_native": 293,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 338,
+      "darevskia_native": 294,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 339,
+      "darevskia_native": 295,
+      "reference_aa": "A",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 340,
+      "darevskia_native": 296,
+      "reference_aa": "P",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 341,
+      "darevskia_native": 297,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 342,
+      "darevskia_native": 299,
+      "reference_aa": "E",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 343,
+      "darevskia_native": 300,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 344,
+      "darevskia_native": 301,
+      "reference_aa": "G",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 345,
+      "darevskia_native": 302,
+      "reference_aa": "W",
+      "query_aa": "F"
+    },
+    {
+      "5g04_native": 346,
+      "darevskia_native": 303,
+      "reference_aa": "V",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 347,
+      "darevskia_native": 304,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 348,
+      "darevskia_native": 305,
+      "reference_aa": "L",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 349,
+      "darevskia_native": 306,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 350,
+      "darevskia_native": 307,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 351,
+      "darevskia_native": 308,
+      "reference_aa": "F",
+      "query_aa": "F"
+    },
+    {
+      "5g04_native": 352,
+      "darevskia_native": 309,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 353,
+      "darevskia_native": 310,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 354,
+      "darevskia_native": 311,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 355,
+      "darevskia_native": 312,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 356,
+      "darevskia_native": 313,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 357,
+      "darevskia_native": 314,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 358,
+      "darevskia_native": 315,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 359,
+      "darevskia_native": 316,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 360,
+      "darevskia_native": 317,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 361,
+      "darevskia_native": 318,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 362,
+      "darevskia_native": 319,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 363,
+      "darevskia_native": 320,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 364,
+      "darevskia_native": 321,
+      "reference_aa": "C",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 365,
+      "darevskia_native": 322,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 366,
+      "darevskia_native": 323,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 367,
+      "darevskia_native": 324,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 368,
+      "darevskia_native": 325,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 369,
+      "darevskia_native": 326,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 370,
+      "darevskia_native": 327,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 371,
+      "darevskia_native": 328,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 372,
+      "darevskia_native": 329,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 373,
+      "darevskia_native": 330,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 374,
+      "darevskia_native": 331,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 375,
+      "darevskia_native": 332,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 376,
+      "darevskia_native": 333,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 377,
+      "darevskia_native": 334,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 378,
+      "darevskia_native": 335,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 379,
+      "darevskia_native": 336,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 380,
+      "darevskia_native": 337,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 381,
+      "darevskia_native": 338,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 382,
+      "darevskia_native": 339,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 383,
+      "darevskia_native": 340,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 384,
+      "darevskia_native": 341,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 385,
+      "darevskia_native": 342,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 386,
+      "darevskia_native": 343,
+      "reference_aa": "N",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 387,
+      "darevskia_native": 344,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 388,
+      "darevskia_native": 345,
+      "reference_aa": "C",
+      "query_aa": "C"
+    },
+    {
+      "5g04_native": 389,
+      "darevskia_native": 346,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 390,
+      "darevskia_native": 347,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 391,
+      "darevskia_native": 348,
+      "reference_aa": "A",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 392,
+      "darevskia_native": 349,
+      "reference_aa": "C",
+      "query_aa": "C"
+    },
+    {
+      "5g04_native": 393,
+      "darevskia_native": 350,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 394,
+      "darevskia_native": 351,
+      "reference_aa": "S",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 395,
+      "darevskia_native": 352,
+      "reference_aa": "A",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 396,
+      "darevskia_native": 353,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 397,
+      "darevskia_native": 354,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 398,
+      "darevskia_native": 355,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 399,
+      "darevskia_native": 356,
+      "reference_aa": "H",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 400,
+      "darevskia_native": 357,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 401,
+      "darevskia_native": 358,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 402,
+      "darevskia_native": 359,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 403,
+      "darevskia_native": 360,
+      "reference_aa": "C",
+      "query_aa": "C"
+    },
+    {
+      "5g04_native": 404,
+      "darevskia_native": 361,
+      "reference_aa": "S",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 405,
+      "darevskia_native": 362,
+      "reference_aa": "I",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 406,
+      "darevskia_native": 363,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 407,
+      "darevskia_native": 364,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 408,
+      "darevskia_native": 365,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 409,
+      "darevskia_native": 366,
+      "reference_aa": "P",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 410,
+      "darevskia_native": 367,
+      "reference_aa": "H",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 411,
+      "darevskia_native": 368,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 412,
+      "darevskia_native": 369,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 413,
+      "darevskia_native": 370,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 414,
+      "darevskia_native": 371,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 415,
+      "darevskia_native": 372,
+      "reference_aa": "I",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 416,
+      "darevskia_native": 373,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 417,
+      "darevskia_native": 374,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 418,
+      "darevskia_native": 375,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 419,
+      "darevskia_native": 376,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 420,
+      "darevskia_native": 377,
+      "reference_aa": "F",
+      "query_aa": "F"
+    },
+    {
+      "5g04_native": 421,
+      "darevskia_native": 378,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 422,
+      "darevskia_native": 379,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 423,
+      "darevskia_native": 380,
+      "reference_aa": "N",
+      "query_aa": "N"
+    },
+    {
+      "5g04_native": 424,
+      "darevskia_native": 381,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 425,
+      "darevskia_native": 382,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 426,
+      "darevskia_native": 383,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 427,
+      "darevskia_native": 384,
+      "reference_aa": "I",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 428,
+      "darevskia_native": 385,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 429,
+      "darevskia_native": 386,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 430,
+      "darevskia_native": 387,
+      "reference_aa": "Y",
+      "query_aa": "Y"
+    },
+    {
+      "5g04_native": 431,
+      "darevskia_native": 388,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 432,
+      "darevskia_native": 389,
+      "reference_aa": "T",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 433,
+      "darevskia_native": 390,
+      "reference_aa": "M",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 434,
+      "darevskia_native": 391,
+      "reference_aa": "A",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 435,
+      "darevskia_native": 392,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 436,
+      "darevskia_native": 393,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 437,
+      "darevskia_native": 394,
+      "reference_aa": "A",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 438,
+      "darevskia_native": 395,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 439,
+      "darevskia_native": 396,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 440,
+      "darevskia_native": 397,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 441,
+      "darevskia_native": 398,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 442,
+      "darevskia_native": 399,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 443,
+      "darevskia_native": 400,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 444,
+      "darevskia_native": 401,
+      "reference_aa": "S",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 445,
+      "darevskia_native": 402,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 446,
+      "darevskia_native": 403,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 447,
+      "darevskia_native": 404,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 448,
+      "darevskia_native": 405,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 449,
+      "darevskia_native": 406,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 450,
+      "darevskia_native": 407,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 451,
+      "darevskia_native": 408,
+      "reference_aa": "M",
+      "query_aa": "M"
+    },
+    {
+      "5g04_native": 452,
+      "darevskia_native": 409,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 453,
+      "darevskia_native": 410,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 454,
+      "darevskia_native": 411,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 455,
+      "darevskia_native": 412,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 456,
+      "darevskia_native": 413,
+      "reference_aa": "A",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 457,
+      "darevskia_native": 414,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 458,
+      "darevskia_native": 415,
+      "reference_aa": "V",
+      "query_aa": "V"
+    },
+    {
+      "5g04_native": 459,
+      "darevskia_native": 416,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 460,
+      "darevskia_native": 417,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 461,
+      "darevskia_native": 418,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 462,
+      "darevskia_native": 419,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 463,
+      "darevskia_native": 420,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 464,
+      "darevskia_native": 421,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 465,
+      "darevskia_native": 422,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 466,
+      "darevskia_native": 423,
+      "reference_aa": "T",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 467,
+      "darevskia_native": 424,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 468,
+      "darevskia_native": 425,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 469,
+      "darevskia_native": 426,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 470,
+      "darevskia_native": 427,
+      "reference_aa": "W",
+      "query_aa": "W"
+    },
+    {
+      "5g04_native": 471,
+      "darevskia_native": 428,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 472,
+      "darevskia_native": 429,
+      "reference_aa": "C",
+      "query_aa": "C"
+    },
+    {
+      "5g04_native": 473,
+      "darevskia_native": 430,
+      "reference_aa": "F",
+      "query_aa": "F"
+    },
+    {
+      "5g04_native": 474,
+      "darevskia_native": 431,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 475,
+      "darevskia_native": 432,
+      "reference_aa": "L",
+      "query_aa": "L"
+    },
+    {
+      "5g04_native": 476,
+      "darevskia_native": 433,
+      "reference_aa": "D",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 477,
+      "darevskia_native": 434,
+      "reference_aa": "P",
+      "query_aa": "P"
+    },
+    {
+      "5g04_native": 478,
+      "darevskia_native": 435,
+      "reference_aa": "A",
+      "query_aa": "A"
+    },
+    {
+      "5g04_native": 481,
+      "darevskia_native": 436,
+      "reference_aa": "R",
+      "query_aa": "R"
+    },
+    {
+      "5g04_native": 482,
+      "darevskia_native": 437,
+      "reference_aa": "E",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 483,
+      "darevskia_native": 438,
+      "reference_aa": "R",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 484,
+      "darevskia_native": 439,
+      "reference_aa": "E",
+      "query_aa": "E"
+    },
+    {
+      "5g04_native": 485,
+      "darevskia_native": 440,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 486,
+      "darevskia_native": 441,
+      "reference_aa": "A",
+      "query_aa": "D"
+    },
+    {
+      "5g04_native": 487,
+      "darevskia_native": 442,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 488,
+      "darevskia_native": 443,
+      "reference_aa": "A",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 489,
+      "darevskia_native": 444,
+      "reference_aa": "A",
+      "query_aa": "T"
+    },
+    {
+      "5g04_native": 490,
+      "darevskia_native": 445,
+      "reference_aa": "K",
+      "query_aa": "K"
+    },
+    {
+      "5g04_native": 491,
+      "darevskia_native": 446,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 492,
+      "darevskia_native": 447,
+      "reference_aa": "S",
+      "query_aa": "S"
+    },
+    {
+      "5g04_native": 493,
+      "darevskia_native": 448,
+      "reference_aa": "L",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 494,
+      "darevskia_native": 449,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 495,
+      "darevskia_native": 450,
+      "reference_aa": "H",
+      "query_aa": "H"
+    },
+    {
+      "5g04_native": 496,
+      "darevskia_native": 451,
+      "reference_aa": "Q",
+      "query_aa": "Q"
+    },
+    {
+      "5g04_native": 497,
+      "darevskia_native": 452,
+      "reference_aa": "G",
+      "query_aa": "G"
+    },
+    {
+      "5g04_native": 498,
+      "darevskia_native": 453,
+      "reference_aa": "I",
+      "query_aa": "I"
+    },
+    {
+      "5g04_native": 499,
+      "darevskia_native": 454,
+      "reference_aa": "R",
+      "query_aa": "R"
+    }
+  ],
+  "selected_domain": [
+    117,
+    454
+  ],
+  "human_construct_boundary": 161,
+  "boundary_source": "https://www.nature.com/articles/s41467-022-28031-2",
+  "boundary_source_note": "Independent WD40 constructs have human starts161/162; the conservative161 boundary includes the unresolved N-terminal edge. The entire native C terminus is retained here.",
+  "scope": "Local WD40 receptor model with retained C-terminal tail; N-terminal regulatory region excluded; no full APC/C inference"
+}

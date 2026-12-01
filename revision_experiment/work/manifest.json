@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-27T09:33:42.599395+00:00",
+  "config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+  "domain_boundary_sha256": "1b5ae2e2f0329d236d2a87d0482296e72ada28c7b2fbdaa243fb1e394fc737fa",
+  "source_audit_sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a",
+  "sequences": {
+    "V": {
+      "A": "PDTEDAATRLLMTRFALRSVQAQAKPAVLHMQPSCDESLTPRGCSPVLQSASKEEVCVKVAQSLFSDEALKPCPRCRCPAKYQAFQKRGLCSREDCAFDFCTLCLYAFHGSRDCSSPSAKRQNIKDALPGSAKSKRNLKRL",
+      "B": "MKPANRPHSTSKTPSKTPGKSGSKAQNTPNKTGGDRYIPNRSAMQMDVASFLLTKEESSDDTPTKKEHQKAWAMNLNGFDVEEAKILRLSGKPQNAPEGYQNNLKVLYSQKNTPGSSRKNGRYIASMSDRILDAPDIRNDYYLNLIDWSALNFLAVALDKTVYLWNYESREIIQLMQMEHPDDYISSVSWIKEGNYLAIGTSSAEVQLWDIQQKKRLRNMVSHSSRVSSLSWNSHILSSGSRTGHIHHHDVRVAEHHVATLAGHTQEVCGLKWSPDGRYLASGGNDNLVNVWPSIQGDSGSFQPVQTFTQHQGAVKAVAWSPWQSNVLATGGGTSDRHIRIWSVCSGTCLNTVDAQSQVCAVLWSTNYKELVSGHGFAQNQLVVWKYPSMSKVTELKGHTARVLSLTMSPDGSTVASAAADETLRLWRCFELDPARKKEKDSSTKSSIIHQGIR",
+      "C": "MTTANKTPPGADPKQLERTGTVREIGSQAVWSLSSCKPGFGVDQLRDDNLETYWQSDGSQPHLVNIQFRRKTTVKTLCIYADYKSDESYTPSKISVRVGNNFHNLQEIRQLELVEPSGWIHVALTDTHKKPIRTFMIQIAVLANHQNGRDTHMRQIKVYTPVEESSIGKFPRCTTIDFMMYRSIR"
+    },
+    "N": {
+      "A": "PDTEDAATRLLMTRIALRSVQAQAKPAVLHMQPSCDESLTPRGCSPVLQSASKEEMCVKVAQSLFSDEALKPCPRCRCPAKYQAFQKRGLCSREDCAFDFCTLCLYAFHGSRDCSSPSAKRQNIKDALPGSAKSKRNLKRL",
+      "B": "MKPANRPHSTSKTPSKTPGKSGSKAQNTPNKTGGDRYIPNRSAMQMDVASFLLTKEESSDDTPTKKEHQKAWAMNLNGFDVEEAKILRLSGKPQNAPEGYQNNLKVLYSQKNTPGSSRKNGRYIASMSDRILDAPDIRNDYYLNLIDWSALNFLAVALDKTVYLWNYESREIIQLMQMEHPDDYISSVSWIKEGNYLAIGTSSAEVQLWDIQQKKRLRNMVSHSSRVSSLSWNSHILSSGSRTGHIHHHDVRVAEHHVATLAGHTQEVCGLKWSPDGRYLASGGNDNLVNIWPSIQGDSGSFQPVQTFTQHQGAVKAVAWSPWQSNVLATGGGTSDRHIRIWSVCSGTCLNTVDAQSQVCAVLWSTNYKELVSGHGFAQNQLVVWKYPSMSKVTELKGHTARVLSLTMSPDGSTVASAAADETLRLWRCFELDPARKKEKDSSTKSSIIHQGIR",
+      "C": "MTTANKTPPGADPKQLERTGTVREIGSQAVWSLSSCKPGFGVDQLRDDNLETYWQSDGSQPHLVNIQFRRKTTVKTLCIYADYKSDESYTPSKISVRVGNNFHNLQEIRQLELVEPSGWIHVALTDTHKKPIRTFMIQIAVLANHQNGRDTHMRQIKVYTPVEESSIGKFPRCTTIDFMMYRSIR"
+    }
+  },
+  "references": [
+    {
+      "id": "N_seed1",
+      "allele": "N",
+      "seed": 1,
+      "sample": 0,
+      "source_relative": "AF3_results_S1/s1_dbox_emi2dnai_apcdnai_seed1/fold_s1_dbox_emi2dnai_apcdnai_seed1_model_0.cif",
+      "source_sha256": "6bbcf622f579b73e79245392bd6e13eb20422ff4b9d82bd327aa5b61f5460195",
+      "pair_AB": 0.6,
+      "zinc": {
+        "count": 2,
+        "sites": [
+          {
+            "chain": "D",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 630,
+                "atom": "SG",
+                "distance_A": 1.9981858730316162
+              },
+              {
+                "chain": "A",
+                "native_residue": 610,
+                "atom": "SG",
+                "distance_A": 2.1906111240386963
+              },
+              {
+                "chain": "A",
+                "native_residue": 607,
+                "atom": "SG",
+                "distance_A": 2.413050413131714
+              },
+              {
+                "chain": "A",
+                "native_residue": 625,
+                "atom": "SG",
+                "distance_A": 2.4777987003326416
+              }
+            ],
+            "geometry_gate_passed": true
+          },
+          {
+            "chain": "E",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 643,
+                "atom": "NE2",
+                "distance_A": 1.784935712814331
+              },
+              {
+                "chain": "A",
+                "native_residue": 635,
+                "atom": "SG",
+                "distance_A": 2.095355987548828
+              },
+              {
+                "chain": "A",
+                "native_residue": 638,
+                "atom": "SG",
+                "distance_A": 2.3463408946990967
+              },
+              {
+                "chain": "A",
+                "native_residue": 648,
+                "atom": "SG",
+                "distance_A": 2.8145599365234375
+              }
+            ],
+            "geometry_gate_passed": false
+          }
+        ],
+        "geometry_gate_passed": false,
+        "interpretation": "Geometric screening only; passing is NOT validated zinc parameterization."
+      }
+    },
+    {
+      "id": "N_seed2",
+      "allele": "N",
+      "seed": 2,
+      "sample": 0,
+      "source_relative": "AF3_results_S1/s1_dbox_emi2dnai_apcdnai_seed2/fold_s1_dbox_emi2dnai_apcdnai_seed2_model_0.cif",
+      "source_sha256": "2d789a79df9ea0a036470628f5a4834c57e1d8ea732f66e38af47c6743f67a2e",
+      "pair_AB": 0.59,
+      "zinc": {
+        "count": 2,
+        "sites": [
+          {
+            "chain": "D",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 630,
+                "atom": "SG",
+                "distance_A": 1.878889799118042
+              },
+              {
+                "chain": "A",
+                "native_residue": 607,
+                "atom": "SG",
+                "distance_A": 2.195629119873047
+              },
+              {
+                "chain": "A",
+                "native_residue": 610,
+                "atom": "SG",
+                "distance_A": 2.6513867378234863
+              },
+              {
+                "chain": "A",
+                "native_residue": 625,
+                "atom": "SG",
+                "distance_A": 2.7444345951080322
+              }
+            ],
+            "geometry_gate_passed": false
+          },
+          {
+            "chain": "E",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 643,
+                "atom": "NE2",
+                "distance_A": 1.627417802810669
+              },
+              {
+                "chain": "A",
+                "native_residue": 638,
+                "atom": "SG",
+                "distance_A": 2.1924784183502197
+              },
+              {
+                "chain": "A",
+                "native_residue": 635,
+                "atom": "SG",
+                "distance_A": 2.4720616340637207
+              },
+              {
+                "chain": "A",
+                "native_residue": 648,
+                "atom": "SG",
+                "distance_A": 2.6535708904266357
+              }
+            ],
+            "geometry_gate_passed": false
+          }
+        ],
+        "geometry_gate_passed": false,
+        "interpretation": "Geometric screening only; passing is NOT validated zinc parameterization."
+      }
+    },
+    {
+      "id": "N_seed3",
+      "allele": "N",
+      "seed": 3,
+      "sample": 0,
+      "source_relative": "AF3_results_S1/s1_dbox_emi2dnai_apcdnai_seed3/fold_s1_dbox_emi2dnai_apcdnai_seed3_model_0.cif",
+      "source_sha256": "778b8845afeae53841c2e9c5d2023992594628c9113972eaf0b2452b5c737ba6",
+      "pair_AB": 0.53,
+      "zinc": {
+        "count": 2,
+        "sites": [
+          {
+            "chain": "D",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 643,
+                "atom": "NE2",
+                "distance_A": 1.9154930114746094
+              },
+              {
+                "chain": "A",
+                "native_residue": 648,
+                "atom": "SG",
+                "distance_A": 2.2825398445129395
+              },
+              {
+                "chain": "A",
+                "native_residue": 635,
+                "atom": "SG",
+                "distance_A": 2.301461696624756
+              },
+              {
+                "chain": "A",
+                "native_residue": 638,
+                "atom": "SG",
+                "distance_A": 2.376858949661255
+              }
+            ],
+            "geometry_gate_passed": true
+          },
+          {
+            "chain": "E",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 610,
+                "atom": "SG",
+                "distance_A": 2.1379261016845703
+              },
+              {
+                "chain": "A",
+                "native_residue": 607,
+                "atom": "SG",
+                "distance_A": 2.2173385620117188
+              },
+              {
+                "chain": "A",
+                "native_residue": 625,
+                "atom": "SG",
+                "distance_A": 2.237926721572876
+              },
+              {
+                "chain": "A",
+                "native_residue": 630,
+                "atom": "SG",
+                "distance_A": 2.4314067363739014
+              }
+            ],
+            "geometry_gate_passed": true
+          }
+        ],
+        "geometry_gate_passed": true,
+        "interpretation": "Geometric screening only; passing is NOT validated zinc parameterization."
+      }
+    },
+    {
+      "id": "V_seed1",
+      "allele": "V",
+      "seed": 1,
+      "sample": 0,
+      "source_relative": "AF3_results_S1/s1_dbox_emi2dval_apcdval_seed1/fold_s1_dbox_emi2dval_apcdval_seed1_model_0.cif",
+      "source_sha256": "3d86b6b0f5632e9c55e4350c0d889838e93e657428740b8163ac816d6fcb3449",
+      "pair_AB": 0.59,
+      "zinc": {
+        "count": 2,
+        "sites": [
+          {
+            "chain": "D",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 643,
+                "atom": "NE2",
+                "distance_A": 1.5695257186889648
+              },
+              {
+                "chain": "A",
+                "native_residue": 635,
+                "atom": "SG",
+                "distance_A": 2.2283480167388916
+              },
+              {
+                "chain": "A",
+                "native_residue": 638,
+                "atom": "SG",
+                "distance_A": 2.634107828140259
+              },
+              {
+                "chain": "A",
+                "native_residue": 648,
+                "atom": "SG",
+                "distance_A": 2.887770414352417
+              }
+            ],
+            "geometry_gate_passed": false
+          },
+          {
+            "chain": "E",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 625,
+                "atom": "SG",
+                "distance_A": 2.0607352256774902
+              },
+              {
+                "chain": "A",
+                "native_residue": 630,
+                "atom": "SG",
+                "distance_A": 2.278879404067993
+              },
+              {
+                "chain": "A",
+                "native_residue": 607,
+                "atom": "SG",
+                "distance_A": 2.2890541553497314
+              },
+              {
+                "chain": "A",
+                "native_residue": 610,
+                "atom": "SG",
+                "distance_A": 2.7339253425598145
+              }
+            ],
+            "geometry_gate_passed": true
+          }
+        ],
+        "geometry_gate_passed": false,
+        "interpretation": "Geometric screening only; passing is NOT validated zinc parameterization."
+      }
+    },
+    {
+      "id": "V_seed2",
+      "allele": "V",
+      "seed": 2,
+      "sample": 0,
+      "source_relative": "AF3_results_S1/s1_dbox_emi2dval_apcdval_seed2/fold_s1_dbox_emi2dval_apcdval_seed2_model_0.cif",
+      "source_sha256": "a4a8835a4d77aef9be3026d1ce60dc3ed2092e029045ab912dadbf14f908bf59",
+      "pair_AB": 0.58,
+      "zinc": {
+        "count": 2,
+        "sites": [
+          {
+            "chain": "D",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 625,
+                "atom": "SG",
+                "distance_A": 2.046971321105957
+              },
+              {
+                "chain": "A",
+                "native_residue": 610,
+                "atom": "SG",
+                "distance_A": 2.140011787414551
+              },
+              {
+                "chain": "A",
+                "native_residue": 607,
+                "atom": "SG",
+                "distance_A": 2.2167162895202637
+              },
+              {
+                "chain": "A",
+                "native_residue": 630,
+                "atom": "SG",
+                "distance_A": 2.6227192878723145
+              }
+            ],
+            "geometry_gate_passed": true
+          },
+          {
+            "chain": "E",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 635,
+                "atom": "SG",
+                "distance_A": 1.7626168727874756
+              },
+              {
+                "chain": "A",
+                "native_residue": 648,
+                "atom": "SG",
+                "distance_A": 2.3428916931152344
+              },
+              {
+                "chain": "A",
+                "native_residue": 643,
+                "atom": "NE2",
+                "distance_A": 2.425173282623291
+              },
+              {
+                "chain": "A",
+                "native_residue": 638,
+                "atom": "SG",
+                "distance_A": 2.4944212436676025
+              }
+            ],
+            "geometry_gate_passed": false
+          }
+        ],
+        "geometry_gate_passed": false,
+        "interpretation": "Geometric screening only; passing is NOT validated zinc parameterization."
+      }
+    },
+    {
+      "id": "V_seed3",
+      "allele": "V",
+      "seed": 3,
+      "sample": 0,
+      "source_relative": "AF3_results_S1/s1_dbox_emi2dval_apcdval_seed3/fold_s1_dbox_emi2dval_apcdval_seed3_model_0.cif",
+      "source_sha256": "e3305c0980307cedf3c6c198c6c505ebebcf347be833e2c8c8b1c092ef121e18",
+      "pair_AB": 0.58,
+      "zinc": {
+        "count": 2,
+        "sites": [
+          {
+            "chain": "D",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 643,
+                "atom": "NE2",
+                "distance_A": 1.97064208984375
+              },
+              {
+                "chain": "A",
+                "native_residue": 638,
+                "atom": "SG",
+                "distance_A": 2.122075319290161
+              },
+              {
+                "chain": "A",
+                "native_residue": 635,
+                "atom": "SG",
+                "distance_A": 2.275697946548462
+              },
+              {
+                "chain": "A",
+                "native_residue": 648,
+                "atom": "SG",
+                "distance_A": 2.65114164352417
+              }
+            ],
+            "geometry_gate_passed": true
+          },
+          {
+            "chain": "E",
+            "ligands": [
+              {
+                "chain": "A",
+                "native_residue": 607,
+                "atom": "SG",
+                "distance_A": 2.128072500228882
+              },
+              {
+                "chain": "A",
+                "native_residue": 630,
+                "atom": "SG",
+                "distance_A": 2.1429779529571533
+              },
+              {
+                "chain": "A",
+                "native_residue": 610,
+                "atom": "SG",
+                "distance_A": 2.348707914352417
+              },
+              {
+                "chain": "A",
+                "native_residue": 625,
+                "atom": "SG",
+                "distance_A": 2.58693528175354
+              }
+            ],
+            "geometry_gate_passed": true
+          }
+        ],
+        "geometry_gate_passed": true,
+        "interpretation": "Geometric screening only; passing is NOT validated zinc parameterization."
+      }
+    }
+  ],
+  "source_scope": "Existing selected S1 models; reconstructed gene support is not revalidated",
+  "originals_modified": false
+}

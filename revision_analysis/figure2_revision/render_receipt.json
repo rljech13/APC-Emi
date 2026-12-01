@@ -1,0 +1,51 @@
+{
+  "script_sha256": "c9752957eb2ba805bf7385770731c140af07112832ec51fbf4902b8112d91652",
+  "input_matrix_sha256": "af10d893bb135c82805b4d3b8283bc131bc2af81a4663e74a236296293c9ce84",
+  "displayed_rows": [
+    "Cdc20",
+    "Apc2",
+    "Apc11"
+  ],
+  "removed_rows": [
+    "Apc10",
+    "Apc1"
+  ],
+  "displayed_values": 423,
+  "all_displayed_values_equal_input": true,
+  "distance_colour_limits_A": [
+    2.0,
+    20.0
+  ],
+  "distance_values_recomputed": false,
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "python_executable": "<OWNER_HOME>/APC-Emi-context-check/.venv-publication/bin/python",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.5",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "outputs": {
+    "Figure_2_revised.pdf": {
+      "sha256": "25ebbea54a58ebd54afee5f01a8d87e604bb618f0bb7b18542e4d970cf35bf34",
+      "bytes": 566803
+    },
+    "Figure_2_revised.png": {
+      "sha256": "9476b2b85b14d9ade033e592087558e823cd10c097b206a34ed7d9cdda70ffcd",
+      "bytes": 716083
+    },
+    "Figure_2_revised.svg": {
+      "sha256": "ab88b9175f05329a74a4b1f8e4d19f430f7852fa6ec36a77f85b341486f7b598",
+      "bytes": 767667
+    },
+    "Figure_2c_revised.pdf": {
+      "sha256": "87b6335468e727a8af06ca0a2ade94d3ada6d19acde0cd2f6e46ebcbf3ad636e",
+      "bytes": 54432
+    },
+    "Figure_2c_revised.png": {
+      "sha256": "27be01526f29a29d3073c2b1368f229798342646b6cdf571201245caeabdc4ac",
+      "bytes": 147054
+    },
+    "Figure_2c_revised.svg": {
+      "sha256": "85827525a18ed10517696c6d9861751439bf940e4ee627018b4c489113d39efe",
+      "bytes": 49192
+    }
+  }
+}

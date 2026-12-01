@@ -1,0 +1,58 @@
+{
+  "submitted_at": "2026-12-01T11:24:00+09:00",
+  "source_jobs_sha256": "7aad6818541ef1bd4a7d25e62f67123d1deb9fd5532b06efd8ed688812cf87b0",
+  "decision_basis_analysis_sha256": "46ed1617c7fffc6a82b11c3904b03244fe8386f066cc5f25dd03ca9063b16948",
+  "gate_protocol_sha256": "318f7886053974a3946a070e4c171df8a17753688155b87f090b044d7864cb52",
+  "Zn_extension_gate_passed": true,
+  "models_expected": 45,
+  "quota_before": 18,
+  "quota_after": 9,
+  "jobs": [
+    {
+      "name": "EXT_S2b_Emi2Dval_APCDnai_Zn5_seed1",
+      "seed": "1",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dval_APCDnai_Zn5_seed2",
+      "seed": "2",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dval_APCDnai_Zn5_seed3",
+      "seed": "3",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dnai_APCDval_Zn5_seed1",
+      "seed": "1",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dnai_APCDval_Zn5_seed2",
+      "seed": "2",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dnai_APCDval_Zn5_seed3",
+      "seed": "3",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dnai_APCDnai_Zn5_seed1",
+      "seed": "1",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dnai_APCDnai_Zn5_seed2",
+      "seed": "2",
+      "status_at_submission": "Pending"
+    },
+    {
+      "name": "EXT_S2b_Emi2Dnai_APCDnai_Zn5_seed3",
+      "seed": "3",
+      "status_at_submission": "Pending"
+    }
+  ],
+  "note": "Nine predictions submitted once. Four extra saved drafts remain in history; no duplicate compute submitted. Do not count drafts as predictions."
+}

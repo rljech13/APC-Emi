@@ -1,0 +1,6 @@
+{
+  "script_sha256": "593d3c1795c569651f0a266fd6a21a996d97651869e42167ad63fa3875c3db60",
+  "input_sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit"
+}

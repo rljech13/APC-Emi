@@ -1,0 +1,1949 @@
+{
+  "captured_at": "2026-11-27T09:44:22.923419+00:00",
+  "host_alias": "host1",
+  "work_home_relative": "APC-Emi-revision/work",
+  "runtime": {
+    "python_version": "3.12.2 | packaged by conda-forge | (main, Feb 16 2024, 20:50:58) [GCC 12.3.0]",
+    "python_home_relative": ".venvs/apc-emi2-openmm/bin/python",
+    "openmm_full_version": "8.6.1.dev-b399af4",
+    "packages": {
+      "openmm": "8.6.1",
+      "OpenMM-CUDA-12": "8.6.1",
+      "pdbfixer": "1.12.0",
+      "numpy": "2.5.5",
+      "biopython": "1.86",
+      "matplotlib": "3.10.7"
+    },
+    "cuda_libraries_home_relative": "miniconda3/envs/qg_nn_tf/lib/python3.11/site-packages/nvidia",
+    "cuda_libraries_modified": false
+  },
+  "preparations": [
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/N_seed1/NN/prepared.json",
+      "sha256": "7d4b28dbf93c7659bbf14482ade560d085eb64c813740a08fcfe324599883a0a",
+      "content": {
+        "created_at": "2026-11-27T09:06:40.609245+00:00",
+        "reference": "N_seed1",
+        "pair": "NN",
+        "source_sha256": "2bd3ae1c1744491daf032765e4602bad164c129fe958709c0a0a8179eef284e4",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "8d9bd3e3f90addd21e47dc74b98f386ddecd7cbc255a334a142deff8bdb6fd71",
+        "system_sha256": "35d64947067e857b3d06f6907dea7d6853ef828ec05e1176af90120f97d2e6f1",
+        "solvated_sha256": "876eff5b7e6d81019ef7a9ecadc26aee935fee05792953f1ee7b46e826534ef2",
+        "atom_map_sha256": "da01e8bec7f9d9e4d2a7246ea7a0044e77f92ddf8c52a151f42a1b937e20b452",
+        "protein_atoms": 5667,
+        "total_atoms": 117249,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [],
+          "B": []
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/N_seed1/NV/prepared.json",
+      "sha256": "ab8db2ebf8589e12f1629eb1313c27ae981ed272952a06fc793ee5a547c52ec1",
+      "content": {
+        "created_at": "2026-11-27T09:06:24.569280+00:00",
+        "reference": "N_seed1",
+        "pair": "NV",
+        "source_sha256": "2bd3ae1c1744491daf032765e4602bad164c129fe958709c0a0a8179eef284e4",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "b1cc7f3b39592f4aad0358fa462f3eb2aa19a2d40d55170157465251b551f531",
+        "system_sha256": "0271def2aad13649fcf3f6d352f1821058d0a09aa47e8235ec77164a29050106",
+        "solvated_sha256": "182c162df0a2111e06d3a576491d8a373cadc0177b9e559dbcebd90ab7185eaa",
+        "atom_map_sha256": "222c412ab7ee8e5f16dd18acce4b6299ac7fb552cd2f3f533eb42a952e175a13",
+        "protein_atoms": 5664,
+        "total_atoms": 117075,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [],
+          "B": [
+            "ILE-291-VAL"
+          ]
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/N_seed1/VN/prepared.json",
+      "sha256": "ff1f440de883af955189900b5ef77c9a10f9b460bdcc2fecf477095ff1dcb097",
+      "content": {
+        "created_at": "2026-11-27T09:06:08.385219+00:00",
+        "reference": "N_seed1",
+        "pair": "VN",
+        "source_sha256": "2bd3ae1c1744491daf032765e4602bad164c129fe958709c0a0a8179eef284e4",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "9103653a5d14001c4098441b1c4b6d1427f39cc7524517238a8440f16ed7f3c3",
+        "system_sha256": "551da9d92f1d0591888240126a3868f36ab906d3f9351a3fb72cf6f3acea0492",
+        "solvated_sha256": "484b10512d97ede6c70c4af1d4a5a0d1b0e7506c1aa7a37262e7f9954727b60e",
+        "atom_map_sha256": "7072f32e867f9d1b011f771bfa6f41f094caa8b05e9c039427302f0e785be868",
+        "protein_atoms": 5668,
+        "total_atoms": 117244,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [
+            "ILE-549-PHE"
+          ],
+          "B": []
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/N_seed1/VV/prepared.json",
+      "sha256": "ef8919cca7270a2476efcd7009a4d4efef5064a09008de73848202e65fcfc4d1",
+      "content": {
+        "created_at": "2026-11-27T09:05:52.161219+00:00",
+        "reference": "N_seed1",
+        "pair": "VV",
+        "source_sha256": "2bd3ae1c1744491daf032765e4602bad164c129fe958709c0a0a8179eef284e4",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "69445ed846e34085d37eebc57be5a76825d347cbdc80f561b18c93d5e51a3785",
+        "system_sha256": "a7af2e1a092e0b5c36708e82e0dbd4c3f222f83db5613fa981af1f2aac303d2b",
+        "solvated_sha256": "0b4c6ad6e0f7a7b6a0229db02cb165c34fb454ca94febfc39c2cc8fd4832f6d7",
+        "atom_map_sha256": "27901b3fe2f86510fdac41c4eddf0b7d22a99247869ab1446de706ef943d1dc6",
+        "protein_atoms": 5665,
+        "total_atoms": 117136,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [
+            "ILE-549-PHE"
+          ],
+          "B": [
+            "ILE-291-VAL"
+          ]
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/V_seed1/NN/prepared.json",
+      "sha256": "1856e66ea858c40cecdbe2867ceae8ba59ee53fc38479a0623a1b7a07c2d3dd9",
+      "content": {
+        "created_at": "2026-11-27T09:05:35.686271+00:00",
+        "reference": "V_seed1",
+        "pair": "NN",
+        "source_sha256": "cd40e3e5ebcaff3331552ab782add20a244a46ea4c92dd19ded2e609dd14dfdc",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "1b2ccd43898c8bb49b130c5cb6f8d8a46be10ffb106a39d50bd50479e6992d3d",
+        "system_sha256": "87c5f81830bac4d71d9139dc8815750038aa4733122ec8e59a16112896d26c93",
+        "solvated_sha256": "8a8d2961e9f741ac8635c4951cb55d4a20349a2e5431d10271c452b6e4c60d7f",
+        "atom_map_sha256": "768707d8b321e35dca61719b83cc8f3a4155d46a62acc8332590e3969dd83d9b",
+        "protein_atoms": 5667,
+        "total_atoms": 91673,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [
+            "PHE-549-ILE"
+          ],
+          "B": [
+            "VAL-291-ILE"
+          ]
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/V_seed1/NV/prepared.json",
+      "sha256": "1458f150c585517797d9d0e3710d5f7fad1ca2e873183d37fa9eb62c778ce626",
+      "content": {
+        "created_at": "2026-11-27T09:05:20.610692+00:00",
+        "reference": "V_seed1",
+        "pair": "NV",
+        "source_sha256": "cd40e3e5ebcaff3331552ab782add20a244a46ea4c92dd19ded2e609dd14dfdc",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "17357e6ca0381c1f9d2858d4cdbecd05e7176e4f8a00f647d1f55ea2e8235ec1",
+        "system_sha256": "6b7f3e52f90fe845070ad42de2269533ed4ffc98c8ee995777e756b9ba7ad385",
+        "solvated_sha256": "999768d8cd7faf381d9eeb9d3332eaf2537a6f36a999cd3a50dd23400716fcfc",
+        "atom_map_sha256": "9c10c1b7450c6f4e57a9170d3ab02a57f618b660558bddd9067090e8fba301f6",
+        "protein_atoms": 5664,
+        "total_atoms": 91059,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [
+            "PHE-549-ILE"
+          ],
+          "B": []
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/V_seed1/VN/prepared.json",
+      "sha256": "e0d21cf42931b0f739234955eb206c02fc14b9d57c372e54145fb3399608d25c",
+      "content": {
+        "created_at": "2026-11-27T09:05:05.723032+00:00",
+        "reference": "V_seed1",
+        "pair": "VN",
+        "source_sha256": "cd40e3e5ebcaff3331552ab782add20a244a46ea4c92dd19ded2e609dd14dfdc",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "03a84c983db52f71d14457eb296c0be086f651d01cc338cbcfe51785dfa79d03",
+        "system_sha256": "474c76e3b0b32dd2af62ffca2dcbb852d4d73d56603af3f7f2423563e78286f0",
+        "solvated_sha256": "8356bb3f1b8a74346646dc2f0fefedeefeda5e6f76460e7ff4b1930f8ee31898",
+        "atom_map_sha256": "c3c3624259127b44d4214d778627b106742e1581ce3f263bf61cb0e35e05d836",
+        "protein_atoms": 5668,
+        "total_atoms": 89750,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [],
+          "B": [
+            "VAL-291-ILE"
+          ]
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_prepared/V_seed1/VV/prepared.json",
+      "sha256": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+      "content": {
+        "created_at": "2026-11-27T09:03:29.182677+00:00",
+        "reference": "V_seed1",
+        "pair": "VV",
+        "source_sha256": "cd40e3e5ebcaff3331552ab782add20a244a46ea4c92dd19ded2e609dd14dfdc",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "solute_sha256": "7e1fc0608a3f98cf852668bdf294c26f1932bbbf01b92636fb6fe0a78a36d3ac",
+        "system_sha256": "269f0f7a6e98ee04489f649a84cbe250210d4f819368109d2b00304183e6eba4",
+        "solvated_sha256": "3fbe42f9b67e5c7e5571315732d75064aa37bf8bd3f84718ff277ec986167b1e",
+        "atom_map_sha256": "92865b7e8f28c6a0df9ff2102badca48067cdffd6abd3cb9e0a3740c2f20086a",
+        "protein_atoms": 5665,
+        "total_atoms": 91093,
+        "caps": [
+          "ACE",
+          "NME"
+        ],
+        "mutations": {
+          "A": [],
+          "B": []
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "zinc_present": false,
+        "production_launched": false,
+        "packages": {
+          "openmm": "8.6.1",
+          "pdbfixer": "1.12.0",
+          "numpy": "2.5.5"
+        },
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "05ebeacbceefcab5bfa551b8c9932c21f5b13c900d3464071ffbe79f35c31f0c",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "native_ranges": {
+          "A": [
+            535,
+            560
+          ],
+          "B": [
+            117,
+            454
+          ]
+        }
+      }
+    }
+  ],
+  "runs": [
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/N_seed1/NN/seed1101/benchmark-standard-min/run.json",
+      "sha256": "4db8d8dc8f7e235b0ad867c871014188f5898646583406b0bb69424156ee41ba",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:16:11.278280+00:00",
+        "reference": "N_seed1",
+        "pair": "NN",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "7d4b28dbf93c7659bbf14482ade560d085eb64c813740a08fcfe324599883a0a",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 1.9356381875113016e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -2252291.98566767,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:17:21.074882+00:00",
+        "integration_wall_seconds": 15.885768666863441,
+        "integrated_ns": 0.002,
+        "ns_per_day": 10.877660604516308,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/N_seed1/NV/seed1101/benchmark-standard-min/run.json",
+      "sha256": "2d388d182eaa6dcb9ef1a40db73693cb59582dbc1dd96193202ae897579527aa",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:14:58.063974+00:00",
+        "reference": "N_seed1",
+        "pair": "NV",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "ab8db2ebf8589e12f1629eb1313c27ae981ed272952a06fc793ee5a547c52ec1",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 1.985795424097603e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -2247862.2433237713,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:16:10.394972+00:00",
+        "integration_wall_seconds": 14.991453222930431,
+        "integrated_ns": 0.002,
+        "ns_per_day": 11.526567666948447,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/N_seed1/VN/seed1101/benchmark-standard-min/run.json",
+      "sha256": "0629e1c3bda7a8dd0569b87e147ab89db07dd2d59d257a8dd1a645abe9199fe4",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:13:50.503213+00:00",
+        "reference": "N_seed1",
+        "pair": "VN",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "ff1f440de883af955189900b5ef77c9a10f9b460bdcc2fecf477095ff1dcb097",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.5128484157098683e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -2251334.0088263396,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:14:57.121375+00:00",
+        "integration_wall_seconds": 13.43794603459537,
+        "integrated_ns": 0.002,
+        "ns_per_day": 12.859108047847075,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/N_seed1/VV/seed1101/benchmark-final-gpu1/run.json",
+      "sha256": "9f19c9f4895ed459494b66545ef22589e52522ca4b6ec12f7194bab769756c42",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:20:03.913253+00:00",
+        "reference": "N_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 0.02,
+        "prepared_sha256": "ef8919cca7270a2476efcd7009a4d4efef5064a09008de73848202e65fcfc4d1",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "1",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "b38a93776f6c4da1eac26e625d11c755ebc362e05d32cf31068f7b5705e3dba2",
+          "batch_md.py": "cc9529c94b81dbaeeef2a37c3c5b9e8c8af9d27df0096eee76daf35cf81a8b89",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "gpu_at_start": {
+          "gpu_temperature_C": 57.0,
+          "gpu_sm_clock_MHz": 1350.0,
+          "gpu_power_W": 30.66,
+          "gpu_memory_used_MiB": 3.0,
+          "gpu_utilization_percent": 0.0
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.5447718502723546e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -2251527.471376095,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:21:06.002826+00:00",
+        "integration_wall_seconds": 41.288244392722845,
+        "integrated_ns": 0.02,
+        "ns_per_day": 41.8521064631308,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false,
+        "gpu_at_finish": {
+          "gpu_temperature_C": 75.0,
+          "gpu_sm_clock_MHz": 1590.0,
+          "gpu_power_W": 39.53,
+          "gpu_memory_used_MiB": 271.0,
+          "gpu_utilization_percent": 0.0
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/N_seed1/VV/seed1101/benchmark-standard-min/run.json",
+      "sha256": "73eca13ae9ea2d489ac1e18ea1fb160729e6b55b3a364486860f194ee1bffa26",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:12:44.622027+00:00",
+        "reference": "N_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "ef8919cca7270a2476efcd7009a4d4efef5064a09008de73848202e65fcfc4d1",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.5447718502723546e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -2250034.190922603,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:13:49.510967+00:00",
+        "integration_wall_seconds": 13.260478101670742,
+        "integrated_ns": 0.002,
+        "ns_per_day": 13.031204355914454,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/N_seed1/VV/seed1101/benchmark-thermal-gpu1/run.json",
+      "sha256": "ff610c71c2253da5a4bb92362d9a5a4885494ec2e98ed0b8b1692c2475cb4faa",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:21:55.349785+00:00",
+        "reference": "N_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 0.1,
+        "prepared_sha256": "ef8919cca7270a2476efcd7009a4d4efef5064a09008de73848202e65fcfc4d1",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "1",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "b38a93776f6c4da1eac26e625d11c755ebc362e05d32cf31068f7b5705e3dba2",
+          "batch_md.py": "cc9529c94b81dbaeeef2a37c3c5b9e8c8af9d27df0096eee76daf35cf81a8b89",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "gpu_at_start": {
+          "gpu_temperature_C": 61.0,
+          "gpu_sm_clock_MHz": 300.0,
+          "gpu_power_W": 11.23,
+          "gpu_memory_used_MiB": 3.0,
+          "gpu_utilization_percent": 0.0
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.5447718502723546e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -2249330.581361769,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:26:31.089264+00:00",
+        "integration_wall_seconds": 255.09781173989177,
+        "integrated_ns": 0.1,
+        "ns_per_day": 33.8693614855846,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false,
+        "gpu_at_finish": {
+          "gpu_temperature_C": 84.0,
+          "gpu_sm_clock_MHz": 1590.0,
+          "gpu_power_W": 42.91,
+          "gpu_memory_used_MiB": 271.0,
+          "gpu_utilization_percent": 0.0
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/NN/seed1101/benchmark-standard-min/run.json",
+      "sha256": "5474260e600fad22d80bc01fae3b75e0500925a7fca5a6dc138c6e56fc4f6b8b",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:12:15.093519+00:00",
+        "reference": "V_seed1",
+        "pair": "NN",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "1856e66ea858c40cecdbe2867ceae8ba59ee53fc38479a0623a1b7a07c2d3dd9",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.7579643629159776e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -1748888.2392921522,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:12:43.795933+00:00",
+        "integration_wall_seconds": 4.80536844022572,
+        "integrated_ns": 0.002,
+        "ns_per_day": 35.95978167948411,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/NV/seed1101/benchmark-budget-v2/run.json",
+      "sha256": "81d6073ec182af559caa639472c111c1fd39df913938f868ad77f3af4a95baac",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:36:14.188764+00:00",
+        "reference": "V_seed1",
+        "pair": "NV",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "1458f150c585517797d9d0e3710d5f7fad1ca2e873183d37fa9eb62c778ce626",
+        "config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+        "gpu": {
+          "physical_index": "1",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "bfb04d77406015bbb7314d2772033898c89c4db4bf7624d5153145e70697daae",
+          "md_gpu.py": "ac1e0313b8ff69b4e67f3451ae694619fecfc02bc6e4ce96983532dca4fd915e",
+          "batch_md.py": "91cfddd3279152366fca3bfd7358c36dc780da98743f31a319f0f367f65366ee",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "gpu_at_start": {
+          "gpu_temperature_C": 48.0,
+          "gpu_sm_clock_MHz": 300.0,
+          "gpu_power_W": 9.38,
+          "gpu_memory_used_MiB": 3.0,
+          "gpu_utilization_percent": 0.0
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.092958849038041e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -1738817.7740438562,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:36:38.544182+00:00",
+        "integration_wall_seconds": 3.5083027314394712,
+        "integrated_ns": 0.002,
+        "ns_per_day": 49.25458639913308,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false,
+        "gpu_at_finish": {
+          "gpu_temperature_C": 60.0,
+          "gpu_sm_clock_MHz": 1590.0,
+          "gpu_power_W": 35.48,
+          "gpu_memory_used_MiB": 245.0,
+          "gpu_utilization_percent": 0.0
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/NV/seed1101/benchmark-local-check/run.json",
+      "sha256": "c69f43f5230cad3267b116d6058d14dc25c74cfc3c7d1951b2b90c35cbe821e5",
+      "content": {
+        "state": "failed",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:06:59.265756+00:00",
+        "reference": "V_seed1",
+        "pair": "NV",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "1458f150c585517797d9d0e3710d5f7fad1ca2e873183d37fa9eb62c778ce626",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.092958849038041e-06,
+        "minimization_max_iterations": 200,
+        "minimized_potential_kj_mol": -1506670.8439115454,
+        "error": "Particle coordinate is NaN.  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#nan",
+        "finished_at": "2026-11-27T09:07:12.479839+00:00",
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/NV/seed1101/benchmark-standard-min/run.json",
+      "sha256": "85c8278b2635ff0f0b2fbd28a55204362021d70bdc09d4272bdbfd4d83716ea3",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:10:40.116993+00:00",
+        "reference": "V_seed1",
+        "pair": "NV",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "1458f150c585517797d9d0e3710d5f7fad1ca2e873183d37fa9eb62c778ce626",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.092958849038041e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -1736440.409284764,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:11:02.694241+00:00",
+        "integration_wall_seconds": 3.315425291657448,
+        "integrated_ns": 0.002,
+        "ns_per_day": 52.120010194412735,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VN/seed1101/benchmark-local-check/run.json",
+      "sha256": "5f02afc2b4c3638b3b590c593a4264c95cd26e9b892b93746a4cdb6d077d7287",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:06:41.365298+00:00",
+        "reference": "V_seed1",
+        "pair": "VN",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "e0d21cf42931b0f739234955eb206c02fc14b9d57c372e54145fb3399608d25c",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "31738c06e63a17cb562e951970507407736cebb032eafadc5357d79b460ea284",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.5992417934949117e-06,
+        "minimization_max_iterations": 200,
+        "minimized_potential_kj_mol": -1470922.68883954,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:06:58.421061+00:00",
+        "integration_wall_seconds": 3.263572996482253,
+        "integrated_ns": 0.002,
+        "ns_per_day": 52.948103255621376,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VN/seed1101/benchmark-standard-min/run.json",
+      "sha256": "b2e3b6a206fe2a8950c98f4c2761286756a71e2f8dd8fea2bc98993c53a29512",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:11:49.480677+00:00",
+        "reference": "V_seed1",
+        "pair": "VN",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "e0d21cf42931b0f739234955eb206c02fc14b9d57c372e54145fb3399608d25c",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 3.5992417934949117e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -1710371.0423931554,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:12:14.304543+00:00",
+        "integration_wall_seconds": 3.5762714873999357,
+        "integrated_ns": 0.002,
+        "ns_per_day": 48.318479346105555,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed1101/benchmark/run.json",
+      "sha256": "41097d1105168ad740f5f32bbd3af8c1d3b101f389dcf4f33d1d48746a36b54a",
+      "content": {
+        "state": "failed",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T08:57:21.391419+00:00",
+        "reference": "V_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "526573031d29cb195ae48c493dfb22902a313349db2dc17fa4ea446235ef4d65",
+        "config_sha256": "7781f5966a776dc0cbd75618b799048b24740c35dfe233a3a828ddbcdca760e3",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "6a3a6c444c9ec1974cdeaf85f5c4358a35fbaa9b6f2e0c938ce4119f0442a391",
+          "md_gpu.py": "2528e31ea6dcc5be916bc0415c00cb836f118e492cb4d45b65102fdfd9374e96",
+          "batch_md.py": "05ebeacbceefcab5bfa551b8c9932c21f5b13c900d3464071ffbe79f35c31f0c",
+          "run_gpu.sh": "877d667b34e9a5a9eabbec7c7525613154409ce338a1519cd8bed8d080d33d27"
+        },
+        "cuda_device": "Tesla T4",
+        "minimization_max_iterations": 200,
+        "minimized_potential_kj_mol": 69800736.7202658,
+        "error": "Particle coordinate is NaN.  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#nan",
+        "finished_at": "2026-11-27T08:57:54.494050+00:00",
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed1101/benchmark-final-gpu1/run.json",
+      "sha256": "c178b85a93e4b1ccf4cd8853e5faf2001e2312eeaa2e51b2073b1deab1ce9b79",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:19:17.243184+00:00",
+        "reference": "V_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 0.02,
+        "prepared_sha256": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "1",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "b38a93776f6c4da1eac26e625d11c755ebc362e05d32cf31068f7b5705e3dba2",
+          "batch_md.py": "cc9529c94b81dbaeeef2a37c3c5b9e8c8af9d27df0096eee76daf35cf81a8b89",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "gpu_at_start": {
+          "gpu_temperature_C": 35.0,
+          "gpu_sm_clock_MHz": 300.0,
+          "gpu_power_W": 9.09,
+          "gpu_memory_used_MiB": 3.0,
+          "gpu_utilization_percent": 0.0
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 2.7582948831650356e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -1732696.0177432122,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:20:02.923328+00:00",
+        "integration_wall_seconds": 29.040781935676932,
+        "integrated_ns": 0.02,
+        "ns_per_day": 59.50253005677965,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false,
+        "gpu_at_finish": {
+          "gpu_temperature_C": 58.0,
+          "gpu_sm_clock_MHz": 1350.0,
+          "gpu_power_W": 30.46,
+          "gpu_memory_used_MiB": 245.0,
+          "gpu_utilization_percent": 0.0
+        }
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed1101/benchmark-periodic-restraint/run.json",
+      "sha256": "befd8bc40f1eb416aa2e126893b81317bf09df48f0f95126102ff81ce581c97d",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:03:29.863823+00:00",
+        "reference": "V_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 0.01,
+        "prepared_sha256": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "c943c503b9d41631009f8946d488c76512f15e9da6f2b375253363548ae64eab",
+          "md_gpu.py": "1788463cf6c3993335d82a7fede0003b7da1db0883b920f2b4fda5ef45bdf8c8",
+          "batch_md.py": "05ebeacbceefcab5bfa551b8c9932c21f5b13c900d3464071ffbe79f35c31f0c",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 2.7582948831650356e-06,
+        "minimization_max_iterations": 200,
+        "minimized_potential_kj_mol": -1615294.173888931,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:03:57.189104+00:00",
+        "integration_wall_seconds": 14.853140741586685,
+        "integrated_ns": 0.01,
+        "ns_per_day": 58.16951546018295,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed1101/benchmark-standard-min/run.json",
+      "sha256": "f1197fa6a71a744c199aa5257d2ba1baec110a189a18ca5fc0fcf5aa3cfb115d",
+      "content": {
+        "state": "complete",
+        "kind": "benchmark",
+        "started_at": "2026-11-27T09:11:23.091487+00:00",
+        "reference": "V_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 0.002,
+        "prepared_sha256": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "24cdba6a901bc5536cfd97bcb44abb9d6035efaac80982c67fb7bf5fb0125092",
+          "md_gpu.py": "40bdaaa3a48fda83609bb9a19961036c69fa18c8c9b8d95ef3cd6f1b5aab0595",
+          "batch_md.py": "e98fb5f48cc3cf4c4a988d630bb205e100b1c976273cea10c32a85f6a70dc803",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "cuda_device": "Tesla T4",
+        "initial_restraint_energy_kj_mol": 2.7582948831650356e-06,
+        "minimization_max_iterations": 1500,
+        "minimized_potential_kj_mol": -1737951.5307811303,
+        "equilibration_ps": 2.0,
+        "finished_at": "2026-11-27T09:11:48.578663+00:00",
+        "integration_wall_seconds": 3.434559030458331,
+        "integrated_ns": 0.002,
+        "ns_per_day": 50.31213569706513,
+        "restraint_in_production": 0.0,
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed1101/production/run.json",
+      "sha256": "a8ee24be4c32c53abf2b29a3c0c561e654d712146692eb8426a9ee996ffeeb3e",
+      "content": {
+        "state": "minimizing",
+        "kind": "production",
+        "started_at": "2026-11-27T09:40:00.567947+00:00",
+        "reference": "V_seed1",
+        "pair": "VV",
+        "seed": 1101,
+        "requested_ns": 2.0,
+        "prepared_sha256": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+        "config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+        "gpu": {
+          "physical_index": "0",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "bfb04d77406015bbb7314d2772033898c89c4db4bf7624d5153145e70697daae",
+          "md_gpu.py": "ac1e0313b8ff69b4e67f3451ae694619fecfc02bc6e4ce96983532dca4fd915e",
+          "batch_md.py": "f400614350a6b8480212f1c8dd5e5356734ba459f9a8f317163fed7737f1d54a",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "gpu_at_start": {
+          "gpu_temperature_C": 46.0,
+          "gpu_sm_clock_MHz": 300.0,
+          "gpu_power_W": 11.23,
+          "gpu_memory_used_MiB": 3.0,
+          "gpu_utilization_percent": 0.0
+        },
+        "cuda_device": "Tesla T4"
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/md_runs/V_seed1/VV/seed2202/production/run.json",
+      "sha256": "ff343e752e28d29aadd4f8509881bc4e62494d8977c26f86554a96ae8078457c",
+      "content": {
+        "state": "minimizing",
+        "kind": "production",
+        "started_at": "2026-11-27T09:40:00.694252+00:00",
+        "reference": "V_seed1",
+        "pair": "VV",
+        "seed": 2202,
+        "requested_ns": 2.0,
+        "prepared_sha256": "dfba5363222cb862a2a30070ca8db76b50ee933dd534212e6e664b1271a98313",
+        "config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+        "gpu": {
+          "physical_index": "1",
+          "name": "Tesla T4",
+          "initial_memory_used_MiB": 3.0,
+          "initial_utilization_percent": 0.0
+        },
+        "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+        "V590M_tested": false,
+        "is_affinity_estimate": false,
+        "code_sha256": {
+          "workflow.py": "bfb04d77406015bbb7314d2772033898c89c4db4bf7624d5153145e70697daae",
+          "md_gpu.py": "ac1e0313b8ff69b4e67f3451ae694619fecfc02bc6e4ce96983532dca4fd915e",
+          "batch_md.py": "f400614350a6b8480212f1c8dd5e5356734ba459f9a8f317163fed7737f1d54a",
+          "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d"
+        },
+        "gpu_at_start": {
+          "gpu_temperature_C": 54.0,
+          "gpu_sm_clock_MHz": 300.0,
+          "gpu_power_W": 13.66,
+          "gpu_memory_used_MiB": 3.0,
+          "gpu_utilization_percent": 0.0
+        },
+        "cuda_device": "Tesla T4"
+      }
+    }
+  ],
+  "technical_records": [
+    {
+      "home_relative_locator": "APC-Emi-revision/work/technical/full_cdc20_preflight.json",
+      "sha256": "4e42902f25c82fe4582af5b46008d4173390b2a4df0dafccbd9507c94c891303",
+      "content": {
+        "state": "technical_preflight_stopped_before_production",
+        "reason": "Full Cdc20 disordered N terminus enlarged solvent box; replaced by explicitly delimited WD40 receptor model",
+        "prepared": {
+          "created_at": "2026-11-27T08:43:13.681838+00:00",
+          "reference": "V_seed1",
+          "pair": "VV",
+          "source_sha256": "b1f16c02d87ac3451f73d67cdeb14e6e9ef19bd3ad1ddded4175e374ac7b1af9",
+          "config_sha256": "508695e8930d7d3c5bff653196bdd6e0146d5128d7277e8ab79e6357a96b5453",
+          "solute_sha256": "6f20228ee8115e91bac4bcabbf943fc213f095cc4f54372f1d742487ee765ffd",
+          "system_sha256": "480717a63f912106796446ab2ec7a3addfc03df66c75bf9d9b493c6f8c0d88e9",
+          "solvated_sha256": "d99fa499fa9e8c237e0331c8a6cc4bdfbece633e83401578508c50b1794e1311",
+          "atom_map_sha256": "ed58104153b2cb2a530aa6dce3ab9883c784ba6f25f076a908d7d4cc39a4fd74",
+          "protein_atoms": 7439,
+          "total_atoms": 400564,
+          "caps": [
+            "ACE",
+            "NME"
+          ],
+          "mutations": {
+            "A": [],
+            "B": []
+          },
+          "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+          "V590M_tested": false,
+          "zinc_present": false,
+          "production_launched": false,
+          "packages": {
+            "openmm": "8.6.1",
+            "pdbfixer": "1.12.0",
+            "numpy": "2.5.5"
+          }
+        },
+        "run": {
+          "state": "minimizing",
+          "kind": "benchmark",
+          "started_at": "2026-11-27T08:44:22.512139+00:00",
+          "reference": "V_seed1",
+          "pair": "VV",
+          "seed": 1101,
+          "requested_ns": 0.002,
+          "prepared_sha256": "a338355aa28dbe066894cee20933265bb07e7234d0da18d9d0ee0e1e15a3332e",
+          "config_sha256": "508695e8930d7d3c5bff653196bdd6e0146d5128d7277e8ab79e6357a96b5453",
+          "gpu": {
+            "physical_index": "0",
+            "name": "Tesla T4",
+            "initial_memory_used_MiB": 3.0,
+            "initial_utilization_percent": 0.0
+          },
+          "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference.",
+          "V590M_tested": false,
+          "is_affinity_estimate": false,
+          "cuda_device": "Tesla T4"
+        },
+        "recorded_at": "2026-11-27T08:51:25.925748+00:00",
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/technical/preperiodic_preparation_manifest.json",
+      "sha256": "9eea0280b6222177342e4e2173c6321de71945e77c0582f68834314c9275b4fe",
+      "content": {
+        "reason": "Retained exact failed technical inputs before periodic-restraint correction",
+        "files": [
+          {
+            "filename": "atom_map.json",
+            "relative_path": "technical/objects/sha256/92/92865b7e8f28c6a0df9ff2102badca48067cdffd6abd3cb9e0a3740c2f20086a.json",
+            "sha256": "92865b7e8f28c6a0df9ff2102badca48067cdffd6abd3cb9e0a3740c2f20086a"
+          },
+          {
+            "filename": "prepared.json",
+            "relative_path": "technical/objects/sha256/52/526573031d29cb195ae48c493dfb22902a313349db2dc17fa4ea446235ef4d65.json",
+            "sha256": "526573031d29cb195ae48c493dfb22902a313349db2dc17fa4ea446235ef4d65"
+          },
+          {
+            "filename": "solute.pdb",
+            "relative_path": "technical/objects/sha256/e1/e161c739132d8ea8a7fac76e85888727cbd44728c982b59ed6f08c7e758f0e6b.pdb",
+            "sha256": "e161c739132d8ea8a7fac76e85888727cbd44728c982b59ed6f08c7e758f0e6b"
+          },
+          {
+            "filename": "solvated.pdb",
+            "relative_path": "technical/objects/sha256/3c/3ca4244f6c5bb1780dba1aa2771b654f2aefa742669662b82f65f4c0836fd89b.pdb",
+            "sha256": "3ca4244f6c5bb1780dba1aa2771b654f2aefa742669662b82f65f4c0836fd89b"
+          },
+          {
+            "filename": "system.xml",
+            "relative_path": "technical/objects/sha256/6a/6a8d3c08d4fb4badb911410b0b599b6c9ed7546e2460d350a8fcb46926b79477.xml",
+            "sha256": "6a8d3c08d4fb4badb911410b0b599b6c9ed7546e2460d350a8fcb46926b79477"
+          }
+        ],
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/technical/V_seed1_VV_force_diagnostic.json",
+      "sha256": "7bdee25a0bf72acc3c643e5c7a951ff2b59b3db6ff818c0fed7b89c00ebeab1d",
+      "content": {
+        "created_at": "2026-11-27T08:59:59.721552+00:00",
+        "config_sha256": "7781f5966a776dc0cbd75618b799048b24740c35dfe233a3a828ddbcdca760e3",
+        "prepared_sha256": "526573031d29cb195ae48c493dfb22902a313349db2dc17fa4ea446235ef4d65",
+        "diagnostic_script_sha256": "4a8fe2c237fc57ad1527471d3c628dc02c792f5025c7b31445844ffd2314d36b",
+        "stages": [
+          {
+            "additional_minimization_iterations": 0,
+            "wall_seconds": 0.03711196035146713,
+            "energy_kj_mol": 71077623.83254838,
+            "force_rms_kj_mol_nm": 17575.864769527285,
+            "worst_atoms": [
+              {
+                "index": 421,
+                "force": 3174211.927414264,
+                "chain": "B",
+                "residue": "116",
+                "resname": "ACE",
+                "atom": "O"
+              },
+              {
+                "index": 430,
+                "force": 2789173.0265517416,
+                "chain": "B",
+                "residue": "117",
+                "resname": "SER",
+                "atom": "C"
+              },
+              {
+                "index": 414,
+                "force": 1963926.8402759854,
+                "chain": "A",
+                "residue": "561",
+                "resname": "NME",
+                "atom": "N"
+              },
+              {
+                "index": 400,
+                "force": 1918706.2109422735,
+                "chain": "A",
+                "residue": "560",
+                "resname": "PRO",
+                "atom": "N"
+              },
+              {
+                "index": 428,
+                "force": 703538.5113843562,
+                "chain": "B",
+                "residue": "117",
+                "resname": "SER",
+                "atom": "CA"
+              },
+              {
+                "index": 90942,
+                "force": 320697.6433736846,
+                "chain": "4",
+                "residue": "114",
+                "resname": "CL",
+                "atom": "Cl"
+              },
+              {
+                "index": 35836,
+                "force": 318144.5777363275,
+                "chain": "3",
+                "residue": "10058",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 30523,
+                "force": 218736.28465438267,
+                "chain": "3",
+                "residue": "8702",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 90969,
+                "force": 217720.28429726214,
+                "chain": "4",
+                "residue": "141",
+                "resname": "CL",
+                "atom": "Cl"
+              },
+              {
+                "index": 50377,
+                "force": 198296.60137530926,
+                "chain": "3",
+                "residue": "14905",
+                "resname": "HOH",
+                "atom": "O"
+              }
+            ],
+            "energy_by_force": {
+              "HarmonicBondForce": 601.6065917827274,
+              "NonbondedForce": -748455.0408835467,
+              "PeriodicTorsionForce": 17952.919744392468,
+              "CMMotionRemover": 0.0,
+              "HarmonicAngleForce": 5702.700367501513,
+              "MonteCarloBarostat": 0.0,
+              "CustomExternalForce": 71801821.64648438
+            }
+          },
+          {
+            "additional_minimization_iterations": 200,
+            "wall_seconds": 31.71613867767155,
+            "energy_kj_mol": 68702918.99441779,
+            "force_rms_kj_mol_nm": 1247.353040656507,
+            "worst_atoms": [
+              {
+                "index": 420,
+                "force": 33832.09676631862,
+                "chain": "B",
+                "residue": "116",
+                "resname": "ACE",
+                "atom": "C"
+              },
+              {
+                "index": 372,
+                "force": 29062.371496164593,
+                "chain": "A",
+                "residue": "558",
+                "resname": "ALA",
+                "atom": "C"
+              },
+              {
+                "index": 373,
+                "force": 28561.161990331504,
+                "chain": "A",
+                "residue": "558",
+                "resname": "ALA",
+                "atom": "O"
+              },
+              {
+                "index": 378,
+                "force": 23202.848978209182,
+                "chain": "A",
+                "residue": "559",
+                "resname": "LYS",
+                "atom": "N"
+              },
+              {
+                "index": 429,
+                "force": 22055.644261118818,
+                "chain": "B",
+                "residue": "117",
+                "resname": "SER",
+                "atom": "HA"
+              },
+              {
+                "index": 353,
+                "force": 17353.63739519346,
+                "chain": "A",
+                "residue": "557",
+                "resname": "GLN",
+                "atom": "CA"
+              },
+              {
+                "index": 403,
+                "force": 15100.378542608838,
+                "chain": "A",
+                "residue": "560",
+                "resname": "PRO",
+                "atom": "C"
+              },
+              {
+                "index": 370,
+                "force": 15093.999600658788,
+                "chain": "A",
+                "residue": "558",
+                "resname": "ALA",
+                "atom": "CA"
+              },
+              {
+                "index": 421,
+                "force": 14483.824458566824,
+                "chain": "B",
+                "residue": "116",
+                "resname": "ACE",
+                "atom": "O"
+              },
+              {
+                "index": 351,
+                "force": 13808.836050351878,
+                "chain": "A",
+                "residue": "557",
+                "resname": "GLN",
+                "atom": "N"
+              }
+            ],
+            "energy_by_force": {
+              "HarmonicBondForce": 8401.105815720573,
+              "NonbondedForce": -1465184.4301725104,
+              "PeriodicTorsionForce": 30504.981431340508,
+              "CMMotionRemover": 0.0,
+              "HarmonicAngleForce": 49274.81950680134,
+              "MonteCarloBarostat": 0.0,
+              "CustomExternalForce": 70079922.51757812
+            }
+          }
+        ],
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/technical/V_seed1_NV_force_diagnostic.json",
+      "sha256": "efa92010f760c2458bad7e67934ce777b665180f329c58f25cb6bdb29590313b",
+      "content": {
+        "created_at": "2026-11-27T09:08:26.879980+00:00",
+        "config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+        "prepared_sha256": "1458f150c585517797d9d0e3710d5f7fad1ca2e873183d37fa9eb62c778ce626",
+        "diagnostic_script_sha256": "4a8fe2c237fc57ad1527471d3c628dc02c792f5025c7b31445844ffd2314d36b",
+        "stages": [
+          {
+            "additional_minimization_iterations": 0,
+            "wall_seconds": 0.08841346949338913,
+            "energy_kj_mol": -378097.0791773824,
+            "force_rms_kj_mol_nm": 173937.73771863646,
+            "worst_atoms": [
+              {
+                "index": 421,
+                "force": 37775522.65110918,
+                "chain": "B",
+                "residue": "116",
+                "resname": "ACE",
+                "atom": "CH3"
+              },
+              {
+                "index": 429,
+                "force": 36232281.43669448,
+                "chain": "B",
+                "residue": "117",
+                "resname": "SER",
+                "atom": "C"
+              },
+              {
+                "index": 427,
+                "force": 3646351.7119875443,
+                "chain": "B",
+                "residue": "117",
+                "resname": "SER",
+                "atom": "CA"
+              },
+              {
+                "index": 436,
+                "force": 386734.8422398257,
+                "chain": "B",
+                "residue": "118",
+                "resname": "ARG",
+                "atom": "N"
+              },
+              {
+                "index": 30585,
+                "force": 201030.07721942142,
+                "chain": "3",
+                "residue": "8722",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 91046,
+                "force": 200385.48345978325,
+                "chain": "4",
+                "residue": "144",
+                "resname": "CL",
+                "atom": "Cl"
+              },
+              {
+                "index": 403,
+                "force": 150587.90927418089,
+                "chain": "A",
+                "residue": "560",
+                "resname": "PRO",
+                "atom": "O"
+              },
+              {
+                "index": 413,
+                "force": 149572.27607415096,
+                "chain": "A",
+                "residue": "561",
+                "resname": "NME",
+                "atom": "N"
+              },
+              {
+                "index": 415,
+                "force": 138937.56453409157,
+                "chain": "A",
+                "residue": "561",
+                "resname": "NME",
+                "atom": "C"
+              },
+              {
+                "index": 399,
+                "force": 120424.14017497795,
+                "chain": "A",
+                "residue": "560",
+                "resname": "PRO",
+                "atom": "N"
+              }
+            ],
+            "energy_by_force": {
+              "HarmonicBondForce": 641.3863455754987,
+              "NonbondedForce": -417306.47166366596,
+              "PeriodicTorsionForce": 21781.351056735562,
+              "CMMotionRemover": 0.0,
+              "HarmonicAngleForce": 16786.654679522646,
+              "MonteCarloBarostat": 0.0,
+              "CustomExternalForce": 3.092958849038041e-06
+            }
+          },
+          {
+            "additional_minimization_iterations": 200,
+            "wall_seconds": 4.899787427857518,
+            "energy_kj_mol": -1619150.351670038,
+            "force_rms_kj_mol_nm": 1172.4012627553054,
+            "worst_atoms": [
+              {
+                "index": 23484,
+                "force": 2762.1788526768582,
+                "chain": "3",
+                "residue": "6344",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 85323,
+                "force": 2740.28339861515,
+                "chain": "3",
+                "residue": "26554",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 49014,
+                "force": 2714.088170210779,
+                "chain": "3",
+                "residue": "14451",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 49065,
+                "force": 2711.0217120257958,
+                "chain": "3",
+                "residue": "14468",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 49026,
+                "force": 2686.5978520318395,
+                "chain": "3",
+                "residue": "14455",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 49050,
+                "force": 2679.6789815803486,
+                "chain": "3",
+                "residue": "14463",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 49023,
+                "force": 2670.4397454400555,
+                "chain": "3",
+                "residue": "14454",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 49017,
+                "force": 2665.373401725832,
+                "chain": "3",
+                "residue": "14452",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 49008,
+                "force": 2658.1084858166214,
+                "chain": "3",
+                "residue": "14449",
+                "resname": "HOH",
+                "atom": "O"
+              },
+              {
+                "index": 32988,
+                "force": 2656.984741850137,
+                "chain": "3",
+                "residue": "9525",
+                "resname": "HOH",
+                "atom": "O"
+              }
+            ],
+            "energy_by_force": {
+              "HarmonicBondForce": 771.3796247084308,
+              "NonbondedForce": -1641395.071605118,
+              "PeriodicTorsionForce": 17788.549209462133,
+              "CMMotionRemover": 0.0,
+              "HarmonicAngleForce": 3479.919196838397,
+              "MonteCarloBarostat": 0.0,
+              "CustomExternalForce": 204.87192151226918
+            }
+          }
+        ],
+        "biological_result_eligible": false
+      }
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/technical/gpu1_under_load_snapshot.txt",
+      "sha256": "a7064c952e52101fc529dd24800676c5dbdd1f2d36f67aecd0186a1f24fd72f6",
+      "content": "\n==============NVSMI LOG==============\n\nTimestamp                                              : Fri Nov 27 09:23:14 2026\nDriver Version                                         : 580.159.03\nCUDA Version                                           : 13.0\n\nAttached GPUs                                          : 2\nGPU 00000000:41:00.0\n    Performance State                                  : P0\n    Clocks Event Reasons\n        Idle                                           : Not Active\n        Applications Clocks Setting                    : Not Active\n        SW Power Cap                                   : Active\n        HW Slowdown                                    : Not Active\n            HW Thermal Slowdown                        : Not Active\n            HW Power Brake Slowdown                    : Not Active\n        Sync Boost                                     : Not Active\n        SW Thermal Slowdown                            : Not Active\n        Display Clock Setting                          : Not Active\n    Clocks Event Reasons Counters\n        SW Power Capping                               : 7149600921 us\n        Sync Boost                                     : 0 us\n        SW Thermal Slowdown                            : 257016927543 us\n        HW Thermal Slowdown                            : 0 us\n        HW Power Braking                               : 0 us\n    Sparse Operation Mode                              : N/A\n    Temperature\n        GPU Current Temp                               : 81 C\n        GPU T.Limit Temp                               : N/A\n        GPU Shutdown Temp                              : 96 C\n        GPU Slowdown Temp                              : 93 C\n        GPU Max Operating Temp                         : 85 C\n        GPU Target Temperature                         : N/A\n        Memory Current Temp                            : N/A\n        Memory Max Operating Temp                      : N/A\n    GPU Power Readings\n        Average Power Draw                             : N/A\n        Instantaneous Power Draw                       : 68.96 W\n        Current Power Limit                            : 70.00 W\n        Requested Power Limit                          : 70.00 W\n        Default Power Limit                            : 70.00 W\n        Min Power Limit                                : 60.00 W\n        Max Power Limit                                : 70.00 W\n    Power Samples\n        Duration                                       : 2.39 sec\n        Number of Samples                              : 119\n        Max                                            : 77.06 W\n        Min                                            : 53.55 W\n        Avg                                            : 66.46 W\n    GPU Memory Power Readings \n        Average Power Draw                             : N/A\n        Instantaneous Power Draw                       : N/A\n    Module Power Readings\n        Average Power Draw                             : N/A\n        Instantaneous Power Draw                       : N/A\n        Current Power Limit                            : N/A\n        Requested Power Limit                          : N/A\n        Default Power Limit                            : N/A\n        Min Power Limit                                : N/A\n        Max Power Limit                                : N/A\n    Clocks\n        Graphics                                       : 900 MHz\n        SM                                             : 900 MHz\n        Memory                                         : 5000 MHz\n        Video                                          : 825 MHz\n    Applications Clocks\n        Graphics                                       : 585 MHz\n        Memory                                         : 5001 MHz\n    Default Applications Clocks\n        Graphics                                       : 585 MHz\n        Memory                                         : 5001 MHz\n    Deferred Clocks\n        Memory                                         : N/A\n    Max Clocks\n        Graphics                                       : 1590 MHz\n        SM                                             : 1590 MHz\n        Memory                                         : 5001 MHz\n        Video                                          : 1470 MHz\n    Max Customer Boost Clocks\n        Graphics                                       : 1590 MHz\n    SM Clock Samples\n        Duration                                       : Not Found\n        Number of Samples                              : Not Found\n        Max                                            : Not Found\n        Min                                            : Not Found\n        Avg                                            : Not Found\n    Memory Clock Samples\n        Duration                                       : Not Found\n        Number of Samples                              : Not Found\n        Max                                            : Not Found\n        Min                                            : Not Found\n        Avg                                            : Not Found\n    Clock Policy\n        Auto Boost                                     : N/A\n        Auto Boost Default                             : N/A\n\n"
+    },
+    {
+      "home_relative_locator": "APC-Emi-revision/work/technical/gpu1_under_load_late_snapshot.txt",
+      "sha256": "b02bb6fe318cc0692ceeb0151b45803013f05361993f5cd73d57a65e4d9f5135",
+      "content": "\n==============NVSMI LOG==============\n\nTimestamp                                              : Fri Nov 27 09:26:49 2026\nDriver Version                                         : 580.159.03\nCUDA Version                                           : 13.0\n\nAttached GPUs                                          : 2\nGPU 00000000:41:00.0\n    Performance State                                  : P8\n    Clocks Event Reasons\n        Idle                                           : Active\n        Applications Clocks Setting                    : Not Active\n        SW Power Cap                                   : Not Active\n        HW Slowdown                                    : Not Active\n            HW Thermal Slowdown                        : Not Active\n            HW Power Brake Slowdown                    : Not Active\n        Sync Boost                                     : Not Active\n        SW Thermal Slowdown                            : Not Active\n        Display Clock Setting                          : Not Active\n    Clocks Event Reasons Counters\n        SW Power Capping                               : 7149600921 us\n        Sync Boost                                     : 0 us\n        SW Thermal Slowdown                            : 257033630199 us\n        HW Thermal Slowdown                            : 0 us\n        HW Power Braking                               : 0 us\n    Sparse Operation Mode                              : N/A\n    Temperature\n        GPU Current Temp                               : 76 C\n        GPU T.Limit Temp                               : N/A\n        GPU Shutdown Temp                              : 96 C\n        GPU Slowdown Temp                              : 93 C\n        GPU Max Operating Temp                         : 85 C\n        GPU Target Temperature                         : N/A\n        Memory Current Temp                            : N/A\n        Memory Max Operating Temp                      : N/A\n    GPU Power Readings\n        Average Power Draw                             : N/A\n        Instantaneous Power Draw                       : 11.32 W\n        Current Power Limit                            : 70.00 W\n        Requested Power Limit                          : 70.00 W\n        Default Power Limit                            : 70.00 W\n        Min Power Limit                                : 60.00 W\n        Max Power Limit                                : 70.00 W\n    Power Samples\n        Duration                                       : 13.09 sec\n        Number of Samples                              : 119\n        Max                                            : 30.38 W\n        Min                                            : 10.65 W\n        Avg                                            : 15.82 W\n    GPU Memory Power Readings \n        Average Power Draw                             : N/A\n        Instantaneous Power Draw                       : N/A\n    Module Power Readings\n        Average Power Draw                             : N/A\n        Instantaneous Power Draw                       : N/A\n        Current Power Limit                            : N/A\n        Requested Power Limit                          : N/A\n        Default Power Limit                            : N/A\n        Min Power Limit                                : N/A\n        Max Power Limit                                : N/A\n    Clocks\n        Graphics                                       : 300 MHz\n        SM                                             : 300 MHz\n        Memory                                         : 405 MHz\n        Video                                          : 540 MHz\n    Applications Clocks\n        Graphics                                       : 585 MHz\n        Memory                                         : 5001 MHz\n    Default Applications Clocks\n        Graphics                                       : 585 MHz\n        Memory                                         : 5001 MHz\n    Deferred Clocks\n        Memory                                         : N/A\n    Max Clocks\n        Graphics                                       : 1590 MHz\n        SM                                             : 1590 MHz\n        Memory                                         : 5001 MHz\n        Video                                          : 1470 MHz\n    Max Customer Boost Clocks\n        Graphics                                       : 1590 MHz\n    SM Clock Samples\n        Duration                                       : Not Found\n        Number of Samples                              : Not Found\n        Max                                            : Not Found\n        Min                                            : Not Found\n        Avg                                            : Not Found\n    Memory Clock Samples\n        Duration                                       : Not Found\n        Number of Samples                              : Not Found\n        Max                                            : Not Found\n        Min                                            : Not Found\n        Avg                                            : Not Found\n    Clock Policy\n        Auto Boost                                     : N/A\n        Auto Boost Default                             : N/A\n\n"
+    }
+  ],
+  "queue_launch": {
+    "home_relative_locator": "APC-Emi-revision/work/queue_launch.json",
+    "sha256": "13191e6f618a438b3c15cbaae432b0a18830e8e1e5c8f3a1b9ac42ef30832c0e",
+    "content": {
+      "pid": 3757255,
+      "launched_at": "2026-11-27T09:39:59.824005+00:00",
+      "host_alias": "host1",
+      "work_locator": "APC-Emi-revision/work",
+      "tasks": 16,
+      "production_ns": 32,
+      "max_wall_hours": 72,
+      "gpus": [
+        0,
+        1
+      ],
+      "scientific_series_complete": false
+    }
+  },
+  "queue_status": {
+    "home_relative_locator": "APC-Emi-revision/work/queue_status.json",
+    "sha256": "db259f8b762dda3b9a6f136dfb9e91d557242e803c70caba0158ce209f03e53c",
+    "content": {
+      "state": "running",
+      "started_at": "2026-11-27T09:40:00.041916+00:00",
+      "deadline_unix": 1796031600.041704,
+      "max_wall_hours": 72.0,
+      "config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+      "gpus": [
+        "0",
+        "1"
+      ],
+      "queued_tasks": 16,
+      "production_ns": 2.0,
+      "first_started_at": "2026-11-27T09:40:00.041916+00:00"
+    }
+  },
+  "current_config": {
+    "home_relative_locator": "APC-Emi-revision/work/config.json",
+    "sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+    "content": {
+      "schema_version": 1,
+      "study_id": "apc-emi2-revision-s1",
+      "question": "Do mixed parental variants show a reproducible local structural or calculated energetic penalty at the recovered Emi2 D-box-Cdc20 interface?",
+      "source_audit": {
+        "relative_path": "memory/objects/sha256/a8/a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a.json",
+        "sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a"
+      },
+      "fasta": {
+        "V": "Fasta/AF3_inputs/AF3_S1_Dbox_Emi2Dval_APCDval.fasta",
+        "N": "Fasta/AF3_inputs/AF3_S1_Dbox_Emi2Dnai_APCDnai.fasta"
+      },
+      "sequence_sha256": {
+        "A_V": "c0ab854c5671dee1b8eb0a930a6e7ed46715d0dff49e16d720383fa4dd0dd17f",
+        "A_N": "83a4f809a32d0dcce4697930ac4a723f2ed7b10297d63ba12716ce8ff93ac4be",
+        "B_V": "d2559b10e08e3ca73f8d4451a4f4f38a0e2de8816e9d1e22a339bb61f8b9e4d8",
+        "B_N": "0eadf791d82e732b4d11a44d7ca35546f1e26b3d6dd3da4d39844d6c92c262df",
+        "C_V": "27aade6e1288a62d3eb61f55024469660b78e8b9a5eb53770da049af4bdb78ca",
+        "C_N": "27aade6e1288a62d3eb61f55024469660b78e8b9a5eb53770da049af4bdb78ca"
+      },
+      "sites": [
+        {
+          "chain": "A",
+          "local": 15,
+          "native": 549,
+          "V": "F",
+          "N": "I"
+        },
+        {
+          "chain": "A",
+          "local": 56,
+          "native": 590,
+          "V": "V",
+          "N": "M"
+        },
+        {
+          "chain": "B",
+          "local": 291,
+          "native": 291,
+          "V": "V",
+          "N": "I"
+        }
+      ],
+      "selection": {
+        "screen": "S1",
+        "parental_only": true,
+        "seeds": [
+          1,
+          2,
+          3
+        ],
+        "sample": 0
+      },
+      "foldx": {
+        "runs": 5,
+        "pH": 7.0,
+        "ion_strength_M": 0.15,
+        "temperature_K": 298.15,
+        "profiles": [
+          "full",
+          "dbox"
+        ],
+        "full_zinc_policy": "block_if_coordination_geometry_fails",
+        "zinc_ligand_distance_A": [
+          1.9,
+          2.9
+        ],
+        "zinc_ligand_search_A": 3.2,
+        "expected_zinc_count": 2,
+        "controls": [
+          "L551A"
+        ],
+        "control_status": "local computational sensitivity control; not a measured Darevskia binding effect"
+      },
+      "md": {
+        "profile": "dbox",
+        "emi2_native_range": [
+          535,
+          560
+        ],
+        "cdc20_native_range": [
+          117,
+          454
+        ],
+        "cdc20_boundary_basis": "Human WD40 construct start161 maps to Darevskia117 using the full deposited 5G04 entity14 sequence; retain full C terminus454. The first resolved core residue168 maps to124. Verify domain_boundary.json.",
+        "excluded_emi2_variant": "V590M",
+        "peptide_caps": [
+          "ACE",
+          "NME"
+        ],
+        "cdc20_n_cap": "ACE",
+        "forcefields": [
+          "amber14-all.xml",
+          "amber14/tip3pfb.xml"
+        ],
+        "water_model": "tip3p",
+        "temperature_K": 300.0,
+        "pressure_bar": 1.0,
+        "ionic_strength_M": 0.15,
+        "padding_nm": 1.0,
+        "nonbonded_cutoff_nm": 1.0,
+        "timestep_fs": 2.0,
+        "friction_per_ps": 1.0,
+        "hydrogen_seed": 701,
+        "preparation_seed": 700,
+        "equilibration_ps": 200.0,
+        "restrained_fraction": 0.5,
+        "equilibration_restraint_kj_mol_nm2": 250.0,
+        "equilibration_restraint_expression": "0.5*equil_k*periodicdistance(x,y,z,x0,y0,z0)^2",
+        "production_ns": 2.0,
+        "velocity_seeds": [
+          1101,
+          2202
+        ],
+        "queue_wall_hours": 72.0,
+        "reference_ids": [
+          "V_seed1",
+          "N_seed1"
+        ],
+        "report_interval_ps": 10.0,
+        "analysis_discard_fraction": 0.2,
+        "alignment_cdc20_ca_range": [
+          126,
+          428
+        ],
+        "dbox_native_range": [
+          548,
+          551
+        ],
+        "native_contact_cutoff_A": 4.0,
+        "retained_contact_cutoff_A": 5.0,
+        "sidechain_cutoffs_A": [
+          4.0,
+          4.5,
+          5.0
+        ],
+        "max_temperature_K": 500.0,
+        "precision": "mixed",
+        "claim_scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+      }
+    }
+  },
+  "sampling_transition": {
+    "home_relative_locator": "APC-Emi-revision/work/sampling_transition.json",
+    "sha256": "32e644819b975775cd05ac5d3c34318cedfa1e1335403a0aab2b2209aedb5fea",
+    "content": {
+      "created_at": "2026-11-27T09:33:45.062235+00:00",
+      "previous_config_relative": "technical/objects/sha256/9c/9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2.json",
+      "previous_config_sha256": "9cb55ff5723515365857b3b58be17853f6a7d216331fe6c13c8ece7032d01ee2",
+      "new_config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+      "permitted_fields": [
+        "production_ns",
+        "velocity_seeds",
+        "queue_wall_hours"
+      ],
+      "reason": "User imposed4–5day total budget; reduce240ns to32ns before production. Physical inputs and technical checks reused after exact configuration comparison.",
+      "physical_inputs_changed": false,
+      "code_sha256": "bfb04d77406015bbb7314d2772033898c89c4db4bf7624d5153145e70697daae"
+    }
+  },
+  "source_code_sha256": {
+    "workflow.py": "bfb04d77406015bbb7314d2772033898c89c4db4bf7624d5153145e70697daae",
+    "md_gpu.py": "ac1e0313b8ff69b4e67f3451ae694619fecfc02bc6e4ce96983532dca4fd915e",
+    "batch_md.py": "f400614350a6b8480212f1c8dd5e5356734ba459f9a8f317163fed7737f1d54a",
+    "run_gpu.sh": "4381efd8a7978fc0923a14df710f871557417235f266a232759f088606ecbe4d",
+    "preflight.py": "cc3eec821862e2bf7bea2f897f53f7fa5a746e885c45bed3cae3ad405e789345",
+    "test_workflow.py": "bd4e28c3d1f90e64bd9dd1cbb895f884230fad0e655b9d7b1e693a416d2c0be1"
+  },
+  "scientific_series_complete": false
+}

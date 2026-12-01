@@ -1,0 +1,1260 @@
+{
+  "created_at": "2026-11-27T09:33:44.953980+00:00",
+  "config_sha256": "a639740319fd96b6fa40a7b5d9c347a477cee1b8d804213e2b132ad2b23ea020",
+  "inputs": [
+    {
+      "reference": "N_seed1",
+      "profile": "full",
+      "relative_path": "inputs/full/N_seed1/source.pdb",
+      "sha256": "9b0095da4721213be5f0122ab794253098f81cf5819aff3556000142c29d2b40"
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "dbox",
+      "relative_path": "inputs/dbox/N_seed1/source.pdb",
+      "sha256": "2bd3ae1c1744491daf032765e4602bad164c129fe958709c0a0a8179eef284e4"
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "full",
+      "relative_path": "inputs/full/N_seed2/source.pdb",
+      "sha256": "51db6d434c95ba9e9665678f96ecc8349880840a55eedc40ff1617893e24afcb"
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "dbox",
+      "relative_path": "inputs/dbox/N_seed2/source.pdb",
+      "sha256": "5367ce59aaba7c3f20a6158181a40504383a1bee9dbce662101c671017944dee"
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "full",
+      "relative_path": "inputs/full/N_seed3/source.pdb",
+      "sha256": "42e0ba507a25bff38f380d1e7e5e1365b2b186902f31eb9eebddb06b008e56fe"
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "dbox",
+      "relative_path": "inputs/dbox/N_seed3/source.pdb",
+      "sha256": "fd0c08fd2631c8c024c9a9aa2e2c0cfba9cd7546df2bf013974db40b0d2127f8"
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "full",
+      "relative_path": "inputs/full/V_seed1/source.pdb",
+      "sha256": "70f9e6376fbecedf006c40a402bd9fea8dbb573fb6e9cad57ef6a82966d99a6f"
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "dbox",
+      "relative_path": "inputs/dbox/V_seed1/source.pdb",
+      "sha256": "cd40e3e5ebcaff3331552ab782add20a244a46ea4c92dd19ded2e609dd14dfdc"
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "full",
+      "relative_path": "inputs/full/V_seed2/source.pdb",
+      "sha256": "fcb1f29bbf2bdae43bba0a71d8d42aad52cc787daf9195ca3125904c2ea01aec"
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "dbox",
+      "relative_path": "inputs/dbox/V_seed2/source.pdb",
+      "sha256": "5ebaf5f691b880cf5b1d9a9490764113d7e4f9b94babfb774ac16071f39f40b2"
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "full",
+      "relative_path": "inputs/full/V_seed3/source.pdb",
+      "sha256": "994ffa09417e6c4b9b2000695b296c43c6487cd0f9bfbff97060dad880019726"
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "dbox",
+      "relative_path": "inputs/dbox/V_seed3/source.pdb",
+      "sha256": "93336acb1318b2bc5a6804d380998d35cf466c9dc7f7542f599ce7586ca43d3d"
+    }
+  ],
+  "foldx": [
+    {
+      "reference": "N_seed1",
+      "profile": "full",
+      "pair": "VV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "full",
+      "pair": "VN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "full",
+      "pair": "NV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "full",
+      "pair": "NN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "dbox",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "dbox",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "dbox",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed1",
+      "profile": "dbox",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "full",
+      "pair": "VV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "full",
+      "pair": "VN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "full",
+      "pair": "NV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "full",
+      "pair": "NN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "dbox",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "dbox",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "dbox",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed2",
+      "profile": "dbox",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "full",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "full",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "full",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "full",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "dbox",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "dbox",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "dbox",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "N_seed3",
+      "profile": "dbox",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "full",
+      "pair": "VV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "full",
+      "pair": "VN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "full",
+      "pair": "NV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "full",
+      "pair": "NN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "dbox",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "dbox",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "dbox",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed1",
+      "profile": "dbox",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "full",
+      "pair": "VV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "full",
+      "pair": "VN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "full",
+      "pair": "NV",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "full",
+      "pair": "NN",
+      "foldx_state": "blocked_zinc_geometry",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "dbox",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "dbox",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "dbox",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed2",
+      "profile": "dbox",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "full",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "full",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "V"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "full",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "full",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "A",
+          "native": 590,
+          "target": "M"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "full 535-675 but zinc gate applies"
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "dbox",
+      "pair": "VV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "dbox",
+      "pair": "VN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "F"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "dbox",
+      "pair": "NV",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "V"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    },
+    {
+      "reference": "V_seed3",
+      "profile": "dbox",
+      "pair": "NN",
+      "foldx_state": "needs_foldx_executable",
+      "changes": [
+        {
+          "chain": "A",
+          "native": 549,
+          "target": "I"
+        },
+        {
+          "chain": "B",
+          "native": 291,
+          "target": "I"
+        }
+      ],
+      "scope": "Local D-box-Cdc20 geometry in capped truncated models. No binding free energy, inhibitory function, V590M/ZBR, Anapc10 or full APC/C inference."
+    }
+  ],
+  "md": [
+    {
+      "reference": "V_seed1",
+      "pair": "VV",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "VV",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "VN",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "VN",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NV",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NV",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NN",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "V_seed1",
+      "pair": "NN",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VV",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VV",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VN",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "VN",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NV",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NV",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NN",
+      "seed": 1101,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    },
+    {
+      "reference": "N_seed1",
+      "pair": "NN",
+      "seed": 2202,
+      "production_ns": 2.0,
+      "state": "not_started",
+      "profile": "dbox",
+      "includes_V590M": false
+    }
+  ],
+  "md_total_ns": 32.0,
+  "production_launched": false
+}

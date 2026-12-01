@@ -1,0 +1,13 @@
+{
+  "script_sha256": "f796dc2915340985a8ddc16da19d725a730f812683f2c852530b5cb7cea5991f",
+  "audit_sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a",
+  "same_script_as_start": true,
+  "outputs": {
+    "selected_model_membership.json": "7ae5c362bf0d51d446d6662d5daa184f1552abfec1180ae56b72873bcb60b54c",
+    "threshold_analysis.json": "7088ee1e9129c2e6eb8a1e6557dd9bf8564ba65ab37e799e59f8fc8a80110b78",
+    "threshold_summary.csv": "23020857cb9b66295e188161127136bc3f957303fdeda15823e37c6e5b34a5c1",
+    "verified_sources.json": "d3ece71ec949b52b80735d0b4f3f187f3680f1dc17c0369ee5e955b303a212c2",
+    "threshold_counts.csv": "ce30494f75ac61a055148ba24e73c1c0319ab7c3271d428b4e4376b280260e9f",
+    "execution_start.json": "50e25f0a8166c21f487ab2c54efe1d253741b7d54f5d6b322a904c6160a1f6e8"
+  }
+}

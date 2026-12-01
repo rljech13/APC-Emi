@@ -1,0 +1,19 @@
+{
+  "script_sha256": "593d3c1795c569651f0a266fd6a21a996d97651869e42167ad63fa3875c3db60",
+  "audit_sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a",
+  "verified_confidence_JSONs": 180,
+  "verified_CIF_hashes": 180,
+  "unique_models_summarised": 120,
+  "plotted_metric_values": 180,
+  "summary_rows": 12,
+  "new_predictions": false,
+  "S1_contacts_549_SC_at4_A": 0,
+  "S1_contacts_549_SC_at5_A": 20,
+  "outputs": {
+    "pairing_summary.json": "2093dc1aa7d467d1710e883077b5bbe87be910b7e40ebcaffa662862dc1e7c18",
+    "iptm_plot_points.json": "ea6039cd129a24270ad7d987620c8a62de3063af5d421a48dbf245baacb5a0c7",
+    "models_used.json": "c5dfb5ac79cbeed173e4575ccd55cc66a4985f64ae1ada143a4a63e54acadad3",
+    "pairing_summary.csv": "9aa8ad61eed2a5ec31b72cf34725bd0f47bec7d297a98c1d1eaec32cf384b06f",
+    "iptm_plot_points.csv": "2a6ba5fe7063341d13b0f07ac715bea16b827ac6cb364c86218547425b9dc1f2"
+  }
+}

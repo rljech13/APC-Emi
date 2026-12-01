@@ -1,0 +1,51 @@
+{
+  "question": "Does extending the deposited Hsl1 construct restore APC10 contacts without changing receptor composition or evaluation criteria?",
+  "design": "Follow-up selected after inspecting the original pilot; not a prospective replication of that pilot.",
+  "conditions": {
+    "L0": "Hsl1 deposited818–847 + full humanCDC20/APC10",
+    "L1": "L0 + full humanAPC1"
+  },
+  "changed_factor": "Hsl1 boundaries only: deposited828–837 (10aa) to818–847 (30aa), ten residues on each side; the original core is identical.",
+  "sequence": "SSYLEEQKPKRAALSDITNSFNKMNKQEGM",
+  "deposited_entity": "5G04 entity15",
+  "auth_first": 818,
+  "auth_last": 847,
+  "model_to_auth_offset": 817,
+  "matched_original_jobs": {
+    "L0_Hsl1_818_847_seed1": "H0_baseline_seed1",
+    "L0_Hsl1_818_847_seed2": "H0_baseline_seed2",
+    "L0_Hsl1_818_847_seed3": "H0_baseline_seed3",
+    "L1_Hsl1_818_847_APC1_seed1": "H1_add_APC1_seed1",
+    "L1_Hsl1_818_847_APC1_seed2": "H1_add_APC1_seed2",
+    "L1_Hsl1_818_847_APC1_seed3": "H1_add_APC1_seed3"
+  },
+  "model_seeds": [
+    1,
+    2,
+    3
+  ],
+  "samples_per_seed": 5,
+  "jobs": 6,
+  "nominal_models": 30,
+  "templates": "Enabled identically; no supplied coordinates, restraints, mutations or ranking-based model exclusion.",
+  "primary_criteria_inherited_from": "apc10_scaffold/protocol.json",
+  "primary_criteria_sha256": "d3d4baaecc115c63a18760e60beee44505bbfe18a8b21c92c4f0401773855dac",
+  "primary": "CDC20 CA168–471 fit; Hsl1828–831 backbone RMSD<=2A AND APC10 CA30–150 pose RMSD<=5A AND >=4of8 original native residue pairs recovered at4A.",
+  "contact_mapping": "New peptide model index = auth residue−817; old index = auth−827. Compare exactly the same original 8 pairs; do not include new contacts in the denominator.",
+  "repeatability": ">=3of5 samples passing in >=2of3 seeds, descriptive only; all30 samples reported.",
+  "interpretation_rules": [
+    "If both L0 and L1 improve, peptide boundaries can explain part of the original technical failure; do not attribute this to APC1 alone.",
+    "If only L1 passes reproducibly, report that the longer construct plus APC1 supports the human control geometry; no native-species causal claim.",
+    "If neither passes, report this targeted attempt as unsuccessful; do not change thresholds or expand allele calculations on this basis.",
+    "Templates enabled and boundary change are technical reconstruction checks, not binding-affinity or Emi2 inhibitory-function tests."
+  ],
+  "exit_rule": "One six-job boundary comparison, then inspect all results before considering any further composition.",
+  "literature": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12401543/",
+      "locator": "Results / Design of D-box peptides",
+      "used_for": "D-box tail and flanking positions8–12 contact APC10; supports testing construct boundaries, does not establish that these flanks rescue AF3."
+    }
+  ],
+  "status": "prepared_not_submitted"
+}

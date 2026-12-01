@@ -1,0 +1,497 @@
+reference,query_chain,query_residue,partner_chain,partner_description,partner_residue,cutoff_A
+5G04,L,27,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1355,4.0
+5G04,L,30,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1353,4.0
+5G04,L,30,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1354,4.0
+5G04,L,30,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1359,4.0
+5G04,L,31,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1351,4.0
+5G04,L,31,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1352,4.0
+5G04,L,31,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1353,4.0
+5G04,L,32,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1351,4.0
+5G04,L,32,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1352,4.0
+5G04,L,33,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1351,4.0
+5G04,L,34,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1351,4.0
+5G04,L,36,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1350,4.0
+5G04,L,36,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1351,4.0
+5G04,L,37,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1350,4.0
+5G04,L,38,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1285,4.0
+5G04,L,38,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1350,4.0
+5G04,L,39,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1350,4.0
+5G04,L,42,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1350,4.0
+5G04,L,42,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1351,4.0
+5G04,L,42,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1353,4.0
+5G04,L,43,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1353,4.0
+5G04,L,67,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1361,4.0
+5G04,L,69,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1398,4.0
+5G04,L,70,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1397,4.0
+5G04,L,70,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1398,4.0
+5G04,L,71,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1397,4.0
+5G04,L,71,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1456,4.0
+5G04,L,100,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1400,4.0
+5G04,L,100,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1401,4.0
+5G04,L,100,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1459,4.0
+5G04,L,100,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1511,4.0
+5G04,L,101,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1402,4.0
+5G04,L,101,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1591,4.0
+5G04,L,101,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1601,4.0
+5G04,L,102,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1601,4.0
+5G04,L,103,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1592,4.0
+5G04,L,103,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1594,4.0
+5G04,L,104,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1510,4.0
+5G04,L,104,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1511,4.0
+5G04,L,133,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1453,4.0
+5G04,L,133,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1455,4.0
+5G04,L,135,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1397,4.0
+5G04,L,135,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1398,4.0
+5G04,L,135,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1399,4.0
+5G04,L,135,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1400,4.0
+5G04,L,135,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1401,4.0
+5G04,L,23,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,614,4.0
+5G04,L,23,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,615,4.0
+5G04,L,28,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,615,4.0
+5G04,L,163,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,647,4.0
+5G04,L,167,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,708,4.0
+5G04,L,169,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,738,4.0
+5G04,L,170,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,738,4.0
+5G04,L,172,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,736,4.0
+5G04,L,173,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,735,4.0
+5G04,L,173,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,736,4.0
+5G04,L,173,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,737,4.0
+5G04,L,174,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,736,4.0
+5G04,L,176,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,703,4.0
+5G04,L,176,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,733,4.0
+5G04,L,177,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,703,4.0
+5G04,L,177,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,704,4.0
+5G04,L,177,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,707,4.0
+5G04,L,177,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,736,4.0
+5G04,L,179,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,515,4.0
+5G04,L,179,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,516,4.0
+5G04,L,179,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,545,4.0
+5G04,L,180,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,513,4.0
+5G04,L,180,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,670,4.0
+5G04,L,180,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,702,4.0
+5G04,L,180,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,703,4.0
+5G04,L,180,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,704,4.0
+5G04,L,181,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,674,4.0
+5G04,L,182,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,545,4.0
+5G04,L,182,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,639,4.0
+5G04,L,183,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,609,4.0
+5G04,L,183,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,635,4.0
+5G04,L,183,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,639,4.0
+5G04,L,183,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,670,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,541,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,544,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,545,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,578,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,602,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,609,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,610,4.0
+5G04,L,184,H,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,636,4.0
+5G04,L,57,R,CELL DIVISION CYCLE PROTEIN 20 HOMOLOG,171,4.0
+5G04,R,89,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1190,4.0
+5G04,R,90,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1191,4.0
+5G04,R,93,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1191,4.0
+5G04,R,93,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1195,4.0
+5G04,R,98,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1199,4.0
+5G04,R,112,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1198,4.0
+5G04,R,112,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1200,4.0
+5G04,R,113,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1198,4.0
+5G04,R,116,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1197,4.0
+5G04,R,116,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1198,4.0
+5G04,R,116,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1243,4.0
+5G04,R,116,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1244,4.0
+5G04,R,116,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1245,4.0
+5G04,R,117,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1198,4.0
+5G04,R,119,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1230,4.0
+5G04,R,119,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1241,4.0
+5G04,R,120,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1194,4.0
+5G04,R,120,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1197,4.0
+5G04,R,120,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1227,4.0
+5G04,R,120,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1230,4.0
+5G04,R,121,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1191,4.0
+5G04,R,125,A,ANAPHASE-PROMOTING COMPLEX SUBUNIT 1,1191,4.0
+5G04,R,74,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,465,4.0
+5G04,R,74,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,466,4.0
+5G04,R,75,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,277,4.0
+5G04,R,75,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,279,4.0
+5G04,R,76,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,309,4.0
+5G04,R,77,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,277,4.0
+5G04,R,77,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,279,4.0
+5G04,R,77,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,309,4.0
+5G04,R,78,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,305,4.0
+5G04,R,78,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,308,4.0
+5G04,R,78,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,309,4.0
+5G04,R,78,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,339,4.0
+5G04,R,78,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,342,4.0
+5G04,R,78,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,370,4.0
+5G04,R,78,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,374,4.0
+5G04,R,79,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,305,4.0
+5G04,R,79,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,366,4.0
+5G04,R,79,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,369,4.0
+5G04,R,79,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,370,4.0
+5G04,R,79,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,373,4.0
+5G04,R,79,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,400,4.0
+5G04,R,80,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,399,4.0
+5G04,R,80,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,400,4.0
+5G04,R,80,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,403,4.0
+5G04,R,80,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,434,4.0
+5G04,R,81,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,403,4.0
+5G04,R,82,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,465,4.0
+5G04,R,82,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,466,4.0
+5G04,R,83,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,407,4.0
+5G04,R,83,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,410,4.0
+5G04,R,83,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,422,4.0
+5G04,R,83,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,437,4.0
+5G04,R,83,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,438,4.0
+5G04,R,83,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,441,4.0
+5G04,R,83,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,472,4.0
+5G04,R,88,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,410,4.0
+5G04,R,88,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,411,4.0
+5G04,R,88,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,445,4.0
+5G04,R,91,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,411,4.0
+5G04,R,92,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,411,4.0
+5G04,R,92,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,413,4.0
+5G04,R,94,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,379,4.0
+5G04,R,95,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,379,4.0
+5G04,R,95,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,381,4.0
+5G04,R,95,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,411,4.0
+5G04,R,95,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,412,4.0
+5G04,R,95,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,413,4.0
+5G04,R,96,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,413,4.0
+5G04,R,129,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,345,4.0
+5G04,R,129,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,347,4.0
+5G04,R,129,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,377,4.0
+5G04,R,130,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,376,4.0
+5G04,R,130,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,377,4.0
+5G04,R,130,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,379,4.0
+5G04,R,130,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,411,4.0
+5G04,R,131,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,373,4.0
+5G04,R,131,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,376,4.0
+5G04,R,131,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,377,4.0
+5G04,R,131,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,388,4.0
+5G04,R,131,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,407,4.0
+5G04,R,133,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,308,4.0
+5G04,R,133,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,309,4.0
+5G04,R,134,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,308,4.0
+5G04,R,134,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,311,4.0
+5G04,R,134,C,CELL DIVISION CYCLE PROTEIN 23 HOMOLOG,343,4.0
+5G04,R,493,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,703,4.0
+5G04,R,493,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,704,4.0
+5G04,R,493,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,736,4.0
+5G04,R,494,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,704,4.0
+5G04,R,494,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,736,4.0
+5G04,R,494,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,738,4.0
+5G04,R,495,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,613,4.0
+5G04,R,496,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,515,4.0
+5G04,R,496,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,670,4.0
+5G04,R,497,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,545,4.0
+5G04,R,498,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,545,4.0
+5G04,R,498,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,639,4.0
+5G04,R,498,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,670,4.0
+5G04,R,499,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,541,4.0
+5G04,R,499,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,544,4.0
+5G04,R,499,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,575,4.0
+5G04,R,499,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,578,4.0
+5G04,R,499,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,606,4.0
+5G04,R,499,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,609,4.0
+5G04,R,499,F,CELL DIVISION CYCLE PROTEIN 27 HOMOLOG,610,4.0
+5G04,R,322,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,351,4.0
+5G04,R,342,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,382,4.0
+5G04,R,368,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,351,4.0
+5G04,R,369,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,349,4.0
+5G04,R,369,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,351,4.0
+5G04,R,369,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,352,4.0
+5G04,R,386,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,349,4.0
+5G04,R,388,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,347,4.0
+5G04,R,388,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,348,4.0
+5G04,R,388,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,349,4.0
+5G04,R,388,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,351,4.0
+5G04,R,389,J,CELL DIVISION CYCLE PROTEIN 16 HOMOLOG,347,4.0
+5G04,R,171,L,ANAPHASE-PROMOTING COMPLEX SUBUNIT 10,57,4.0
+5G04,R,95,O,ANAPHASE-PROMOTING COMPLEX SUBUNIT 5,296,4.0
+5G04,R,96,O,ANAPHASE-PROMOTING COMPLEX SUBUNIT 5,296,4.0
+5G04,R,99,O,ANAPHASE-PROMOTING COMPLEX SUBUNIT 5,293,4.0
+5G04,R,99,O,ANAPHASE-PROMOTING COMPLEX SUBUNIT 5,295,4.0
+5G04,R,100,O,ANAPHASE-PROMOTING COMPLEX SUBUNIT 5,293,4.0
+9GAW,L,30,A,Anaphase-promoting complex subunit 1,1353,4.0
+9GAW,L,30,A,Anaphase-promoting complex subunit 1,1354,4.0
+9GAW,L,31,A,Anaphase-promoting complex subunit 1,1351,4.0
+9GAW,L,31,A,Anaphase-promoting complex subunit 1,1352,4.0
+9GAW,L,31,A,Anaphase-promoting complex subunit 1,1353,4.0
+9GAW,L,32,A,Anaphase-promoting complex subunit 1,1351,4.0
+9GAW,L,32,A,Anaphase-promoting complex subunit 1,1352,4.0
+9GAW,L,33,A,Anaphase-promoting complex subunit 1,1350,4.0
+9GAW,L,33,A,Anaphase-promoting complex subunit 1,1351,4.0
+9GAW,L,36,A,Anaphase-promoting complex subunit 1,1285,4.0
+9GAW,L,36,A,Anaphase-promoting complex subunit 1,1350,4.0
+9GAW,L,36,A,Anaphase-promoting complex subunit 1,1351,4.0
+9GAW,L,38,A,Anaphase-promoting complex subunit 1,1350,4.0
+9GAW,L,39,A,Anaphase-promoting complex subunit 1,1350,4.0
+9GAW,L,41,A,Anaphase-promoting complex subunit 1,1350,4.0
+9GAW,L,42,A,Anaphase-promoting complex subunit 1,1350,4.0
+9GAW,L,42,A,Anaphase-promoting complex subunit 1,1351,4.0
+9GAW,L,42,A,Anaphase-promoting complex subunit 1,1352,4.0
+9GAW,L,42,A,Anaphase-promoting complex subunit 1,1353,4.0
+9GAW,L,67,A,Anaphase-promoting complex subunit 1,1361,4.0
+9GAW,L,69,A,Anaphase-promoting complex subunit 1,1357,4.0
+9GAW,L,69,A,Anaphase-promoting complex subunit 1,1398,4.0
+9GAW,L,70,A,Anaphase-promoting complex subunit 1,1394,4.0
+9GAW,L,70,A,Anaphase-promoting complex subunit 1,1397,4.0
+9GAW,L,70,A,Anaphase-promoting complex subunit 1,1398,4.0
+9GAW,L,71,A,Anaphase-promoting complex subunit 1,1397,4.0
+9GAW,L,71,A,Anaphase-promoting complex subunit 1,1455,4.0
+9GAW,L,71,A,Anaphase-promoting complex subunit 1,1456,4.0
+9GAW,L,100,A,Anaphase-promoting complex subunit 1,1400,4.0
+9GAW,L,100,A,Anaphase-promoting complex subunit 1,1402,4.0
+9GAW,L,100,A,Anaphase-promoting complex subunit 1,1459,4.0
+9GAW,L,101,A,Anaphase-promoting complex subunit 1,1402,4.0
+9GAW,L,101,A,Anaphase-promoting complex subunit 1,1591,4.0
+9GAW,L,101,A,Anaphase-promoting complex subunit 1,1601,4.0
+9GAW,L,102,A,Anaphase-promoting complex subunit 1,1600,4.0
+9GAW,L,102,A,Anaphase-promoting complex subunit 1,1601,4.0
+9GAW,L,103,A,Anaphase-promoting complex subunit 1,1510,4.0
+9GAW,L,103,A,Anaphase-promoting complex subunit 1,1591,4.0
+9GAW,L,103,A,Anaphase-promoting complex subunit 1,1594,4.0
+9GAW,L,103,A,Anaphase-promoting complex subunit 1,1598,4.0
+9GAW,L,103,A,Anaphase-promoting complex subunit 1,1601,4.0
+9GAW,L,104,A,Anaphase-promoting complex subunit 1,1402,4.0
+9GAW,L,104,A,Anaphase-promoting complex subunit 1,1510,4.0
+9GAW,L,104,A,Anaphase-promoting complex subunit 1,1511,4.0
+9GAW,L,133,A,Anaphase-promoting complex subunit 1,1397,4.0
+9GAW,L,133,A,Anaphase-promoting complex subunit 1,1453,4.0
+9GAW,L,135,A,Anaphase-promoting complex subunit 1,1399,4.0
+9GAW,L,17,P,Cell division cycle protein 27 homolog,581,4.0
+9GAW,L,19,P,Cell division cycle protein 27 homolog,581,4.0
+9GAW,L,20,P,Cell division cycle protein 27 homolog,581,4.0
+9GAW,L,23,P,Cell division cycle protein 27 homolog,615,4.0
+9GAW,L,170,P,Cell division cycle protein 27 homolog,707,4.0
+9GAW,L,170,P,Cell division cycle protein 27 homolog,711,4.0
+9GAW,L,170,P,Cell division cycle protein 27 homolog,738,4.0
+9GAW,L,171,P,Cell division cycle protein 27 homolog,738,4.0
+9GAW,L,172,P,Cell division cycle protein 27 homolog,736,4.0
+9GAW,L,172,P,Cell division cycle protein 27 homolog,738,4.0
+9GAW,L,172,P,Cell division cycle protein 27 homolog,767,4.0
+9GAW,L,172,P,Cell division cycle protein 27 homolog,769,4.0
+9GAW,L,173,P,Cell division cycle protein 27 homolog,736,4.0
+9GAW,L,173,P,Cell division cycle protein 27 homolog,738,4.0
+9GAW,L,174,P,Cell division cycle protein 27 homolog,735,4.0
+9GAW,L,174,P,Cell division cycle protein 27 homolog,736,4.0
+9GAW,L,174,P,Cell division cycle protein 27 homolog,737,4.0
+9GAW,L,174,P,Cell division cycle protein 27 homolog,766,4.0
+9GAW,L,174,P,Cell division cycle protein 27 homolog,768,4.0
+9GAW,L,175,P,Cell division cycle protein 27 homolog,733,4.0
+9GAW,L,175,P,Cell division cycle protein 27 homolog,735,4.0
+9GAW,L,175,P,Cell division cycle protein 27 homolog,736,4.0
+9GAW,L,176,P,Cell division cycle protein 27 homolog,545,4.0
+9GAW,L,176,P,Cell division cycle protein 27 homolog,546,4.0
+9GAW,L,177,P,Cell division cycle protein 27 homolog,703,4.0
+9GAW,L,178,P,Cell division cycle protein 27 homolog,703,4.0
+9GAW,L,178,P,Cell division cycle protein 27 homolog,704,4.0
+9GAW,L,178,P,Cell division cycle protein 27 homolog,736,4.0
+9GAW,L,178,P,Cell division cycle protein 27 homolog,739,4.0
+9GAW,L,179,P,Cell division cycle protein 27 homolog,547,4.0
+9GAW,L,180,P,Cell division cycle protein 27 homolog,515,4.0
+9GAW,L,180,P,Cell division cycle protein 27 homolog,545,4.0
+9GAW,L,180,P,Cell division cycle protein 27 homolog,546,4.0
+9GAW,L,181,P,Cell division cycle protein 27 homolog,513,4.0
+9GAW,L,181,P,Cell division cycle protein 27 homolog,702,4.0
+9GAW,L,181,P,Cell division cycle protein 27 homolog,703,4.0
+9GAW,L,181,P,Cell division cycle protein 27 homolog,704,4.0
+9GAW,L,182,P,Cell division cycle protein 27 homolog,674,4.0
+9GAW,L,182,P,Cell division cycle protein 27 homolog,704,4.0
+9GAW,L,183,P,Cell division cycle protein 27 homolog,545,4.0
+9GAW,L,183,P,Cell division cycle protein 27 homolog,639,4.0
+9GAW,L,184,P,Cell division cycle protein 27 homolog,609,4.0
+9GAW,L,184,P,Cell division cycle protein 27 homolog,636,4.0
+9GAW,L,184,P,Cell division cycle protein 27 homolog,639,4.0
+9GAW,L,184,P,Cell division cycle protein 27 homolog,668,4.0
+9GAW,L,184,P,Cell division cycle protein 27 homolog,670,4.0
+9GAW,L,184,P,Cell division cycle protein 27 homolog,671,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,541,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,544,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,545,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,575,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,578,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,590,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,602,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,606,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,609,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,610,4.0
+9GAW,L,185,P,Cell division cycle protein 27 homolog,636,4.0
+9GAW,L,177,Z,Anaphase-promoting complex subunit 7,153,4.0
+9GAW,R,1,A,Anaphase-promoting complex subunit 1,174,4.0
+9GAW,R,2,A,Anaphase-promoting complex subunit 1,174,4.0
+9GAW,R,5,A,Anaphase-promoting complex subunit 1,174,4.0
+9GAW,R,5,A,Anaphase-promoting complex subunit 1,211,4.0
+9GAW,R,5,A,Anaphase-promoting complex subunit 1,220,4.0
+9GAW,R,5,A,Anaphase-promoting complex subunit 1,221,4.0
+9GAW,R,5,A,Anaphase-promoting complex subunit 1,403,4.0
+9GAW,R,6,A,Anaphase-promoting complex subunit 1,207,4.0
+9GAW,R,8,A,Anaphase-promoting complex subunit 1,219,4.0
+9GAW,R,8,A,Anaphase-promoting complex subunit 1,400,4.0
+9GAW,R,8,A,Anaphase-promoting complex subunit 1,401,4.0
+9GAW,R,8,A,Anaphase-promoting complex subunit 1,403,4.0
+9GAW,R,9,A,Anaphase-promoting complex subunit 1,208,4.0
+9GAW,R,9,A,Anaphase-promoting complex subunit 1,211,4.0
+9GAW,R,9,A,Anaphase-promoting complex subunit 1,222,4.0
+9GAW,R,9,A,Anaphase-promoting complex subunit 1,403,4.0
+9GAW,R,12,A,Anaphase-promoting complex subunit 1,238,4.0
+9GAW,R,12,A,Anaphase-promoting complex subunit 1,282,4.0
+9GAW,R,12,A,Anaphase-promoting complex subunit 1,402,4.0
+9GAW,R,58,A,Anaphase-promoting complex subunit 1,1191,4.0
+9GAW,R,59,A,Anaphase-promoting complex subunit 1,1191,4.0
+9GAW,R,62,A,Anaphase-promoting complex subunit 1,1191,4.0
+9GAW,R,62,A,Anaphase-promoting complex subunit 1,1195,4.0
+9GAW,R,90,A,Anaphase-promoting complex subunit 1,1243,4.0
+9GAW,R,91,A,Anaphase-promoting complex subunit 1,1197,4.0
+9GAW,R,91,A,Anaphase-promoting complex subunit 1,1230,4.0
+9GAW,R,91,A,Anaphase-promoting complex subunit 1,1231,4.0
+9GAW,R,91,A,Anaphase-promoting complex subunit 1,1243,4.0
+9GAW,R,95,A,Anaphase-promoting complex subunit 1,1194,4.0
+9GAW,R,95,A,Anaphase-promoting complex subunit 1,1197,4.0
+9GAW,R,95,A,Anaphase-promoting complex subunit 1,1198,4.0
+9GAW,R,95,A,Anaphase-promoting complex subunit 1,1227,4.0
+9GAW,R,96,A,Anaphase-promoting complex subunit 1,1194,4.0
+9GAW,R,98,A,Anaphase-promoting complex subunit 1,1226,4.0
+9GAW,R,98,A,Anaphase-promoting complex subunit 1,1230,4.0
+9GAW,R,99,A,Anaphase-promoting complex subunit 1,1194,4.0
+9GAW,R,100,A,Anaphase-promoting complex subunit 1,1191,4.0
+9GAW,R,100,A,Anaphase-promoting complex subunit 1,1194,4.0
+9GAW,R,145,A,Anaphase-promoting complex subunit 1,1226,4.0
+9GAW,R,150,A,Anaphase-promoting complex subunit 1,1268,4.0
+9GAW,R,151,A,Anaphase-promoting complex subunit 1,1235,4.0
+9GAW,R,151,A,Anaphase-promoting complex subunit 1,1236,4.0
+9GAW,R,151,A,Anaphase-promoting complex subunit 1,1237,4.0
+9GAW,R,152,A,Anaphase-promoting complex subunit 1,1225,4.0
+9GAW,R,152,A,Anaphase-promoting complex subunit 1,1226,4.0
+9GAW,R,153,A,Anaphase-promoting complex subunit 1,1229,4.0
+9GAW,R,153,A,Anaphase-promoting complex subunit 1,1230,4.0
+9GAW,R,153,A,Anaphase-promoting complex subunit 1,1236,4.0
+9GAW,R,154,A,Anaphase-promoting complex subunit 1,1226,4.0
+9GAW,R,158,A,Anaphase-promoting complex subunit 1,1237,4.0
+9GAW,R,161,A,Anaphase-promoting complex subunit 1,1236,4.0
+9GAW,R,161,A,Anaphase-promoting complex subunit 1,1239,4.0
+9GAW,R,161,A,Anaphase-promoting complex subunit 1,1241,4.0
+9GAW,R,161,A,Anaphase-promoting complex subunit 1,1243,4.0
+9GAW,R,163,A,Anaphase-promoting complex subunit 1,1241,4.0
+9GAW,R,61,O,Anaphase-promoting complex subunit 5,296,4.0
+9GAW,R,147,K,Cell division cycle protein 16 homolog,352,4.0
+9GAW,R,148,K,Cell division cycle protein 16 homolog,337,4.0
+9GAW,R,148,K,Cell division cycle protein 16 homolog,340,4.0
+9GAW,R,148,K,Cell division cycle protein 16 homolog,344,4.0
+9GAW,R,148,K,Cell division cycle protein 16 homolog,355,4.0
+9GAW,R,148,K,Cell division cycle protein 16 homolog,356,4.0
+9GAW,R,148,K,Cell division cycle protein 16 homolog,359,4.0
+9GAW,R,149,K,Cell division cycle protein 16 homolog,352,4.0
+9GAW,R,150,K,Cell division cycle protein 16 homolog,344,4.0
+9GAW,R,150,K,Cell division cycle protein 16 homolog,349,4.0
+9GAW,R,150,K,Cell division cycle protein 16 homolog,352,4.0
+9GAW,R,324,J,Cell division cycle protein 27 homolog,777,4.0
+9GAW,R,366,J,Cell division cycle protein 27 homolog,773,4.0
+9GAW,R,367,J,Cell division cycle protein 27 homolog,764,4.0
+9GAW,R,368,J,Cell division cycle protein 27 homolog,776,4.0
+9GAW,R,368,J,Cell division cycle protein 27 homolog,777,4.0
+9GAW,R,368,J,Cell division cycle protein 27 homolog,780,4.0
+9GAW,R,388,J,Cell division cycle protein 27 homolog,741,4.0
+9GAW,R,388,J,Cell division cycle protein 27 homolog,748,4.0
+9GAW,R,388,J,Cell division cycle protein 27 homolog,760,4.0
+9GAW,R,389,J,Cell division cycle protein 27 homolog,757,4.0
+9GAW,R,389,J,Cell division cycle protein 27 homolog,760,4.0
+9GAW,R,486,J,Cell division cycle protein 27 homolog,547,4.0
+9GAW,R,487,J,Cell division cycle protein 27 homolog,736,4.0
+9GAW,R,487,J,Cell division cycle protein 27 homolog,772,4.0
+9GAW,R,488,J,Cell division cycle protein 27 homolog,703,4.0
+9GAW,R,489,J,Cell division cycle protein 27 homolog,703,4.0
+9GAW,R,489,J,Cell division cycle protein 27 homolog,704,4.0
+9GAW,R,489,J,Cell division cycle protein 27 homolog,707,4.0
+9GAW,R,489,J,Cell division cycle protein 27 homolog,736,4.0
+9GAW,R,489,J,Cell division cycle protein 27 homolog,738,4.0
+9GAW,R,489,J,Cell division cycle protein 27 homolog,739,4.0
+9GAW,R,490,J,Cell division cycle protein 27 homolog,775,4.0
+9GAW,R,491,J,Cell division cycle protein 27 homolog,639,4.0
+9GAW,R,491,J,Cell division cycle protein 27 homolog,674,4.0
+9GAW,R,491,J,Cell division cycle protein 27 homolog,677,4.0
+9GAW,R,491,J,Cell division cycle protein 27 homolog,704,4.0
+9GAW,R,492,J,Cell division cycle protein 27 homolog,639,4.0
+9GAW,R,492,J,Cell division cycle protein 27 homolog,646,4.0
+9GAW,R,492,J,Cell division cycle protein 27 homolog,647,4.0
+9GAW,R,494,J,Cell division cycle protein 27 homolog,545,4.0
+9GAW,R,494,J,Cell division cycle protein 27 homolog,670,4.0
+9GAW,R,494,J,Cell division cycle protein 27 homolog,704,4.0
+9GAW,R,495,J,Cell division cycle protein 27 homolog,609,4.0
+9GAW,R,495,J,Cell division cycle protein 27 homolog,635,4.0
+9GAW,R,495,J,Cell division cycle protein 27 homolog,639,4.0
+9GAW,R,495,J,Cell division cycle protein 27 homolog,670,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,541,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,544,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,575,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,578,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,602,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,606,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,609,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,610,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,613,4.0
+9GAW,R,496,J,Cell division cycle protein 27 homolog,636,4.0
+9GAW,R,393,Q,Cell division cycle protein 16 homolog,351,4.0
+9GAW,R,394,Q,Cell division cycle protein 16 homolog,351,4.0
+9GAW,R,2,V,Cell division cycle protein 23 homolog,431,4.0
+9GAW,R,8,V,Cell division cycle protein 23 homolog,461,4.0
+9GAW,R,42,V,Cell division cycle protein 23 homolog,280,4.0
+9GAW,R,43,V,Cell division cycle protein 23 homolog,310,4.0
+9GAW,R,44,V,Cell division cycle protein 23 homolog,277,4.0
+9GAW,R,45,V,Cell division cycle protein 23 homolog,277,4.0
+9GAW,R,45,V,Cell division cycle protein 23 homolog,279,4.0
+9GAW,R,45,V,Cell division cycle protein 23 homolog,309,4.0
+9GAW,R,46,V,Cell division cycle protein 23 homolog,309,4.0
+9GAW,R,46,V,Cell division cycle protein 23 homolog,434,4.0
+9GAW,R,47,V,Cell division cycle protein 23 homolog,305,4.0
+9GAW,R,47,V,Cell division cycle protein 23 homolog,308,4.0
+9GAW,R,47,V,Cell division cycle protein 23 homolog,309,4.0
+9GAW,R,47,V,Cell division cycle protein 23 homolog,339,4.0
+9GAW,R,47,V,Cell division cycle protein 23 homolog,370,4.0
+9GAW,R,47,V,Cell division cycle protein 23 homolog,374,4.0
+9GAW,R,48,V,Cell division cycle protein 23 homolog,305,4.0
+9GAW,R,48,V,Cell division cycle protein 23 homolog,366,4.0
+9GAW,R,48,V,Cell division cycle protein 23 homolog,369,4.0
+9GAW,R,48,V,Cell division cycle protein 23 homolog,370,4.0
+9GAW,R,48,V,Cell division cycle protein 23 homolog,373,4.0
+9GAW,R,48,V,Cell division cycle protein 23 homolog,400,4.0
+9GAW,R,49,V,Cell division cycle protein 23 homolog,399,4.0
+9GAW,R,49,V,Cell division cycle protein 23 homolog,403,4.0
+9GAW,R,49,V,Cell division cycle protein 23 homolog,434,4.0
+9GAW,R,49,V,Cell division cycle protein 23 homolog,435,4.0
+9GAW,R,50,V,Cell division cycle protein 23 homolog,373,4.0
+9GAW,R,50,V,Cell division cycle protein 23 homolog,407,4.0
+9GAW,R,51,V,Cell division cycle protein 23 homolog,466,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,403,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,410,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,422,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,437,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,438,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,441,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,466,4.0
+9GAW,R,52,V,Cell division cycle protein 23 homolog,468,4.0
+9GAW,R,53,V,Cell division cycle protein 23 homolog,466,4.0
+9GAW,R,53,V,Cell division cycle protein 23 homolog,468,4.0
+9GAW,R,57,V,Cell division cycle protein 23 homolog,411,4.0
+9GAW,R,58,V,Cell division cycle protein 23 homolog,413,4.0
+9GAW,R,61,V,Cell division cycle protein 23 homolog,379,4.0
+9GAW,R,61,V,Cell division cycle protein 23 homolog,411,4.0
+9GAW,R,64,V,Cell division cycle protein 23 homolog,376,4.0
+9GAW,R,64,V,Cell division cycle protein 23 homolog,377,4.0
+9GAW,R,64,V,Cell division cycle protein 23 homolog,379,4.0
+9GAW,R,65,V,Cell division cycle protein 23 homolog,379,4.0
+9GAW,R,124,V,Cell division cycle protein 23 homolog,345,4.0
+9GAW,R,126,V,Cell division cycle protein 23 homolog,377,4.0
+9GAW,R,127,V,Cell division cycle protein 23 homolog,376,4.0
+9GAW,R,127,V,Cell division cycle protein 23 homolog,377,4.0
+9GAW,R,127,V,Cell division cycle protein 23 homolog,411,4.0
+9GAW,R,128,V,Cell division cycle protein 23 homolog,373,4.0
+9GAW,R,128,V,Cell division cycle protein 23 homolog,376,4.0
+9GAW,R,128,V,Cell division cycle protein 23 homolog,377,4.0
+9GAW,R,128,V,Cell division cycle protein 23 homolog,407,4.0
+9GAW,R,128,V,Cell division cycle protein 23 homolog,411,4.0
+9GAW,R,130,V,Cell division cycle protein 23 homolog,308,4.0
+9GAW,R,130,V,Cell division cycle protein 23 homolog,309,4.0
+9GAW,R,130,V,Cell division cycle protein 23 homolog,373,4.0
+9GAW,R,131,V,Cell division cycle protein 23 homolog,309,4.0
+9GAW,R,132,V,Cell division cycle protein 23 homolog,466,4.0

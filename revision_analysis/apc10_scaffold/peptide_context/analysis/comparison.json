@@ -1,0 +1,251 @@
+{
+  "status": "all30_checked_no_repeatable_rescue",
+  "conditions": [
+    {
+      "condition": "H0_baseline",
+      "label": "10aa / no APC1",
+      "models": 15,
+      "primary_pass": 0,
+      "dbox_pose_le2A": 15,
+      "apc10_pose_le5A": 0,
+      "ref_contacts_ge4of8": 0,
+      "seeds": [
+        {
+          "seed": 1,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 2,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 3,
+          "models": 5,
+          "primary_pass": 0
+        }
+      ],
+      "repeatability_gate": false,
+      "metrics": {
+        "dbox_backbone_pose_rmsd_A": {
+          "median": 0.6904514930685444,
+          "min": 0.6536498293730341,
+          "max": 0.7805866675142842
+        },
+        "apc10_core_pose_rmsd_A": {
+          "median": 71.70793378328884,
+          "min": 69.5386942045278,
+          "max": 87.6586495316052
+        },
+        "hsl1_apc10_native_contact_recovery": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pae_Ccore_to_Bcore_median_A": {
+          "median": 28.7,
+          "min": 27.3,
+          "max": 29.2
+        }
+      }
+    },
+    {
+      "condition": "H1_add_APC1",
+      "label": "10aa / +APC1",
+      "models": 15,
+      "primary_pass": 1,
+      "dbox_pose_le2A": 15,
+      "apc10_pose_le5A": 10,
+      "ref_contacts_ge4of8": 1,
+      "seeds": [
+        {
+          "seed": 1,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 2,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 3,
+          "models": 5,
+          "primary_pass": 1
+        }
+      ],
+      "repeatability_gate": false,
+      "metrics": {
+        "dbox_backbone_pose_rmsd_A": {
+          "median": 0.6428874673082294,
+          "min": 0.5723135553481539,
+          "max": 0.7172213738084184
+        },
+        "apc10_core_pose_rmsd_A": {
+          "median": 4.626092980100219,
+          "min": 2.6549629039302682,
+          "max": 6.346143958316093
+        },
+        "hsl1_apc10_native_contact_recovery": {
+          "median": 0.375,
+          "min": 0.25,
+          "max": 0.5
+        },
+        "pae_Ccore_to_Bcore_median_A": {
+          "median": 14.2,
+          "min": 13.4,
+          "max": 14.8
+        }
+      }
+    },
+    {
+      "condition": "L0_Hsl1_818_847",
+      "label": "30aa / no APC1",
+      "models": 15,
+      "primary_pass": 0,
+      "dbox_pose_le2A": 15,
+      "apc10_pose_le5A": 0,
+      "ref_contacts_ge4of8": 0,
+      "seeds": [
+        {
+          "seed": 1,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 2,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 3,
+          "models": 5,
+          "primary_pass": 0
+        }
+      ],
+      "repeatability_gate": false,
+      "metrics": {
+        "dbox_backbone_pose_rmsd_A": {
+          "median": 0.7164440557433731,
+          "min": 0.6254400649670022,
+          "max": 0.8964550598729296
+        },
+        "apc10_core_pose_rmsd_A": {
+          "median": 70.7152786093017,
+          "min": 44.99982124241354,
+          "max": 86.52544944216825
+        },
+        "hsl1_apc10_native_contact_recovery": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pae_Ccore_to_Bcore_median_A": {
+          "median": 28.8,
+          "min": 28.4,
+          "max": 29.7
+        }
+      }
+    },
+    {
+      "condition": "L1_Hsl1_818_847_APC1",
+      "label": "30aa / +APC1",
+      "models": 15,
+      "primary_pass": 0,
+      "dbox_pose_le2A": 5,
+      "apc10_pose_le5A": 0,
+      "ref_contacts_ge4of8": 0,
+      "seeds": [
+        {
+          "seed": 1,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 2,
+          "models": 5,
+          "primary_pass": 0
+        },
+        {
+          "seed": 3,
+          "models": 5,
+          "primary_pass": 0
+        }
+      ],
+      "repeatability_gate": false,
+      "metrics": {
+        "dbox_backbone_pose_rmsd_A": {
+          "median": 18.733415681958714,
+          "min": 0.5887353217024636,
+          "max": 75.4231046762438
+        },
+        "apc10_core_pose_rmsd_A": {
+          "median": 11.770734972426434,
+          "min": 5.284350309546951,
+          "max": 68.9059033590016
+        },
+        "hsl1_apc10_native_contact_recovery": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.25
+        },
+        "pae_Ccore_to_Bcore_median_A": {
+          "median": 28.8,
+          "min": 12.2,
+          "max": 30.3
+        }
+      }
+    }
+  ],
+  "archive_checks": [
+    {
+      "job": "L0_Hsl1_818_847_seed1",
+      "sha256": "5edcc6d88c1306ea2f2c92eee97ff1cd4a4d3bab5d6fbd0010a197e0911cfbfe",
+      "CRC_valid": true,
+      "model_count": 5,
+      "full_PAE_count": 5
+    },
+    {
+      "job": "L0_Hsl1_818_847_seed2",
+      "sha256": "0e6b8db44a1835337e23ce6aae26d52d9e4f6ad2d99ee9f13836900b8b069b16",
+      "CRC_valid": true,
+      "model_count": 5,
+      "full_PAE_count": 5
+    },
+    {
+      "job": "L0_Hsl1_818_847_seed3",
+      "sha256": "a41cc7f3bd4b9d7e7a6c875fd2fa74a20b9200a86ccae9db87776c5b387e09bb",
+      "CRC_valid": true,
+      "model_count": 5,
+      "full_PAE_count": 5
+    },
+    {
+      "job": "L1_Hsl1_818_847_APC1_seed1",
+      "sha256": "1b67b2684fb00f395d5d0a6f29f95176018cecdc4cf07c9086a1acd7fe8c3727",
+      "CRC_valid": true,
+      "model_count": 5,
+      "full_PAE_count": 5
+    },
+    {
+      "job": "L1_Hsl1_818_847_APC1_seed2",
+      "sha256": "0a7c8b16d8a2137577a6f2c3ba11ded2fd38d7bc7be41e805ed64d03bd8d2d28",
+      "CRC_valid": true,
+      "model_count": 5,
+      "full_PAE_count": 5
+    },
+    {
+      "job": "L1_Hsl1_818_847_APC1_seed3",
+      "sha256": "93a8b9d9abc4d37fadef2f76467babb312237b049fd8bde6b7a305e19d677b72",
+      "CRC_valid": true,
+      "model_count": 5,
+      "full_PAE_count": 5
+    }
+  ],
+  "code_sha256": "df86ea01fabbec35c421b4cdaf74b6d326fd92d79d4855e15ad17e4b3424b758",
+  "original_table_sha256": "e9181660a13577701970fe675390abaea5b0225d6f162bb457ff91fa20307060",
+  "followup_table_sha256": "dd607b4207fda1c6e0ea05ae6ee16607cd03df7482e95003f997cdb108f56a10",
+  "analysis_sha256": "4998454f29438d7041f8edcaad2eee75c218ac31079042e84ba15abcb0e456e6",
+  "independent_checks": "Each of30scores checked by Bio.SVDSuperimposer and direct atom-pair distances versus KDTree in executed analyzer.",
+  "interpretation": "Longer Hsl1 did not restore the prespecified APC10 interface. This targeted boundary change is not an effective technical rescue under this protocol. No claim that boundary effects can never matter or that partial AF3 failure demonstrates biological incompatibility."
+}

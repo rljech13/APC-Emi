@@ -1,0 +1,489 @@
+{
+  "rows": [
+    {
+      "screen": "S1",
+      "pairing": "V/V",
+      "emi2": "dval",
+      "partner_set": "dval",
+      "partner": "Cdc20",
+      "selected_models": 15,
+      "contributing_seeds": 3,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Cdc20",
+      "score_all": {
+        "n": 15,
+        "median": 0.58,
+        "min": 0.57,
+        "max": 0.59
+      },
+      "whole_chain_min_A": {
+        "n": 15,
+        "median": 2.2042905888289788,
+        "min": 1.4057617152277269,
+        "max": 2.549186536917219
+      },
+      "variant_residue": 549,
+      "variant_any_A": {
+        "n": 15,
+        "median": 3.673974550810062,
+        "min": 3.460959837964029,
+        "max": 3.7729994699178
+      },
+      "variant_sidechain_A": {
+        "n": 15,
+        "median": 5.923219226062802,
+        "min": 5.684863410848144,
+        "max": 6.109353648300283
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S1",
+      "pairing": "V/N",
+      "emi2": "dval",
+      "partner_set": "dnai",
+      "partner": "Cdc20",
+      "selected_models": 5,
+      "contributing_seeds": 1,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Cdc20",
+      "score_all": {
+        "n": 15,
+        "median": 0.16,
+        "min": 0.09,
+        "max": 0.59
+      },
+      "whole_chain_min_A": {
+        "n": 5,
+        "median": 2.1101594726465587,
+        "min": 1.8757659768745136,
+        "max": 2.3080671567352624
+      },
+      "variant_residue": 549,
+      "variant_any_A": {
+        "n": 5,
+        "median": 3.6550439121849148,
+        "min": 3.540907228380886,
+        "max": 3.7220926909468552
+      },
+      "variant_sidechain_A": {
+        "n": 5,
+        "median": 5.926776948730228,
+        "min": 5.896520075434323,
+        "max": 5.981986793699899
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S1",
+      "pairing": "N/V",
+      "emi2": "dnai",
+      "partner_set": "dval",
+      "partner": "Cdc20",
+      "selected_models": 10,
+      "contributing_seeds": 2,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Cdc20",
+      "score_all": {
+        "n": 15,
+        "median": 0.59,
+        "min": 0.12,
+        "max": 0.6
+      },
+      "whole_chain_min_A": {
+        "n": 10,
+        "median": 2.2291489336436854,
+        "min": 0.9000377769849441,
+        "max": 2.3411591146267696
+      },
+      "variant_residue": 549,
+      "variant_any_A": {
+        "n": 10,
+        "median": 3.8540080331751225,
+        "min": 3.5987649270270485,
+        "max": 3.9335152217831824
+      },
+      "variant_sidechain_A": {
+        "n": 10,
+        "median": 4.611498515185639,
+        "min": 4.476408046637392,
+        "max": 4.914719320571623
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 10
+    },
+    {
+      "screen": "S1",
+      "pairing": "N/N",
+      "emi2": "dnai",
+      "partner_set": "dnai",
+      "partner": "Cdc20",
+      "selected_models": 15,
+      "contributing_seeds": 3,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Cdc20",
+      "score_all": {
+        "n": 15,
+        "median": 0.58,
+        "min": 0.52,
+        "max": 0.6
+      },
+      "whole_chain_min_A": {
+        "n": 15,
+        "median": 2.135160415519171,
+        "min": 1.636359984844411,
+        "max": 2.401722298684842
+      },
+      "variant_residue": 549,
+      "variant_any_A": {
+        "n": 15,
+        "median": 3.828238498317472,
+        "min": 3.627307679257439,
+        "max": 3.9518445060503082
+      },
+      "variant_sidechain_A": {
+        "n": 15,
+        "median": 4.715789435502819,
+        "min": 4.214951126644293,
+        "max": 5.462715167387003
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 10
+    },
+    {
+      "screen": "S2b",
+      "pairing": "V/V",
+      "emi2": "dval",
+      "partner_set": "dval",
+      "partner": "Anapc2",
+      "selected_models": 10,
+      "contributing_seeds": 2,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.54,
+        "min": 0.53,
+        "max": 0.57
+      },
+      "whole_chain_min_A": {
+        "n": 10,
+        "median": 2.1082476144038287,
+        "min": 1.3301221748395897,
+        "max": 2.3993109427500214
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 10,
+        "median": 14.098749349285207,
+        "min": 13.824392572550881,
+        "max": 14.351507412115284
+      },
+      "variant_sidechain_A": {
+        "n": 10,
+        "median": 14.098749349285207,
+        "min": 13.824392572550881,
+        "max": 14.351507412115284
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S2b",
+      "pairing": "V/V",
+      "emi2": "dval",
+      "partner_set": "dval",
+      "partner": "Anapc11",
+      "selected_models": 10,
+      "contributing_seeds": 2,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.59,
+        "min": 0.28,
+        "max": 0.62
+      },
+      "whole_chain_min_A": {
+        "n": 10,
+        "median": 2.5995611978774837,
+        "min": 2.414418770636114,
+        "max": 2.6993410306961954
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 10,
+        "median": 6.838225310213742,
+        "min": 6.635574805546239,
+        "max": 7.122402544085808
+      },
+      "variant_sidechain_A": {
+        "n": 10,
+        "median": 7.356982161944776,
+        "min": 7.266521726383264,
+        "max": 7.621336562572211
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S2b",
+      "pairing": "V/N",
+      "emi2": "dval",
+      "partner_set": "dnai",
+      "partner": "Anapc2",
+      "selected_models": 15,
+      "contributing_seeds": 3,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.54,
+        "min": 0.53,
+        "max": 0.58
+      },
+      "whole_chain_min_A": {
+        "n": 15,
+        "median": 2.181755485841621,
+        "min": 1.3874170245459758,
+        "max": 2.564244138142855
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 15,
+        "median": 14.069298418897796,
+        "min": 13.746968029351054,
+        "max": 14.622665454697376
+      },
+      "variant_sidechain_A": {
+        "n": 15,
+        "median": 14.069298418897796,
+        "min": 13.746968029351054,
+        "max": 14.622665454697376
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S2b",
+      "pairing": "V/N",
+      "emi2": "dval",
+      "partner_set": "dnai",
+      "partner": "Anapc11",
+      "selected_models": 15,
+      "contributing_seeds": 3,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.61,
+        "min": 0.58,
+        "max": 0.63
+      },
+      "whole_chain_min_A": {
+        "n": 15,
+        "median": 2.6269625044906886,
+        "min": 2.3325284564180566,
+        "max": 2.7728139136984997
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 15,
+        "median": 6.91988692104141,
+        "min": 6.521766478493384,
+        "max": 7.192480170288967
+      },
+      "variant_sidechain_A": {
+        "n": 15,
+        "median": 7.433243437423533,
+        "min": 7.300101711620187,
+        "max": 7.703969496305135
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S2b",
+      "pairing": "N/V",
+      "emi2": "dnai",
+      "partner_set": "dval",
+      "partner": "Anapc2",
+      "selected_models": 15,
+      "contributing_seeds": 3,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.54,
+        "min": 0.53,
+        "max": 0.57
+      },
+      "whole_chain_min_A": {
+        "n": 15,
+        "median": 2.1626525379727557,
+        "min": 1.5440534317179582,
+        "max": 2.474884441746725
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 15,
+        "median": 12.298894055971049,
+        "min": 11.435020332294997,
+        "max": 13.17522227516485
+      },
+      "variant_sidechain_A": {
+        "n": 15,
+        "median": 12.298894055971049,
+        "min": 11.435020332294997,
+        "max": 13.17522227516485
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S2b",
+      "pairing": "N/V",
+      "emi2": "dnai",
+      "partner_set": "dval",
+      "partner": "Anapc11",
+      "selected_models": 15,
+      "contributing_seeds": 3,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.59,
+        "min": 0.57,
+        "max": 0.63
+      },
+      "whole_chain_min_A": {
+        "n": 15,
+        "median": 2.6431337461430133,
+        "min": 2.225822544588853,
+        "max": 2.7329635928786176
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 15,
+        "median": 6.9007758259488465,
+        "min": 6.68610237731969,
+        "max": 7.148468437364747
+      },
+      "variant_sidechain_A": {
+        "n": 15,
+        "median": 7.263476096195265,
+        "min": 7.054312936069676,
+        "max": 7.5596693710770175
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S2b",
+      "pairing": "N/N",
+      "emi2": "dnai",
+      "partner_set": "dnai",
+      "partner": "Anapc2",
+      "selected_models": 10,
+      "contributing_seeds": 2,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.54,
+        "min": 0.52,
+        "max": 0.57
+      },
+      "whole_chain_min_A": {
+        "n": 10,
+        "median": 2.3433690402701153,
+        "min": 1.624589178838761,
+        "max": 2.4828397048541015
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 10,
+        "median": 12.370652151798868,
+        "min": 11.675536604370695,
+        "max": 12.837961948845306
+      },
+      "variant_sidechain_A": {
+        "n": 10,
+        "median": 12.370652151798868,
+        "min": 11.675536604370695,
+        "max": 12.837961948845306
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    },
+    {
+      "screen": "S2b",
+      "pairing": "N/N",
+      "emi2": "dnai",
+      "partner_set": "dnai",
+      "partner": "Anapc11",
+      "selected_models": 10,
+      "contributing_seeds": 2,
+      "all_models": 15,
+      "all_seeds": 3,
+      "filter_pair": "Emi2–Anapc11",
+      "score_all": {
+        "n": 15,
+        "median": 0.61,
+        "min": 0.29,
+        "max": 0.62
+      },
+      "whole_chain_min_A": {
+        "n": 10,
+        "median": 2.498203733834404,
+        "min": 2.1422814941085586,
+        "max": 2.6602355158895232
+      },
+      "variant_residue": 590,
+      "variant_any_A": {
+        "n": 10,
+        "median": 6.951387851218611,
+        "min": 6.800005588232996,
+        "max": 7.103391373140016
+      },
+      "variant_sidechain_A": {
+        "n": 10,
+        "median": 7.283187306488255,
+        "min": 7.0407471194469124,
+        "max": 7.416836926884667
+      },
+      "sidechain_contacts_le4": 0,
+      "sidechain_contacts_le5": 0
+    }
+  ],
+  "pairing_order": [
+    "V/V",
+    "V/N",
+    "N/V",
+    "N/N"
+  ],
+  "notes": {
+    "score_selection": "All 15 models per pairing, including those below the operational cutoff.",
+    "distance_selection": "Only primary-pair score >=0.50: S1 Emi2–Cdc20, S2b Emi2–Anapc11. The same S2b subset is used for Anapc2 and Anapc11.",
+    "distance_definition": "Per-model minimum heavy-atom distances, then median and range across the indicated models. Whole-chain minima include all supplied Emi2 residues; residue-specific side-chain minima exclude backbone atoms on Emi2.",
+    "replication": "3 seeds × 5 correlated diffusion samples; no biological replicates or equivalence test.",
+    "missing_interfaces": "No distance summary is interpreted for Anapc10 or Anapc1.",
+    "species_scope": "Sequence comparisons: D. valentini, D. r. nairensis, D. mixta. Saved S1/S2b/S3 structural screens: only D. valentini and D. r. nairensis. Ala590 in D. mixta was not structurally assessed.",
+    "structural_limitations": "All saved S2b structures lack explicit Zn. Partial models and scores do not determine binding affinity or APC/C inhibition.",
+    "source_of_geometry": "Previously audited per-model table; distances were not independently recomputed in this turn."
+  },
+  "input_sha256": "a8aa652acbd1c5768708f5771cad879621ce9ac05c03c560d3ef89ca5225ef6a"
+}

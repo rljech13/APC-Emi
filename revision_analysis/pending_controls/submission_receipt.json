@@ -1,0 +1,85 @@
+{
+  "observed_utc": "2026-12-01T01:55:10.488850+00:00",
+  "service": "https://alphafoldserver.com/",
+  "upload_sha256": "3b0c55e938c88b7fab165a92f52b4b1efaaa6dbe6fe5a7a38850450edc146546",
+  "protocol_sha256": "318f7886053974a3946a070e4c171df8a17753688155b87f090b044d7864cb52",
+  "jobs": [
+    {
+      "name": "PILOT_S2b_Emi2Dval_APCDval_Zn0_seed1",
+      "input_seed": 1,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "PILOT_S2b_Emi2Dval_APCDval_Zn5_seed1",
+      "input_seed": 1,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "PILOT_S2b_Emi2Dval_APCDval_Zn0_seed2",
+      "input_seed": 2,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "PILOT_S2b_Emi2Dval_APCDval_Zn5_seed2",
+      "input_seed": 2,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "PILOT_S2b_Emi2Dval_APCDval_Zn0_seed3",
+      "input_seed": 3,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "PILOT_S2b_Emi2Dval_APCDval_Zn5_seed3",
+      "input_seed": 3,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "CONTROL_Human_EMI1_APC2_APC11_Zn5_seed1",
+      "input_seed": 1,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "CONTROL_Human_EMI1_APC2_APC11_Zn5_seed2",
+      "input_seed": 2,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "CONTROL_Human_EMI1_APC2_APC11_Zn5_seed3",
+      "input_seed": 3,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "H4_conditional_APC16_seed1",
+      "input_seed": 1,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "H4_conditional_APC16_seed2",
+      "input_seed": 2,
+      "state": "Pending",
+      "expected_samples": 5
+    },
+    {
+      "name": "H4_conditional_APC16_seed3",
+      "input_seed": 3,
+      "state": "Pending",
+      "expected_samples": 5
+    }
+  ],
+  "quota_before": 30,
+  "quota_after": 18,
+  "UI_verification": "All nine Zn-pilot jobs and first two H4 jobs showed Pending; final H4seed3 separately confirmed Pending after asynchronous refresh. Preview names/seeds checked before each submission. No duplicate submission.",
+  "results_available": false,
+  "extension_submitted": false
+}

@@ -1,0 +1,64 @@
+{
+  "primary_question": "Does adding APC1 and the APC3 dimer restore the experimental APC10 co-receptor arrangement in a matched human pilot?",
+  "conditions": {
+    "H0": "CDC20+APC10+Hsl1(828–837)",
+    "H1": "H0+full APC1",
+    "H2": "H0+two identical full APC3 chains",
+    "H3": "H0+full APC1+two full APC3 chains"
+  },
+  "why_full_length": "Largest primary human input4285 standard protein residues; within current5000-token server limit. No new arbitrary fragment boundaries.",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "expected_samples_per_job": 5,
+  "nominal_primary_jobs": 12,
+  "nominal_primary_models": 60,
+  "templates": "Enabled identically for all protein entities, no externally imposed coordinates. Technical reconstruction control, not an independent test of binding or functional specificity.",
+  "positive_control": "Human receptor with experimentally observed Hsl1 peptide from5G04; Hsl1 is yeast, APC/C proteins human. This is not an Emi2 biological assay.",
+  "per_model_primary_geometry_screen": {
+    "fit": "Full-sequence residue mapping, then CA Kabsch on human CDC20 residues168–471; transform every chain identically, no local fit of APC10 or Hsl1.",
+    "Dbox_backbone_pose_RMSD_A_max": 2.0,
+    "Dbox_atoms": "Hsl1828–831 N/CA/C/O",
+    "APC10_core_CA_pose_RMSD_A_max": 5.0,
+    "APC10_core_reference_residues": [
+      30,
+      150
+    ],
+    "APC10_Hsl1_native_contact_pair_recovery_min": 0.5,
+    "native_contact_definition": "5G04 Hsl1833–837 versusAPC10 heavy-atom residue pairs<=4A; use identical4A cutoff for prediction.",
+    "interpretation": "All three screens must pass. Proposed technical thresholds, not experimentally calibrated functional cutoffs; report raw distributions and sensitivity3/5/8A for APC10 pose."
+  },
+  "secondary_metrics": [
+    "APC10–APC1 native contact recovery",
+    "APC10 IR-tail–APC3 pocket contacts",
+    "CDC20 IR-tail–other APC3 pocket contacts",
+    "APC3 dimer geometry after one common scaffold fit; consider both assignments of identical copies with a single coherent assignment",
+    "Local pLDDT and complete PAE matrices for receptor–scaffold and APC1–APC3 placement",
+    "Heavy-atom and backbone severe proximity screens",
+    "All models and seeds including failures"
+  ],
+  "condition_reproducibility_gate": "At least3of5samples pass all primary geometry screens in at least2of3seeds; descriptive pilot gate, not a statistical significance or biological replication criterion.",
+  "interpretation_rules": [
+    "If H0 fails and H3 passes reproducibly, added composition supports this technical scaffold explanation in the human pilot; original lizard prediction failure is not thereby causally established.",
+    "If H0 also passes, report the new baseline; do not claim a rescue caused by scaffold addition.",
+    "If H1 orH2 alone passes, retain this simpler sufficient composition for the next technical comparison.",
+    "If H3 fails, optionalH4 adds one fullAPC16 chain:3jobs, nominal15models; APC16 is a knownAPC3-associated assembly subunit, not a demonstrated mandatory ingredient.",
+    "If H3 andH4 fail, stop allele expansion and inspect domain/context/PAE before adding further subunits."
+  ],
+  "next_native_stage": {
+    "first_taxon": "Dval, because an existing full APC1 sequence is available; independently supported native APC3 must first be obtained.",
+    "paired_design": "Existing S1 composition versus the successful scaffold composition, identical Emi2535–675/CDC20/APC10 sequences andZn2,3same seeds each:6jobs nominal30models.",
+    "sequence_constraints": "Preserve native C-termini/IR tails. Do not splice nairensis APC1 across its unknown region or silently use human APC3 as a native sequence. If H4 is selected, obtain native APC16 before including it.",
+    "later_alleles": "After a successful Dval technical check, compare four Emi2/CDC20 pairings first on one fixed documented scaffold; labels then refer to Emi2/CDC20 only, not a complete parental APC/C."
+  },
+  "submission_status": "prepared_not_submitted",
+  "sources": [
+    "https://www.rcsb.org/structure/5G04",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608048/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4444369/",
+    "https://github.com/google-deepmind/alphafold/blob/main/server/README.md",
+    "https://alphafoldserver.com/about"
+  ]
+}

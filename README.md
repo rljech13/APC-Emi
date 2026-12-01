@@ -1,43 +1,60 @@
-# APC/C–Emi2 (Darevskia)
+# APC/C–Emi2 in the sexual progenitors of hybrid parthenogenetic Darevskia
 
-Structural analysis behind the manuscript on Emi2–APC/C compatibility in rock lizards: AlphaFold3 screens, the distance scripts, and Figures 2, S1 and S2.
+Sequence comparison and structural mapping for the revised manuscript. Quantitative structural screens compare **D. valentini** and **D. r. nairensis**. **D. mixta** contributes to sequence comparisons only; its Emi2 Ala590 variant was not structurally modelled.
 
-Gene annotation is described in the manuscript. The amino-acid sequences used as model input are in `Fasta/`.
+## Reproduce the revision analyses
 
-## Layout
+```bash
+python3 -m venv .venv-revision
+.venv-revision/bin/pip install -r revision_analysis/requirements.txt
+.venv-revision/bin/python revision_analysis/reproduce.py
+```
 
-| Path | What it is |
+This checks source hashes and reproduces thresholds, the four-pairing table (Table S1), the confidence plot (Figure S5), overlap sensitivity, Figure 2 and the Figure S2 sampling audit. No prediction or simulation is launched. The publication-analysis environment is separate from the historical simulation environment.
+
+```bash
+# Retrieve the selected public raw data; verify every asset SHA-256.
+.venv-revision/bin/python revision_analysis/fetch_data.py
+.venv-revision/bin/python revision_analysis/reproduce.py --with-controls
+# MD endpoint analysis additionally requires OpenMM; no GPU production is run.
+.venv-revision/bin/pip install openmm==8.6.1
+.venv-revision/bin/python revision_experiment/analyze_md_results.py --work revision_data/md/work --out revision_analysis/md_reproduced_reports
+```
+
+Versioned public URLs and hashes are in `revision_analysis/data_assets.json`. Downloads retain the 18 original AlphaFold Server control archives with their output-terms notices, plus selected MD inputs, coordinates, trajectories, states and numeric time series. Historical S1/S2b/S3 full PAE matrices were not recovered; their saved coordinates and summary-confidence files remain available. The package does not independently validate gene reconstruction from primary reads.
+
+## File map
+
+| Path | Contents |
 |---|---|
-| `Fasta/` | Inferred amino-acid sequences, AF3 job inputs, monomer and complex models |
-| `AF3_results_S1/` | Screen S1: Emi2 535–675 + Cdc20 + Anapc10 (12 jobs × 5 models) |
-| `AF3_results_S2b/` | Screen S2b: Emi2 + Anapc2 catalytic fragment + Anapc11 |
-| `AF3_results_S3/` | Screen S3: Emi2 + Anapc1 950–1250 |
-| `Interface_variability/` | Dual-side substitution test and distance matrices |
-| `Figures/` | Figure 2, Supplementary Figures S1 and S2, and the scripts that draw them |
+| `Fasta/`, `AF3_results_S1/`, `AF3_results_S2b/`, `AF3_results_S3/` | Original sequence inputs, saved coordinates and summary confidences |
+| `revision_analysis/inputs/audited_model_data.json` | Per-model measurements and exact source hashes |
+| `revision_analysis/audit_models.py` | Coordinate/confidence audit from saved originals |
+| `revision_analysis/threshold_sensitivity/` | Seven thresholds and model membership |
+| `revision_analysis/pairing_results/` | Table S1, confidence points, Figure S5 |
+| `revision_analysis/figure2_revision/`, `figureS1_revision/` | Revised figures, numeric plot data and captions |
+| `revision_analysis/figureS2_sampling/` | Explicit Figure S2 membership and complete-profile reconciliation |
+| `revision_experiment/` | Executed short MD protocol/code; Table S2 and Figure S3 |
+| `revision_analysis/apc10_scaffold/` | Six completed human reconstruction controls, Table S3 and Figure S4 |
+| `revision_analysis/pending_controls/` | Zn/APC16 inputs and presubmission criteria; excluded from completed results until analysed |
+| `revision_analysis/provenance/` | Original/distributed hashes and reproduction checks |
 
-Scripts resolve the project root from `__file__`. They were checked with the local environment at `~/Desktop/emi2_viz_venv` (`biopython`, `pandas`, `numpy`, `scipy`, `gemmi`, `matplotlib`, `Pillow`).
+## Sampling and distances
 
-## What is not in this tree
+S1 and S2b each contain four pairings × three input seeds × five correlated diffusion samples: 60 predictions per screen. Selection uses Emi2–Cdc20 chain-pair ipTM ≥0.50 in S1 (45 models) and Emi2–Anapc11 chain-pair ipTM ≥0.50 in S2b (50 models). The same S2b subset supplies both partner-distance summaries. Recovery frequencies are not binding probabilities or affinities; prediction samples are not biological replicates.
 
-Left on the Desktop copy because they are large and not required to re-run the distance and confidence scripts:
+S3 has **60 stored files but 30 unique coordinate sets** from six unique sequence/seed inputs. Parental labels for the identical Anapc1 fragment duplicate inputs/outputs; none passes the filter. These duplicates supply no extra independent replication.
 
-- AlphaFold3 MSAs and template hits
-- `*_full_data_*.json` (per-atom confidence dumps, about 1.1 GB)
-- Raw unzip folders `AF3_results_incoming` and `AF3_results_incoming2` (duplicates of S2b/S3)
-- Genome scaffold `DM1.ragtag.scaffold.fasta` (1.3 GB)
-- Superseded figure renders
+Table S1 and Figure 2c use all selected models. The retained Figure S2 uses **sample 0 from each selected sequence-pair/seed job**: nine S1 and ten S2b representatives. All 454 Cdc20 and 548 Anapc2 source values are numerically reproduced within 0.000006 Å; the historical producer execution log was not recovered. The three labelled representative medians are 35.69/42.29/58.57 Å, versus 37.43/44.18/62.01 Å across all models; respective single-model minima are 29.30/36.13/51.45 Å. Representative profiles must not be labelled full-ensemble summaries.
 
-There is no script for the sequence inference in the methods (tBLASTn, STAR, bcftools, BWA). Those steps were done outside this tree; the resulting FASTA files are in `Fasta/`.
+A residue-to-partner distance uses the residue and the whole partner. A residue-pair distance uses two specified residues. Unless marked side-chain-only, all non-hydrogen atoms are included. Figure S2 transforms distance as exp[−d/(4.5 Å)], suppresses values below 0.04 and applies a five-residue mean. Red marker heights are schematic. **Contact calls use raw model distances, not smoothed curve height.**
 
-The older CombFold / ColabFold exploration (human APC/C, PDB 2RT9 and 4UI9) is not part of this repository.
+## Completed experiments and scope
 
-## Check
+MD: **16 × 2 ns = 32 ns**, two parental starting conformations × four sequence combinations × two velocity seeds (1101,2202). Constructs contain Emi2 535–560 and Cdc20 117–454; V590M, ZBR, Anapc10 and the complete APC/C are absent. The retained window is 0.4–2.0 ns, 161 frames per trajectory. RMSD is relative to each prepared start after Cdc20 fitting. Transient Ile549 contacts in MD are distinct from the static-model observations. The executed XML is `amber14/tip3pfb.xml` (**TIP3P-FB**); the legacy `water_model: tip3p` label is retained in the frozen config to preserve its checksum. XML files determine the force field.
 
-Re-run on the copied models (25 Sep 2026):
+The 90 completed APC10 controls are six human APC/C–Hsl1 conditions × three seeds × five samples, with templates enabled. APC1 improves approximate APC10 placement in the short-peptide condition (median pose RMSD 71.71 →4.63 Å), but only 1/15 models passes all strict criteria and no condition passes the repeatability gate. Human reconstruction controls do not replace native Emi2 comparisons.
 
-- S1 confidence table: Emi2–Cdc20 `pair_ipTM` median 0.58. The two-sided test counts 45 engaged models (`pair_ipTM` ≥ 0.50).
-- S2b: 50 engaged models. Residue 590 is 6.9 Å from Anapc11 and 13.5 Å from Anapc2, as in the manuscript.
-- Partner-side distances in Supplementary Fig. S2: Cdc20 V291I 36 Å, Anapc2 V632A 42 Å, Anapc2 P654L 59 Å.
-- Figure scripts write `Figure_2_model_and_map` and `Figure_S_subs_vs_interface`. `Figure_S1.png` is the cropped D-box figure.
+The assessed static geometries do not show direct contacts between the examined parental variable sites. This does not establish equal affinity, inhibitory activity or a complete assembly. Original S2b structures have **no explicit Zn**; native Anapc10/Anapc1 interfaces remain unresolved. FoldX was an unexecuted optional branch and supplies no results. Pending controls are reported separately.
 
-`py_compile` passed for the analysis scripts. ChimeraX session files are not part of this repository; the published panels are the matplotlib figures.
+Original execution hashes and portable distribution hashes are distinguished. Code changes provide repository-relative paths and public inputs. Historical environments are not reconstructed from newly installed packages. Manuscript wording proposals remain proposals; comments/suggestions are not automatically accepted. AlphaFold Server outputs retain the terms in their archives; no new licence over third-party outputs is asserted.

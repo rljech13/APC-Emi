@@ -1,0 +1,21 @@
+Figure S2 sampling reconciliation — 1 December 2026
+
+The two retained profiles are reproduced from diffusion sample 0 of each operationally selected sequence-pair/seed job: nine S1 representatives and ten S2b representatives. The complete profiles were checked (454 Cdc20 and 548 Anapc2 residues), with maximum absolute differences of 0.00000549 and 0.00000507 A. These small differences are consistent with numerical precision. The historical execution log was not recovered; this is numerical reconstruction of the source values, not proof of a particular historical script execution.
+
+Selection: Emi2–Cdc20 pair_ipTM >=0.50 in S1; Emi2–Anapc11 pair_ipTM >=0.50 in S2b. Each selected job contributes five models to Table S1/Figure 2c and sample 0 to the retained Figure S2. In VV,VN,NV,NN order, representative counts are 3,1,2,3 (S1) and 2,3,3,2 (S2b). Models from a job are correlated; these are prediction samples, not biological replicates.
+
+Variable partner sites; distances to the nearer of Emi2 549/590 using all residue heavy atoms:
+Site                  Figure S2 median    All-model median   All-model minimum
+Cdc20 V291I                 35.69 A             37.43 A             29.30 A
+Anapc2 V632A                42.29 A             44.18 A             36.13 A
+Anapc2 P654L                58.57 A             62.01 A             51.45 A
+
+No examined variable-site pair meets the 4-A contact criterion in either sample set. This robustness result concerns these three labelled partner sites and the two in-construct Emi2 sites in the assessed static models. It is not a claim that Emi2 has no contacts with the whole partner, that all full profiles are identical, or that functional effects are excluded. Across the entire profiles, all-model versus representative medians can differ by up to 13.19 A (Cdc20) and 10.35 A (Anapc2); the representative display must not be described as the full ensemble summary.
+
+Display audit: green curves transform distance as exp[-d/(4.5 A)], set values below 0.04 to zero, then apply a five-residue mean with zero positions retained. Red points are deliberately placed at fixed height; only their numeric labels encode distance. Smoothing can put a curve below the transformed 4-A line despite an unsmoothed residue median below 4 A: this occurs for one Cdc20 residue. Contact decisions therefore require the untransformed model distances, not curve height. The proposed caption explicitly states this distinction.
+
+Integrity and counting: hashes of all 95 selected S1/S2b CIFs and confidence files match the retained audit. The 45 and 50 selected coordinate sets are distinct. Additional checking of S3 confirms 60 stored model files but 30 unique coordinate sets from six unique canonical input/seed sets; none passes the filter. A separate manuscript comment proposes explicit stored-file/unique-structure denominators. S3 is not used in Figure S2.
+
+Document changes: one existing Figure S2 comment replaced with caption part 1, one reply adds sampling/caption part 2, and two new anchored comments supply the aligned Section 3.3 wording and S3 counting clarification. Exact readback verified all four texts; manuscript body text unchanged. The figure images and response document were not changed.
+
+Remaining scope: sequence-reconstruction support (R3 Q4), unresolved Anapc10/Anapc1 interfaces, absent explicit Zn in S2b, and functional effects remain separate issues already identified. Public packaging/deposition and agreement on manuscript proposals are still needed. No new predictions, docking or MD were performed. Human/scientific acceptance is incomplete; training disabled.

@@ -1,0 +1,7 @@
+Background: Emi2 inhibits APC/C and maintains metaphase II arrest.
+
+Hypothesis: Incompatibility between parental Emi2 and APC/C could weaken meiotic arrest in hybrids.
+
+Objects: Sexual parental taxa: Darevskia valentini, D. r. nairensis and D. mixta. Reciprocal modelling used the first two taxa.
+
+Results: The assessed models did not reveal a direct-contact mismatch between the examined parental variants. Functional effects remain unresolved.

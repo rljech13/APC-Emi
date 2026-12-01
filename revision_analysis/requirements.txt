@@ -1,0 +1,10 @@
+numpy==2.5.5
+scipy==1.18.1
+gemmi==0.7.5
+matplotlib==3.11.2
+pandas==3.1.2
+biopython==1.88
+ijson==3.6.0
+Pillow==13.0.0
+reportlab==5.1.2
+cairosvg==2.9.1
